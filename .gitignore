@@ -1,0 +1,34 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.tmp
+*~
+
+# Runtime caches
+**/__pycache__/
+*.py[cod]
+node_modules/
+
+# Regenerable discovery snapshots and extracted text
+state/.*-new.html
+state/.arxiv-new-candidates.json
+state/.candidate-pdfs/
+state/*-new.html
+state/*-check.html
+state/latest-arxiv.xml
+state/pdf-text/
+
+# Regenerable paper source bundles; final PDFs and selected figures stay tracked
+papers/*/source/
+papers/*/source.tar
+papers/*/paper.html
+
+# Machine-specific automation envelope. Portable prompts are tracked instead.
+automation-backup/automation.windows.snapshot.toml
+
+# One-off generated round builders
+tools/build_architecture_round_*.py
+tools/reconcile_architecture_state_*.py
+

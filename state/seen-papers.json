@@ -1,0 +1,1131 @@
+{
+  "2606.23664": {
+    "title": "MAS-PromptBench: When Does Prompt Optimization Improve Multi-Agent LLM Systems?",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-06-22T17:48:40Z",
+    "current_version_utc": "2026-06-22T17:48:40Z",
+    "first_seen": "2026-07-21T11:28:41+08:00",
+    "score": 87,
+    "local_path": "papers/2606.23664/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_11-28.html"
+  },
+  "2607.18102": {
+    "title": "FinSAgent: Corpus-Aligned Multi-Agent RAG Framework for Evidence-Grounded SEC Filing Question Answering",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-20T16:03:15Z",
+    "current_version_utc": "2026-07-20T16:03:15Z",
+    "first_seen": "2026-07-21T11:28:41+08:00",
+    "score": 85,
+    "local_path": "papers/2607.18102/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_11-28.html"
+  },
+  "2607.18006": {
+    "title": "MADA-RL: Multi-Agent Debate-Aware Reinforcement Learning for Parameter-Efficient Reasoning in Compact Models",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-20T14:38:00Z",
+    "current_version_utc": "2026-07-20T14:38:00Z",
+    "first_seen": "2026-07-21T11:28:41+08:00",
+    "score": 82,
+    "local_path": "papers/2607.18006/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_11-28.html"
+  },
+  "2607.17914": {
+    "title": "Value-Aware Prediction for Robust Multi-Agent Coordination Under Communication Loss",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-20T13:13:22Z",
+    "current_version_utc": "2026-07-20T13:13:22Z",
+    "first_seen": "2026-07-21T11:28:41+08:00",
+    "score": 79,
+    "local_path": "papers/2607.17914/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_11-28.html"
+  },
+  "2607.14178": {
+    "title": "ReasFlow: Assisting Reasoning-Centric Scientific Discovery in Applied Mathematics via a Knowledge-Based Multi-Agent System",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-15T13:27:20Z",
+    "current_version_utc": "2026-07-15T13:27:20Z",
+    "first_seen": "2026-07-21T11:28:41+08:00",
+    "score": 78,
+    "local_path": "papers/2607.14178/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_11-28.html"
+  },
+  "2607.14713": {
+    "title": "Does Multi-Agent Debate Improve AI Feedback on Research Papers?",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-16T08:24:27Z",
+    "current_version_utc": "2026-07-16T08:24:27Z",
+    "first_seen": "2026-07-21T12:19:56+08:00",
+    "score": 92,
+    "local_path": "papers/2607.14713/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_12-19.html"
+  },
+  "2607.16133": {
+    "title": "When Do Multi-Agent Systems Help? An Information Bottleneck Perspective",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-17T17:13:44Z",
+    "current_version_utc": "2026-07-17T17:13:44Z",
+    "first_seen": "2026-07-21T12:19:56+08:00",
+    "score": 90,
+    "local_path": "papers/2607.16133/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_12-19.html"
+  },
+  "2607.07989": {
+    "title": "Who Broke the System? Failure Localization in LLM-Based Multi-Agent Systems",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-08T23:33:49Z",
+    "current_version_utc": "2026-07-08T23:33:49Z",
+    "first_seen": "2026-07-21T12:19:56+08:00",
+    "score": 86,
+    "local_path": "papers/2607.07989/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_12-19.html"
+  },
+  "2607.11250": {
+    "title": "Multi-Agent LLMs Fail to Explore Each Other",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-13T08:34:05Z",
+    "current_version_utc": "2026-07-13T08:34:05Z",
+    "first_seen": "2026-07-21T12:19:56+08:00",
+    "score": 85,
+    "local_path": "papers/2607.11250/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_12-19.html"
+  },
+  "2607.17266": {
+    "title": "Debate-on-Graph: Reliable and Adaptive Reasoning of Large Language Model on Uncertain Knowledge Graph",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-19T14:17:37Z",
+    "current_version_utc": "2026-07-19T14:17:37Z",
+    "first_seen": "2026-07-21T12:19:56+08:00",
+    "score": 83,
+    "local_path": "papers/2607.17266/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_12-19.html"
+  },
+  "2606.31966": {
+    "title": "MECoBench: A Systematic Study of Multimodal Agent Collaboration in Embodied Environments",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-06-30T17:07:53Z",
+    "current_version_utc": "2026-06-30T17:07:53Z",
+    "first_seen": "2026-07-21T13:44:38+08:00",
+    "score": 92,
+    "local_path": "papers/2606.31966/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_13-44.html"
+  },
+  "2607.15434": {
+    "title": "Coercion and Deception in AI-to-AI Management: An Agentic Benchmark of Unprompted Escalation",
+    "processed_versions": [
+      "v2"
+    ],
+    "latest_processed_version": "v2",
+    "first_submitted_utc": "2026-07-16T20:07:47Z",
+    "current_version_utc": "2026-07-20T02:43:54Z",
+    "first_seen": "2026-07-21T13:44:38+08:00",
+    "score": 91,
+    "local_path": "papers/2607.15434/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_13-44.html"
+  },
+  "2607.17100": {
+    "title": "Auto Research for Materials: Auditable AI-Scientist Workflows with Held-Out Transfer",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-19T07:02:44Z",
+    "current_version_utc": "2026-07-19T07:02:44Z",
+    "first_seen": "2026-07-21T13:44:38+08:00",
+    "score": 90,
+    "local_path": "papers/2607.17100/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_13-44.html"
+  },
+  "2607.10645": {
+    "title": "MafiaScope: Non-Invasive, Time-Resolved Belief Probing for LLM Agents in Social Deduction Games",
+    "processed_versions": [
+      "v2"
+    ],
+    "latest_processed_version": "v2",
+    "first_submitted_utc": "2026-07-12T08:20:52Z",
+    "current_version_utc": "2026-07-18T17:54:54Z",
+    "first_seen": "2026-07-21T13:44:38+08:00",
+    "score": 88,
+    "local_path": "papers/2607.10645/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_13-44.html"
+  },
+  "2607.14611": {
+    "title": "Bad Memory: Evaluating Prompt Injection Risks from Memory in Agentic Systems",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-16T06:13:48Z",
+    "current_version_utc": "2026-07-16T06:13:48Z",
+    "first_seen": "2026-07-21T13:44:38+08:00",
+    "score": 86,
+    "local_path": "papers/2607.14611/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_13-44.html"
+  },
+  "2607.18171": {
+    "title": "FlashRT: Agent Harness for Guiding Agents to Deploy Real-Time Multimodal Applications",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-20T17:12:28Z",
+    "current_version_utc": "2026-07-20T17:12:28Z",
+    "first_seen": "2026-07-21T16:21:03+08:00",
+    "score": 92,
+    "local_path": "papers/2607.18171/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_16-21.html"
+  },
+  "2607.18142": {
+    "title": "O-VAD: Industrial Video Anomaly Detection through Object-Centric Tracking and Reasoning",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-20T16:36:00Z",
+    "current_version_utc": "2026-07-20T16:36:00Z",
+    "first_seen": "2026-07-21T16:21:03+08:00",
+    "score": 91,
+    "local_path": "papers/2607.18142/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_16-21.html"
+  },
+  "2607.18213": {
+    "title": "SWE-Pruner Pro: The Coder LLM Already Knows What to Prune",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-20T17:47:44Z",
+    "current_version_utc": "2026-07-20T17:47:44Z",
+    "first_seen": "2026-07-21T16:21:03+08:00",
+    "score": 90,
+    "local_path": "papers/2607.18213/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_16-21.html"
+  },
+  "2607.18147": {
+    "title": "LLMs and Agentic AI Systems for Smart Grids: A Tutorial on Architectures and Applications",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-20T16:45:13Z",
+    "current_version_utc": "2026-07-20T16:45:13Z",
+    "first_seen": "2026-07-21T16:21:03+08:00",
+    "score": 88,
+    "local_path": "papers/2607.18147/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_16-21.html"
+  },
+  "2607.18115": {
+    "title": "Compositional Semantic Communication for Physical AI: Category Theory Meets Game Theory",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-20T16:10:38Z",
+    "current_version_utc": "2026-07-20T16:10:38Z",
+    "first_seen": "2026-07-21T16:21:03+08:00",
+    "score": 84,
+    "local_path": "papers/2607.18115/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_16-21.html"
+  },
+  "2607.18235": {
+    "title": "Automated Discovery Has No Universally Superior Harness",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-20T17:59:37Z",
+    "current_version_utc": "2026-07-20T17:59:37Z",
+    "first_seen": "2026-07-21T18:13:51+08:00",
+    "score": 95,
+    "local_path": "papers/2607.18235/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_18-13.html"
+  },
+  "2607.18161": {
+    "title": "TRIM: Reducing AI-Generated CodeSlop via Agent Trajectory Minimization",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-20T17:06:19Z",
+    "current_version_utc": "2026-07-20T17:06:19Z",
+    "first_seen": "2026-07-21T18:13:51+08:00",
+    "score": 89,
+    "local_path": "papers/2607.18161/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_18-13.html"
+  },
+  "2607.04212": {
+    "title": "An Evaluation of Role-Based Multi-Agent Code Generation on Repository-Scale Problems",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-05T10:04:15Z",
+    "current_version_utc": "2026-07-05T10:04:15Z",
+    "first_seen": "2026-07-21T18:13:51+08:00",
+    "score": 83,
+    "local_path": "papers/2607.04212/paper.pdf",
+    "report_path": "reports/2026-07-21/2026-07-21_18-13.html"
+  },
+  "2607.18060": {
+    "title": "RoboHarness: Memory-Driven Orchestration of Heterogeneous Robot Policies for Long-Horizon Planning",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-20T15:27:13Z",
+    "current_version_utc": "2026-07-20T15:27:13Z",
+    "first_seen": "2026-07-22T09:54:45+08:00",
+    "score": 94,
+    "local_path": "papers/2607.18060/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_09-54.html"
+  },
+  "2607.17531": {
+    "title": "Oracle Gap and Signal Fidelity: A Fixed-Pool Diagnostic for Test-Time Collaboration",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-20T04:09:19Z",
+    "current_version_utc": "2026-07-20T04:09:19Z",
+    "first_seen": "2026-07-22T09:54:45+08:00",
+    "score": 92,
+    "local_path": "papers/2607.17531/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_09-54.html"
+  },
+  "2607.16388": {
+    "title": "Automated Hardware Validation Test Plan Generation for Large Scale AI Datacenter Platforms Using a Generative AI Multi-Agents Architecture",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-17T17:41:33Z",
+    "current_version_utc": "2026-07-17T17:41:33Z",
+    "first_seen": "2026-07-22T09:54:45+08:00",
+    "score": 88,
+    "local_path": "papers/2607.16388/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_09-54.html"
+  },
+  "2607.16345": {
+    "title": "AEVAL: From Anecdotal to Deterministic Testing for Agentic Skill Workflows",
+    "processed_versions": [
+      "v2"
+    ],
+    "latest_processed_version": "v2",
+    "first_submitted_utc": "2026-07-16T21:33:05Z",
+    "current_version_utc": "2026-07-21T00:27:08Z",
+    "first_seen": "2026-07-22T09:54:45+08:00",
+    "score": 82,
+    "local_path": "papers/2607.16345/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_09-54.html"
+  },
+  "2607.16745": {
+    "title": "RELIC: Revealed Principles for Learning Interpretable Composable Skills in Multi-Agent Planning",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-18T10:08:54Z",
+    "current_version_utc": "2026-07-18T10:08:54Z",
+    "first_seen": "2026-07-22T09:54:45+08:00",
+    "score": 80,
+    "local_path": "papers/2607.16745/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_09-54.html"
+  },
+  "2607.19321": {
+    "title": "ResearchArena: Evaluating Sabotage and Monitoring in Automated AI R&D",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-21T17:41:12Z",
+    "current_version_utc": "2026-07-21T17:41:12Z",
+    "first_seen": "2026-07-22T13:50:00+08:00",
+    "score": 96,
+    "admission_category": "B",
+    "admission_evidence": "https://tuebingen.ellis.eu/people",
+    "local_path": "papers/2607.19321/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_13-50.html"
+  },
+  "2607.18754": {
+    "title": "AgentDebugX: An Open-Source Toolkit for Failure Observability, Attribution, and Recovery in LLM Agents",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-21T06:21:13Z",
+    "current_version_utc": "2026-07-21T06:21:13Z",
+    "first_seen": "2026-07-22T13:50:00+08:00",
+    "score": 93,
+    "admission_category": "B",
+    "admission_evidence": "https://profiles.stanford.edu/james-zou",
+    "local_path": "papers/2607.18754/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_13-50.html"
+  },
+  "2607.18622": {
+    "title": "CPInj: Uncovering Prompt Injection Risks in Textual Collaborative Prompt Optimization",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-21T01:44:59Z",
+    "current_version_utc": "2026-07-21T01:44:59Z",
+    "first_seen": "2026-07-22T13:50:00+08:00",
+    "score": 91,
+    "admission_category": "A",
+    "admission_evidence": "https://colmweb.org/AcceptedPapers.html",
+    "local_path": "papers/2607.18622/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_13-50.html"
+  },
+  "2607.18859": {
+    "title": "PhoenixRepair: Rethinking Repair Strategy Exploration in Software Agents",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-21T08:49:30Z",
+    "current_version_utc": "2026-07-21T08:49:30Z",
+    "first_seen": "2026-07-22T13:50:00+08:00",
+    "score": 90,
+    "admission_category": "B",
+    "admission_evidence": "https://www.huawei.com/en/corporate-information/research-development/",
+    "local_path": "papers/2607.18859/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_13-50.html"
+  },
+  "2607.18536": {
+    "title": "MAGE: Human-Like Macro Placement via Agentic Multimodal Reasoning",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-20T22:02:22Z",
+    "current_version_utc": "2026-07-20T22:02:22Z",
+    "first_seen": "2026-07-22T13:50:00+08:00",
+    "score": 89,
+    "admission_category": "B",
+    "admission_evidence": "https://ieee-ceda.org/contact/andrew-b-kahng",
+    "local_path": "papers/2607.18536/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_13-50.html"
+  },
+  "2607.19190": {
+    "title": "Agentic Real2Sim: Physics-based World Modeling with Vision-Language Agents",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-21T15:23:38Z",
+    "current_version_utc": "2026-07-21T15:23:38Z",
+    "first_seen": "2026-07-22T15:08:38+08:00",
+    "score": 84,
+    "admission_category": "B",
+    "admission_evidence": "https://engineering.jhu.edu/faculty/alan-yuille/",
+    "local_path": "papers/2607.19190/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_15-08.html"
+  },
+  "2503.03505": {
+    "title": "Parallelized Planning-Acting for Multi-Agent LLM Systems in Minecraft",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": "2025-03-05T13:53:10Z",
+    "current_version_utc": null,
+    "first_seen": "2026-07-22T17:38:50+08:00",
+    "score": 91,
+    "local_path": "papers/aamas2026-exaj9853/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_17-35.html",
+    "doi": "10.65109/EXAJ9853",
+    "venue_id": "EXAJ9853",
+    "source_type": "venue"
+  },
+  "2505.05029": {
+    "title": "Reputation as a Solution to Cooperation Collapse in LLM-based MASs",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": null,
+    "current_version_utc": null,
+    "first_seen": "2026-07-22T17:38:50+08:00",
+    "score": 93,
+    "local_path": "papers/aamas2026-uehn4980/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_17-35.html",
+    "doi": "10.65109/UEHN4980",
+    "venue_id": "UEHN4980",
+    "source_type": "venue"
+  },
+  "aamas2026-ravt8220": {
+    "title": "ReGMS: Retrieval-Grounded Multi-Agent Scenario Analysis for Climate Risk",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": null,
+    "current_version_utc": null,
+    "first_seen": "2026-07-22T17:38:50+08:00",
+    "score": 82,
+    "local_path": "papers/aamas2026-ravt8220/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_17-35.html",
+    "doi": "10.65109/RAVT8220",
+    "venue_id": "RAVT8220",
+    "source_type": "venue"
+  },
+  "2409.14051": {
+    "title": "GroupDebate: Enhancing the Efficiency of Multi-Agent Debate Using Group Discussion",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": "2024-09-21T07:49:38Z",
+    "current_version_utc": null,
+    "first_seen": "2026-07-22T17:38:50+08:00",
+    "score": 89,
+    "local_path": "papers/aamas2026-dsdx8860/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_17-35.html",
+    "doi": "10.65109/DSDX8860",
+    "venue_id": "DSDX8860",
+    "source_type": "venue"
+  },
+  "aamas2026-tayo7266": {
+    "title": "Why and Whom to Communicate? A Dual-Objective, Cost-Benefit Framework for Multi-Agent Communication",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": null,
+    "current_version_utc": null,
+    "first_seen": "2026-07-22T17:38:50+08:00",
+    "score": 94,
+    "local_path": "papers/aamas2026-tayo7266/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_17-35.html",
+    "doi": "10.65109/TAYO7266",
+    "venue_id": "TAYO7266",
+    "source_type": "venue"
+  },
+  "nsdi26-fractal": {
+    "title": "Fractal: Fault-Tolerant Shell-Script Distribution",
+    "processed_versions": [
+      "NSDI2026"
+    ],
+    "latest_processed_version": "NSDI2026",
+    "first_submitted_utc": null,
+    "current_version_utc": null,
+    "first_seen": "2026-07-22T18:31:33+08:00",
+    "score": 96,
+    "local_path": "papers/nsdi26-fractal/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_18-31.html",
+    "doi": null,
+    "venue_id": "316090",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "fast26-parasync": {
+    "title": "ParaSync: Exploiting Fine-Grained Parallelism for Efficient File Synchronization",
+    "processed_versions": [
+      "FAST2026"
+    ],
+    "latest_processed_version": "FAST2026",
+    "first_submitted_utc": null,
+    "current_version_utc": null,
+    "first_seen": "2026-07-22T18:31:33+08:00",
+    "score": 94,
+    "local_path": "papers/fast26-parasync/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_18-31.html",
+    "doi": null,
+    "venue_id": "315977",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "nsdi26-pilot": {
+    "title": "Pilot Execution: Simulating Failure Recovery In Situ for Production Distributed Systems",
+    "processed_versions": [
+      "NSDI2026"
+    ],
+    "latest_processed_version": "NSDI2026",
+    "first_submitted_utc": null,
+    "current_version_utc": null,
+    "first_seen": "2026-07-22T18:31:33+08:00",
+    "score": 96,
+    "local_path": "papers/nsdi26-pilot/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_18-31.html",
+    "doi": null,
+    "venue_id": "316664",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "nsdi26-agentix": {
+    "title": "Agentix: An Efficient Serving Engine for LLM Agents as General Programs",
+    "processed_versions": [
+      "NSDI2026"
+    ],
+    "latest_processed_version": "NSDI2026",
+    "first_submitted_utc": null,
+    "current_version_utc": null,
+    "first_seen": "2026-07-22T18:31:33+08:00",
+    "score": 95,
+    "local_path": "papers/nsdi26-agentix/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_18-31.html",
+    "doi": null,
+    "venue_id": "316108",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "aamas2026-vevz5917": {
+    "title": "Procedural Knowledge Improves Agentic LLM Workflows",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": null,
+    "current_version_utc": null,
+    "first_seen": "2026-07-22T18:31:33+08:00",
+    "score": 90,
+    "local_path": "papers/aamas2026-vevz5917/paper.pdf",
+    "report_path": "reports/2026-07-22/2026-07-22_18-31.html",
+    "doi": "10.65109/VEVZ5917",
+    "venue_id": "VEVZ5917",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.18575": {
+    "title": "RECEIPT: Deterministic, Reward-Hacking-Resistant Verification for White-Box Agentic XSS Discovery",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-20T23:16:16Z",
+    "current_version_utc": "2026-07-20T23:16:16Z",
+    "first_seen": "2026-07-23T09:25:52+08:00",
+    "score": 94,
+    "local_path": "papers/2607.18575/paper.pdf",
+    "report_path": "reports/2026-07-23/2026-07-23_09-25.html",
+    "doi": "10.48550/arXiv.2607.18575",
+    "venue_id": null,
+    "source_type": "arxiv",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.19182": {
+    "title": "ARBITER: Guarded Agentic Control for SLO-Oriented Kubernetes Remediation",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-21T15:15:56Z",
+    "current_version_utc": "2026-07-21T15:15:56Z",
+    "first_seen": "2026-07-23T09:25:52+08:00",
+    "score": 89,
+    "local_path": "papers/2607.19182/paper.pdf",
+    "report_path": "reports/2026-07-23/2026-07-23_09-25.html",
+    "doi": "10.48550/arXiv.2607.19182",
+    "venue_id": null,
+    "source_type": "arxiv",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "aamas2026-zqxk7747": {
+    "title": "RocqStar: Leveraging Similarity-driven Retrieval and Agentic Systems for Rocq generation",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": "2026",
+    "current_version_utc": "2026",
+    "first_seen": "2026-07-23T09:25:52+08:00",
+    "score": 90,
+    "local_path": "papers/aamas2026-zqxk7747/paper.pdf",
+    "report_path": "reports/2026-07-23/2026-07-23_09-25.html",
+    "doi": "10.65109/ZQXK7747",
+    "venue_id": "ZQXK7747",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "aamas2026-ucgt7089": {
+    "title": "ReAcTree: Hierarchical LLM Agent Trees with Control Flow for Long-Horizon Task Planning",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": "2026",
+    "current_version_utc": "2026",
+    "first_seen": "2026-07-23T09:25:52+08:00",
+    "score": 92,
+    "local_path": "papers/aamas2026-ucgt7089/paper.pdf",
+    "report_path": "reports/2026-07-23/2026-07-23_09-25.html",
+    "doi": "10.65109/UCGT7089",
+    "venue_id": "UCGT7089",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "nsdi26-streambus": {
+    "title": "Bridging Storage and Execution: A Semantic Virtual Bus for On-Demand Application Streaming",
+    "processed_versions": [
+      "NSDI2026"
+    ],
+    "latest_processed_version": "NSDI2026",
+    "first_submitted_utc": "2026",
+    "current_version_utc": "2026",
+    "first_seen": "2026-07-23T09:25:52+08:00",
+    "score": 91,
+    "local_path": "papers/nsdi26-streambus/paper.pdf",
+    "report_path": "reports/2026-07-23/2026-07-23_09-25.html",
+    "doi": null,
+    "venue_id": "316042",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.19843": {
+    "title": "Beyond Fail-to-Pass: Iterative Hardening of Co-Generated Bug Reproduction Tests and Fixes",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-22T07:30:07Z",
+    "current_version_utc": "2026-07-22T07:30:07Z",
+    "first_seen": "2026-07-23T13:41:39+08:00",
+    "score": 95,
+    "local_path": "papers/2607.19843/paper.pdf",
+    "report_path": "reports/2026-07-23/2026-07-23_13-41.html",
+    "doi": "10.48550/arXiv.2607.19843",
+    "venue_id": null,
+    "source_type": "arxiv",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.18886": {
+    "title": "TraceDev: A Traceability-Driven Multi-agent Framework for Requirement-to-Code Development",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": null,
+    "current_version_utc": null,
+    "first_seen": "2026-07-23T13:41:39+08:00",
+    "score": 94,
+    "local_path": "papers/2607.18886/paper.pdf",
+    "report_path": "reports/2026-07-23/2026-07-23_13-41.html",
+    "doi": "10.1145/3832171",
+    "venue_id": null,
+    "source_type": "arxiv+venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.19653": {
+    "title": "PerfAgent: Profiler-Guided Iterative Refinement for Repository-Level Code Optimization",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-22T01:19:42Z",
+    "current_version_utc": "2026-07-22T01:19:42Z",
+    "first_seen": "2026-07-23T13:41:39+08:00",
+    "score": 93,
+    "local_path": "papers/2607.19653/paper.pdf",
+    "report_path": "reports/2026-07-23/2026-07-23_13-41.html",
+    "doi": "10.48550/arXiv.2607.19653",
+    "venue_id": null,
+    "source_type": "arxiv",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.03691": {
+    "title": "Don't Blame the Large Language Model: How Agent Harness Evolution Shapes Coding Agent Quality",
+    "processed_versions": [
+      "v2"
+    ],
+    "latest_processed_version": "v2",
+    "first_submitted_utc": "2026-07-20",
+    "current_version_utc": "2026-07-20",
+    "first_seen": "2026-07-23T13:41:39+08:00",
+    "score": 95,
+    "local_path": "papers/2607.03691/paper.pdf",
+    "report_path": "reports/2026-07-23/2026-07-23_13-41.html",
+    "doi": null,
+    "venue_id": null,
+    "source_type": "arxiv",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "aamas2026-phrw6922": {
+    "title": "µACP: A Formal Calculus for Expressive, Resource-Constrained Agent Communication",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": "2026-05-25",
+    "current_version_utc": "2026-05-25",
+    "first_seen": "2026-07-23T13:41:39+08:00",
+    "score": 86,
+    "local_path": "papers/aamas2026-phrw6922/paper.pdf",
+    "report_path": "reports/2026-07-23/2026-07-23_13-41.html",
+    "doi": "10.65109/PHRW6922",
+    "venue_id": "PHRW6922",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "aamas2026-hjfb4234": {
+    "title": "Automatically Benchmarking LLM Code Agents through Agent-driven Annotation and Evaluation",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": "2026-05-25",
+    "current_version_utc": "2026-05-25",
+    "first_seen": "2026-07-23T18:07:13+08:00",
+    "score": 92,
+    "local_path": "papers/aamas2026-hjfb4234/paper.pdf",
+    "report_path": "reports/2026-07-23/2026-07-23_18-07.html",
+    "doi": "10.65109/HJFB4234",
+    "venue_id": "HJFB4234",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.20300": {
+    "title": "Don't Trust the Label: License Laundering in AI Supply Chains",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-22T15:48:04Z",
+    "current_version_utc": "2026-07-22T15:48:04Z",
+    "first_seen": "2026-07-23T18:07:13+08:00",
+    "score": 94,
+    "local_path": "papers/2607.20300/paper.pdf",
+    "report_path": "reports/2026-07-23/2026-07-23_18-07.html",
+    "doi": "10.48550/arXiv.2607.20300",
+    "venue_id": null,
+    "source_type": "arxiv",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "aamas2026-jzvr6522": {
+    "title": "Byzantine Fault Tolerance in Distributed Constraint Optimization Problems",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": "2026",
+    "current_version_utc": "2026",
+    "first_seen": "2026-07-23T18:07:13+08:00",
+    "score": 88,
+    "local_path": "papers/aamas2026-jzvr6522/paper.pdf",
+    "report_path": "reports/2026-07-23/2026-07-23_18-07.html",
+    "doi": "10.65109/JZVR6522",
+    "venue_id": "JZVR6522",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "aamas2026-vfup8012": {
+    "title": "Heartbeat Synchronization in Large Multi-Agent Systems Using One-Way Communication",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": "2026-05-25",
+    "current_version_utc": "2026-05-25",
+    "first_seen": "2026-07-23T18:07:13+08:00",
+    "score": 87,
+    "local_path": "papers/aamas2026-vfup8012/paper.pdf",
+    "report_path": "reports/2026-07-23/2026-07-23_18-07.html",
+    "doi": "10.65109/VFUP8012",
+    "venue_id": "VFUP8012",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.19682": {
+    "title": "Context Matters: Improving the Practical Reliability of LLM-Based Unit Test Generation",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-22",
+    "current_version_utc": "2026-07-22",
+    "first_seen": "2026-07-23T18:07:13+08:00",
+    "score": 90,
+    "local_path": "papers/2607.19682/paper.pdf",
+    "report_path": "reports/2026-07-23/2026-07-23_18-07.html",
+    "doi": "10.48550/arXiv.2607.19682",
+    "venue_id": null,
+    "source_type": "arxiv",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.20911": {
+    "title": "Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-23T04:34:06Z",
+    "current_version_utc": "2026-07-23T04:34:06Z",
+    "first_seen": "2026-07-24T10:15:28+08:00",
+    "score": 97,
+    "local_path": "papers/2607.20911/paper.pdf",
+    "report_path": "reports/2026-07-24/2026-07-24_10-15.html",
+    "doi": "10.48550/arXiv.2607.20911",
+    "venue_id": null,
+    "source_type": "arxiv",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.20709": {
+    "title": "NVIDIA-labs OO Agents: Native Python Object-Oriented Agents",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-22T20:25:55Z",
+    "current_version_utc": "2026-07-22T20:25:55Z",
+    "first_seen": "2026-07-24T10:15:28+08:00",
+    "score": 96,
+    "local_path": "papers/2607.20709/paper.pdf",
+    "report_path": "reports/2026-07-24/2026-07-24_10-15.html",
+    "doi": "10.48550/arXiv.2607.20709",
+    "venue_id": null,
+    "source_type": "arxiv",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "aamas2026-pjgh6650": {
+    "title": "IntentGuard: Securing MCP-Enabled LLM Agents via Post-Decision Semantic Plan Verification",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": "2026-05-25",
+    "current_version_utc": "2026-05-25",
+    "first_seen": "2026-07-24T10:15:28+08:00",
+    "score": null,
+    "local_path": "papers/aamas2026-pjgh6650/paper.pdf",
+    "report_path": "reports/2026-07-24/2026-07-24_10-15.html",
+    "doi": "10.65109/PJGH6650",
+    "venue_id": "PJGH6650",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "aamas2026-jhfw8307": {
+    "title": "G2CP: A Graph-Grounded Communication Protocol for Verifiable and Efficient Multi-Agent Reasoning",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": "2026-05-25",
+    "current_version_utc": "2026-05-25",
+    "first_seen": "2026-07-24T10:15:28+08:00",
+    "score": null,
+    "local_path": "papers/aamas2026-jhfw8307/paper.pdf",
+    "report_path": "reports/2026-07-24/2026-07-24_10-15.html",
+    "doi": "10.65109/JHFW8307",
+    "venue_id": "JHFW8307",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "aamas2026-vlua1303": {
+    "title": "LEGOMem: Modular Procedural Memory for Multi-agent LLM Systems for Workflow Automation",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": "2026-05-25",
+    "current_version_utc": "2026-05-25",
+    "first_seen": "2026-07-24T10:15:28+08:00",
+    "score": null,
+    "local_path": "papers/aamas2026-vlua1303/paper.pdf",
+    "report_path": "reports/2026-07-24/2026-07-24_10-15.html",
+    "doi": "10.65109/VLUA1303",
+    "venue_id": "VLUA1303",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "fast26-sysspec": {
+    "title": "Sharpen the Spec, Cut the Code: A Case for Generative File System with SYSSPEC",
+    "processed_versions": [
+      "FAST2026"
+    ],
+    "latest_processed_version": "FAST2026",
+    "first_submitted_utc": "2026-02-24",
+    "current_version_utc": "2026-02-24",
+    "first_seen": "2026-07-24T14:41:18+08:00",
+    "score": 99,
+    "local_path": "papers/fast26-sysspec/paper.pdf",
+    "report_path": "reports/2026-07-24/2026-07-24_14-41.html",
+    "doi": null,
+    "venue_id": "fast26-sysspec",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "fast26-skysync": {
+    "title": "SkySync: Accelerating File Synchronization with Collaborative Delta Generation",
+    "processed_versions": [
+      "FAST2026"
+    ],
+    "latest_processed_version": "FAST2026",
+    "first_submitted_utc": "2026-02-24",
+    "current_version_utc": "2026-02-24",
+    "first_seen": "2026-07-24T14:41:18+08:00",
+    "score": 96,
+    "local_path": "papers/fast26-skysync/paper.pdf",
+    "report_path": "reports/2026-07-24/2026-07-24_14-41.html",
+    "doi": null,
+    "venue_id": "fast26-skysync",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2602.03786": {
+    "title": "AOrchestra: Automating Sub-Agent Creation for Agentic Orchestration",
+    "processed_versions": [
+      "v2"
+    ],
+    "latest_processed_version": "v2",
+    "first_submitted_utc": "2026-02-03",
+    "current_version_utc": "2026-02-03",
+    "first_seen": "2026-07-24T14:41:18+08:00",
+    "score": 96,
+    "local_path": "papers/2602.03786/paper.pdf",
+    "report_path": "reports/2026-07-24/2026-07-24_14-41.html",
+    "doi": "10.48550/arXiv.2602.03786",
+    "venue_id": "ICML2026-poster-65930",
+    "source_type": "arxiv+venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.20536": {
+    "title": "AppWorld-UL: Benchmarking Diverse Agent-User Interactions for Tool-Use",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-10",
+    "current_version_utc": "2026-07-10",
+    "first_seen": "2026-07-24T14:41:18+08:00",
+    "score": 95,
+    "local_path": "papers/2607.20536/paper.pdf",
+    "report_path": "reports/2026-07-24/2026-07-24_14-41.html",
+    "doi": "10.48550/arXiv.2607.20536",
+    "venue_id": "ICML2026-poster-62856",
+    "source_type": "arxiv+venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "aamas2026-wqmu8577": {
+    "title": "D^3MAS: Decompose, Deduce, and Distribute for Enhanced Knowledge Sharing in Multi-Agent Systems",
+    "processed_versions": [
+      "AAMAS2026"
+    ],
+    "latest_processed_version": "AAMAS2026",
+    "first_submitted_utc": "2026-05-25",
+    "current_version_utc": "2026-05-25",
+    "first_seen": "2026-07-24T14:41:18+08:00",
+    "score": 89,
+    "local_path": "papers/aamas2026-wqmu8577/paper.pdf",
+    "report_path": "reports/2026-07-24/2026-07-24_14-41.html",
+    "doi": "10.65109/WQMU8577",
+    "venue_id": "WQMU8577",
+    "source_type": "venue",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.22015": {
+    "title": "Are Production Cloud Skills Adequately Tested? Measuring and Governing Skill Test Coverage in Practice",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-24",
+    "current_version_utc": "2026-07-24",
+    "first_seen": "2026-07-27T10:11:02+08:00",
+    "score": 96,
+    "local_path": "papers/2607.22015/paper.pdf",
+    "report_path": "reports/2026-07-27/2026-07-27_10-11.html",
+    "doi": "10.48550/arXiv.2607.22015",
+    "venue_id": null,
+    "source_type": "arxiv",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.22024": {
+    "title": "Agent Security Needs Redefinition through a Holistic Framework",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-24",
+    "current_version_utc": "2026-07-24",
+    "first_seen": "2026-07-27T10:11:02+08:00",
+    "score": 92,
+    "local_path": "papers/2607.22024/paper.pdf",
+    "report_path": "reports/2026-07-27/2026-07-27_10-11.html",
+    "doi": "10.48550/arXiv.2607.22024",
+    "venue_id": "icml2026-position-agent-security",
+    "source_type": "arxiv",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.21888": {
+    "title": "No Snake Oil: Verifying Python Package Builds",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-24",
+    "current_version_utc": "2026-07-24",
+    "first_seen": "2026-07-27T10:11:02+08:00",
+    "score": 95,
+    "local_path": "papers/2607.21888/paper.pdf",
+    "report_path": "reports/2026-07-27/2026-07-27_10-11.html",
+    "doi": "10.48550/arXiv.2607.21888",
+    "venue_id": null,
+    "source_type": "arxiv",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.21758": {
+    "title": "HUMANLY: A Configurable and Traceable Environment for Human-AI Collaborative Writing",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-23",
+    "current_version_utc": "2026-07-23",
+    "first_seen": "2026-07-27T10:11:02+08:00",
+    "score": 89,
+    "local_path": "papers/2607.21758/paper.pdf",
+    "report_path": "reports/2026-07-27/2026-07-27_10-11.html",
+    "doi": "10.48550/arXiv.2607.21758",
+    "venue_id": null,
+    "source_type": "arxiv",
+    "active_scope": "agent-workbench-architecture-v1"
+  },
+  "arxiv:2607.21746": {
+    "title": "PRISM: Evaluating POSIX Storage Systems for AI Research Workflows",
+    "processed_versions": [
+      "v1"
+    ],
+    "latest_processed_version": "v1",
+    "first_submitted_utc": "2026-07-23",
+    "current_version_utc": "2026-07-23",
+    "first_seen": "2026-07-27T10:11:02+08:00",
+    "score": 93,
+    "local_path": "papers/2607.21746/paper.pdf",
+    "report_path": "reports/2026-07-27/2026-07-27_10-11.html",
+    "doi": "10.48550/arXiv.2607.21746",
+    "venue_id": null,
+    "source_type": "arxiv",
+    "active_scope": "agent-workbench-architecture-v1"
+  }
+}

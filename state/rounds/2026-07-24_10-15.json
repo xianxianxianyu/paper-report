@@ -1,0 +1,1019 @@
+{
+  "run_id": "agent-workbench-architecture-v1-20260724T101528+0800",
+  "run_time": "2026-07-24T10:15:28+08:00",
+  "active_scope": "agent-workbench-architecture-v1",
+  "report_path": "reports/2026-07-24/2026-07-24_10-15.html",
+  "selected_ids": [
+    "arxiv:2607.20911",
+    "arxiv:2607.20709",
+    "aamas2026-pjgh6650",
+    "aamas2026-jhfw8307",
+    "aamas2026-vlua1303"
+  ],
+  "record_updates": {
+    "aamas2026-pjgh6650": {
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "local_pdf_path": "papers/aamas2026-pjgh6650/paper.pdf",
+      "doi": "10.65109/PJGH6650",
+      "venue_id": "PJGH6650",
+      "source_urls": [
+        "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+        "https://doi.org/10.65109/PJGH6650",
+        "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/PJGH6650.pdf"
+      ],
+      "pdf_url": "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/PJGH6650.pdf",
+      "scope_decision": {
+        "architecture_relevance_score": 99,
+        "quality_score": 92,
+        "eligibility_class": "A",
+        "workbench_subsystems": [
+          "tool gateway",
+          "semantic plan verifier",
+          "parameter provenance checker",
+          "approval gate"
+        ],
+        "failure_modes": [
+          "恶意 MCP metadata 诱导语义错误但语法合法的工具调用",
+          "参数来自注入内容或幻觉却被误当作用户授权",
+          "规划器与验证器共享污染上下文后共同误判"
+        ],
+        "exclusion_reason": null
+      }
+    },
+    "aamas2026-jhfw8307": {
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "local_pdf_path": "papers/aamas2026-jhfw8307/paper.pdf",
+      "doi": "10.65109/JHFW8307",
+      "venue_id": "JHFW8307",
+      "source_urls": [
+        "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+        "https://doi.org/10.65109/JHFW8307",
+        "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/JHFW8307.pdf",
+        "https://github.com/karim0bkh/G2CP_AAMAS"
+      ],
+      "pdf_url": "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/JHFW8307.pdf",
+      "scope_decision": {
+        "architecture_relevance_score": 98,
+        "quality_score": 91,
+        "eligibility_class": "A",
+        "workbench_subsystems": [
+          "message protocol",
+          "shared knowledge graph",
+          "commitment state machine",
+          "audit log",
+          "link resolver"
+        ],
+        "failure_modes": [
+          "自然语言 handoff 语义漂移且无法确定性重放",
+          "消息引用服务器实体但客户端缺少稳定 UID 与 provenance",
+          "工具或 Agent 声称已完成承诺却没有可核验 fulfillment 证据"
+        ],
+        "exclusion_reason": null
+      }
+    },
+    "aamas2026-vlua1303": {
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "local_pdf_path": "papers/aamas2026-vlua1303/paper.pdf",
+      "doi": "10.65109/VLUA1303",
+      "venue_id": "VLUA1303",
+      "source_urls": [
+        "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+        "https://doi.org/10.65109/VLUA1303",
+        "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/VLUA1303.pdf"
+      ],
+      "pdf_url": "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/VLUA1303.pdf",
+      "eligibility_evidence": [
+        {
+          "kind": "official_proceedings",
+          "note": "IFAAMAS 官方 AAMAS 2026 Extended Abstracts 收录 LEGOMem。",
+          "url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        },
+        {
+          "kind": "head_company_affiliation",
+          "note": "官方 proceedings 与论文首页列明全部作者来自 Microsoft。",
+          "url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        }
+      ],
+      "scope_decision": {
+        "architecture_relevance_score": 95,
+        "quality_score": 86,
+        "eligibility_class": "A",
+        "workbench_subsystems": [
+          "orchestrator memory",
+          "worker memory",
+          "trajectory distiller",
+          "memory router"
+        ],
+        "failure_modes": [
+          "成功工作流没有沉淀，恢复或相似任务反复从零规划",
+          "只给 worker 记忆而 orchestrator 不知整体计划导致委派失配",
+          "过期或错误轨迹未通过成功证据门就污染后续任务"
+        ],
+        "exclusion_reason": null
+      }
+    },
+    "aamas2026-wqmu8577": {
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "scope_decision": {
+        "state": "eligible",
+        "run_id": null,
+        "queued_at": null,
+        "exclusion_reason": null
+      }
+    }
+  },
+  "records": [
+    {
+      "canonical_id": "arxiv:2607.20709",
+      "normalized_title": "nvidia labs oo agents native python object oriented agents",
+      "title": "NVIDIA-labs OO Agents: Native Python Object-Oriented Agents",
+      "authors": [
+        "Paul Furgale",
+        "Severin Klingler",
+        "James Nolan",
+        "Matt Staats",
+        "Gaia Di Lorenzo",
+        "Elisa Martinez Abad",
+        "Christian Schüller",
+        "Razvan Dinu",
+        "Alessio Devoto",
+        "Pascal Berard",
+        "Gal Kaplun",
+        "Elad Sarafian",
+        "Riccardo Roveri",
+        "Leon Derczynski",
+        "Ricardo Silveira Cabral"
+      ],
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "arxiv_id": "2607.20709",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.20709",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.20709",
+        "https://arxiv.org/pdf/2607.20709",
+        "https://github.com/NVIDIA-NeMo/labs-OO-Agents"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.20709",
+      "first_discovered_at": "2026-07-24T10:15:28+08:00",
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "paper_date": "2026-07-22T20:25:55Z",
+      "relevance_tags": [
+        "typed-runtime",
+        "validated-termination",
+        "event-history",
+        "pass-by-reference",
+        "sandbox"
+      ],
+      "relevance_score": 99,
+      "quality_score": 96,
+      "eligibility_class": "B",
+      "eligibility_evidence": [
+        {
+          "kind": "head_company_paper_affiliation",
+          "note": "论文标题、首页版权与作者团队明确归属 NVIDIA；arXiv 官方页面提供作者与全文。",
+          "url": "https://arxiv.org/pdf/2607.20709"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2607.20709/paper.pdf",
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T10:15:28+08:00",
+          "source": "https://arxiv.org/abs/2607.20709"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 99,
+          "quality_score": 96,
+          "eligibility_class": "B",
+          "workbench_subsystems": [
+            "agent runtime",
+            "typed method contract",
+            "event store",
+            "state renderer",
+            "completion gate",
+            "tool sandbox"
+          ],
+          "failure_modes": [
+            "Agent 用自然语言自报完成但没有证据或验证命令",
+            "上下文压缩后运行状态只存在于对话而丢失",
+            "工具输出反复文本序列化导致类型和对象身份丢失",
+            "模型生成代码与宿主进程同权执行造成隔离风险"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-24T10:15:28+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.20911",
+      "normalized_title": "tencent workbuddy bench a multi domain coding agent benchmark with contamination resistant task construction",
+      "title": "Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction",
+      "authors": [
+        "Tencent WorkBuddy Bench Team",
+        "Siqi Cai",
+        "Shaopeng Chen",
+        "Xiang Fei",
+        "Zhiheng Lyu",
+        "Xing Sun"
+      ],
+      "affiliations": [
+        "Tencent Youtu Lab",
+        "Tencent Keen Security Lab",
+        "Tencent WorkBuddy",
+        "Tencent Yunding Security Lab"
+      ],
+      "arxiv_id": "2607.20911",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.20911",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.20911",
+        "https://arxiv.org/pdf/2607.20911",
+        "https://github.com/Tencent/workbuddy-bench",
+        "https://workbuddybench.com"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.20911",
+      "first_discovered_at": "2026-07-24T10:15:28+08:00",
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "paper_date": "2026-07-23T04:34:06Z",
+      "relevance_tags": [
+        "artifact-not-chat",
+        "completion-contract",
+        "workspace-state",
+        "sandbox",
+        "evidence-grounded-evaluation"
+      ],
+      "relevance_score": 99,
+      "quality_score": 97,
+      "eligibility_class": "B",
+      "eligibility_evidence": [
+        {
+          "kind": "official_company_repository",
+          "note": "Tencent 官方 GitHub 组织公开 workbuddy-bench，README 明确列出腾讯实验室与工作台团队。",
+          "url": "https://github.com/Tencent/workbuddy-bench"
+        },
+        {
+          "kind": "paper_affiliation",
+          "note": "论文贡献者页列明 Youtu、Keen Security、WorkBuddy 与 Yunding Security Lab。",
+          "url": "https://arxiv.org/pdf/2607.20911"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2607.20911/paper.pdf",
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T10:15:28+08:00",
+          "source": "https://arxiv.org/abs/2607.20911"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 99,
+          "quality_score": 97,
+          "eligibility_class": "B",
+          "workbench_subsystems": [
+            "completion verifier",
+            "artifact manifest",
+            "workspace materializer",
+            "client resolver",
+            "tool sandbox",
+            "evaluation event store"
+          ],
+          "failure_modes": [
+            "Agent 只返回文字说明而未在声明路径生成 Artifact",
+            "多个文件或状态记录彼此不一致却被判为成功",
+            "服务器文件存在但客户端未按同一 manifest/version 解析",
+            "可运行 UI 在交互、持久化或恢复后状态失配"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-24T10:15:28+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.20452",
+      "normalized_title": "aintma agentic ai architecture for autonomous test management with generative intelligence secure cloud communication and adaptive quality analytics",
+      "title": "AINTMA: Agentic AI Architecture for Autonomous Test Management with Generative Intelligence, Secure Cloud Communication and Adaptive Quality Analytics",
+      "authors": [],
+      "affiliations": [],
+      "arxiv_id": "2607.20452",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.20452",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.20452",
+        "https://arxiv.org/pdf/2607.20452"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.20452",
+      "first_discovered_at": "2026-07-24T10:15:28+08:00",
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "paper_date": "2026-07-23",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": 82,
+      "quality_score": null,
+      "eligibility_class": null,
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "reinforcement_learning_excluded",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T10:15:28+08:00",
+          "source": "https://arxiv.org/abs/2607.20452"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 82,
+          "quality_score": null,
+          "eligibility_class": null,
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "reinforcement_learning_excluded",
+          "evaluated_at": "2026-07-24T10:15:28+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.20478",
+      "normalized_title": "verifier first evaluation of agentic llms for infrastructure as code generation",
+      "title": "Verifier-First Evaluation of Agentic LLMs for Infrastructure-as-Code Generation",
+      "authors": [],
+      "affiliations": [],
+      "arxiv_id": "2607.20478",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.20478",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.20478",
+        "https://arxiv.org/pdf/2607.20478"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.20478",
+      "first_discovered_at": "2026-07-24T10:15:28+08:00",
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "paper_date": "2026-05-29T12:43:27Z",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": 94,
+      "quality_score": null,
+      "eligibility_class": null,
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "outside_30_day_window",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T10:15:28+08:00",
+          "source": "https://arxiv.org/abs/2607.20478"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 94,
+          "quality_score": null,
+          "eligibility_class": null,
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "outside_30_day_window",
+          "evaluated_at": "2026-07-24T10:15:28+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.20495",
+      "normalized_title": "workload aware caching for multi agent systems",
+      "title": "Workload-Aware Caching for Multi-Agent Systems",
+      "authors": [],
+      "affiliations": [],
+      "arxiv_id": "2607.20495",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.20495",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.20495",
+        "https://arxiv.org/pdf/2607.20495"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.20495",
+      "first_discovered_at": "2026-07-24T10:15:28+08:00",
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "paper_date": "2026-06-14T02:13:27Z",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": 91,
+      "quality_score": null,
+      "eligibility_class": null,
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "outside_30_day_window",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T10:15:28+08:00",
+          "source": "https://arxiv.org/abs/2607.20495"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 91,
+          "quality_score": null,
+          "eligibility_class": null,
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "outside_30_day_window",
+          "evaluated_at": "2026-07-24T10:15:28+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.20499",
+      "normalized_title": "execugraph a multi agent execution grounded framework for reliable backend code synthesis with large language models",
+      "title": "ExecuGraph: A Multi-Agent, Execution-Grounded Framework for Reliable Backend Code Synthesis with Large Language Models",
+      "authors": [],
+      "affiliations": [],
+      "arxiv_id": "2607.20499",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.20499",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.20499",
+        "https://arxiv.org/pdf/2607.20499"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.20499",
+      "first_discovered_at": "2026-07-24T10:15:28+08:00",
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "paper_date": "2026-06-18T05:58:17Z",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": 89,
+      "quality_score": null,
+      "eligibility_class": null,
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "outside_30_day_window",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T10:15:28+08:00",
+          "source": "https://arxiv.org/abs/2607.20499"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 89,
+          "quality_score": null,
+          "eligibility_class": null,
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "outside_30_day_window",
+          "evaluated_at": "2026-07-24T10:15:28+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.20759",
+      "normalized_title": "issuetrojanbench benchmarking ai coding agents against malicious issue requests",
+      "title": "IssueTrojanBench: Benchmarking AI Coding Agents Against Malicious Issue Requests",
+      "authors": [],
+      "affiliations": [],
+      "arxiv_id": "2607.20759",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.20759",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.20759",
+        "https://arxiv.org/pdf/2607.20759"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.20759",
+      "first_discovered_at": "2026-07-24T10:15:28+08:00",
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "paper_date": "2026-07-22",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": 91,
+      "quality_score": null,
+      "eligibility_class": null,
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "admission_evidence_insufficient",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T10:15:28+08:00",
+          "source": "https://arxiv.org/abs/2607.20759"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 91,
+          "quality_score": null,
+          "eligibility_class": null,
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "admission_evidence_insufficient",
+          "evaluated_at": "2026-07-24T10:15:28+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.20972",
+      "normalized_title": "delivery not storage cue anchored working memory as a harness property for coding agents",
+      "title": "Delivery, Not Storage: Cue-Anchored Working Memory as a Harness Property for Coding Agents",
+      "authors": [],
+      "affiliations": [],
+      "arxiv_id": "2607.20972",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.20972",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.20972",
+        "https://arxiv.org/pdf/2607.20972"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.20972",
+      "first_discovered_at": "2026-07-24T10:15:28+08:00",
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "paper_date": "2026-07-23",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": 94,
+      "quality_score": null,
+      "eligibility_class": null,
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "admission_evidence_insufficient",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T10:15:28+08:00",
+          "source": "https://arxiv.org/abs/2607.20972"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 94,
+          "quality_score": null,
+          "eligibility_class": null,
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "admission_evidence_insufficient",
+          "evaluated_at": "2026-07-24T10:15:28+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.21268",
+      "normalized_title": "pai econ claude a gated human in the loop multi agent architecture for ai assisted economic theory development",
+      "title": "pAI-Econ-claude: A Gated Human-in-the-Loop Multi-Agent Architecture for AI-Assisted Economic Theory Development",
+      "authors": [],
+      "affiliations": [],
+      "arxiv_id": "2607.21268",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.21268",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.21268",
+        "https://arxiv.org/pdf/2607.21268"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.21268",
+      "first_discovered_at": "2026-07-24T10:15:28+08:00",
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "paper_date": "2026-07-23",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": 88,
+      "quality_score": null,
+      "eligibility_class": null,
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "admission_evidence_insufficient",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T10:15:28+08:00",
+          "source": "https://arxiv.org/abs/2607.21268"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 88,
+          "quality_score": null,
+          "eligibility_class": null,
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "admission_evidence_insufficient",
+          "evaluated_at": "2026-07-24T10:15:28+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.21361",
+      "normalized_title": "fedagentke federated semantic knowledge evolution for heterogeneous agents",
+      "title": "FedAgentKE: Federated Semantic Knowledge Evolution for Heterogeneous Agents",
+      "authors": [],
+      "affiliations": [],
+      "arxiv_id": "2607.21361",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.21361",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.21361",
+        "https://arxiv.org/pdf/2607.21361"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.21361",
+      "first_discovered_at": "2026-07-24T10:15:28+08:00",
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "paper_date": "2026-07-23",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": 79,
+      "quality_score": null,
+      "eligibility_class": null,
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "admission_evidence_insufficient",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T10:15:28+08:00",
+          "source": "https://arxiv.org/abs/2607.21361"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 79,
+          "quality_score": null,
+          "eligibility_class": null,
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "admission_evidence_insufficient",
+          "evaluated_at": "2026-07-24T10:15:28+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.21495",
+      "normalized_title": "toward continuous assurance for the democratization of ai agent creation in industry",
+      "title": "Toward Continuous Assurance for the Democratization of AI Agent Creation in Industry",
+      "authors": [],
+      "affiliations": [],
+      "arxiv_id": "2607.21495",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.21495",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.21495",
+        "https://arxiv.org/pdf/2607.21495"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.21495",
+      "first_discovered_at": "2026-07-24T10:15:28+08:00",
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "paper_date": "2026-07-23T16:41:56Z",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": 96,
+      "quality_score": null,
+      "eligibility_class": null,
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "admission_evidence_insufficient",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T10:15:28+08:00",
+          "source": "https://arxiv.org/abs/2607.21495"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 96,
+          "quality_score": null,
+          "eligibility_class": null,
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "admission_evidence_insufficient",
+          "evaluated_at": "2026-07-24T10:15:28+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.21530",
+      "normalized_title": "from resource flow to executable tests petri net guided llm test generation for concurrent stateful rust apis",
+      "title": "From Resource Flow to Executable Tests: Petri-Net-Guided LLM Test Generation for Concurrent Stateful Rust APIs",
+      "authors": [],
+      "affiliations": [],
+      "arxiv_id": "2607.21530",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.21530",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.21530",
+        "https://arxiv.org/pdf/2607.21530"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.21530",
+      "first_discovered_at": "2026-07-24T10:15:28+08:00",
+      "last_checked_at": "2026-07-24T10:15:28+08:00",
+      "paper_date": "2026-07-23T17:15:53Z",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": 92,
+      "quality_score": null,
+      "eligibility_class": null,
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "admission_evidence_insufficient",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T10:15:28+08:00",
+          "source": "https://arxiv.org/abs/2607.21530"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 92,
+          "quality_score": null,
+          "eligibility_class": null,
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "admission_evidence_insufficient",
+          "evaluated_at": "2026-07-24T10:15:28+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    }
+  ],
+  "scan_state": {
+    "last_scanned_at": "2026-07-24T10:15:28+08:00",
+    "official_sources": [
+      "https://arxiv.org/list/cs.SE/new",
+      "https://arxiv.org/list/cs.DC/new",
+      "https://arxiv.org/list/cs.OS/new",
+      "https://arxiv.org/list/cs.AI/new",
+      "https://arxiv.org/list/cs.MA/new",
+      "https://arxiv.org/list/cs.CL/new",
+      "https://arxiv.org/list/cs.HC/new",
+      "https://arxiv.org/list/cs.CR/new",
+      "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+    ],
+    "selected_ids": [
+      "arxiv:2607.20911",
+      "arxiv:2607.20709",
+      "aamas2026-pjgh6650",
+      "aamas2026-jhfw8307",
+      "aamas2026-vlua1303"
+    ],
+    "eligible_inventory_ids": [
+      "aamas2026-wqmu8577"
+    ],
+    "discovered_pending_ids": [],
+    "rejected_ids": [
+      "arxiv:2607.20452",
+      "arxiv:2607.20478",
+      "arxiv:2607.20495",
+      "arxiv:2607.20499",
+      "arxiv:2607.20759",
+      "arxiv:2607.20972",
+      "arxiv:2607.21268",
+      "arxiv:2607.21361",
+      "arxiv:2607.21495",
+      "arxiv:2607.21530"
+    ],
+    "inventory_before": 1,
+    "inventory_after": 1,
+    "scan_complete": false,
+    "cursor_note": "Reviewed the 24 July official arXiv batch and completed the three AAMAS pending full-text reviews. D^3MAS remains eligible; continue official proceedings scans after the current AAMAS cursor."
+  },
+  "run_log": {
+    "run_id": "agent-workbench-architecture-v1-20260724T101528+0800",
+    "run_time": "2026-07-24T10:15:28+08:00",
+    "active_scope": "agent-workbench-architecture-v1",
+    "window_start": "2026-06-25T00:00:00+08:00",
+    "window_end": "2026-07-24T10:15:28+08:00",
+    "search_terms": [
+      "agent architecture runtime typed state events orchestration",
+      "durable workflow completion contract output validation",
+      "artifact lifecycle logical id client server resolver",
+      "MCP semantic plan verification provenance audit replay"
+    ],
+    "arxiv_categories": [
+      "cs.SE",
+      "cs.DC",
+      "cs.OS",
+      "cs.AI",
+      "cs.MA",
+      "cs.CL",
+      "cs.HC",
+      "cs.CR"
+    ],
+    "arxiv_official_page_entries_reviewed": 646,
+    "venue_scans": [
+      {
+        "venue": "AAMAS",
+        "edition": "2026",
+        "official_list_url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+      }
+    ],
+    "cache_added_count": 12,
+    "cache_updated_count": 4,
+    "cache_rejected_count": 10,
+    "hard_gate_review_count": 16,
+    "fulltext_review_count": 6,
+    "reinforcement_learning_excluded_count": 1,
+    "inventory_before": 1,
+    "inventory_after": 1,
+    "selected_count": 5,
+    "selected_ids": [
+      "arxiv:2607.20911",
+      "arxiv:2607.20709",
+      "aamas2026-pjgh6650",
+      "aamas2026-jhfw8307",
+      "aamas2026-vlua1303"
+    ],
+    "admission_counts": {
+      "A": 3,
+      "B": 2
+    },
+    "highest_recommendation": {
+      "canonical_id": "arxiv:2607.20911",
+      "title": "Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction",
+      "architecture_relevance_score": 99,
+      "quality_score": 97
+    },
+    "failures": [
+      {
+        "kind": "code_repository_unavailable",
+        "detail": "The NOOA paper-listed GitHub repository returned HTTP 404 during this run.",
+        "resolved": false
+      }
+    ],
+    "verification_notes": [
+      "five selected PDFs parsed as 30/49/3/3/3 pages",
+      "ten local PDF page images rendered and validated",
+      "A-class evidence uses IFAAMAS official proceedings only",
+      "Tencent and G2CP repositories returned HTTP 200; NOOA repository returned HTTP 404",
+      "report and index contain no scripts, CDN assets, remote images, or broken local links"
+    ],
+    "report_path": "reports/2026-07-24/2026-07-24_10-15.html",
+    "status": "success"
+  }
+}

@@ -1,0 +1,953 @@
+{
+  "run_id": "agent-workbench-architecture-v1-20260723T180713+0800",
+  "run_time": "2026-07-23T18:07:13+08:00",
+  "active_scope": "agent-workbench-architecture-v1",
+  "report_path": "reports/2026-07-23/2026-07-23_18-07.html",
+  "selected_ids": [
+    "aamas2026-hjfb4234",
+    "arxiv:2607.20300",
+    "aamas2026-jzvr6522",
+    "aamas2026-vfup8012",
+    "arxiv:2607.19682"
+  ],
+  "record_updates": {
+    "aamas2026-jzvr6522": {
+      "last_checked_at": "2026-07-23T18:07:13+08:00",
+      "local_pdf_path": "papers/aamas2026-jzvr6522/paper.pdf",
+      "doi": "10.65109/JZVR6522",
+      "venue_id": "JZVR6522",
+      "source_urls": [
+        "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+        "https://doi.org/10.65109/JZVR6522",
+        "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/JZVR6522.pdf"
+      ],
+      "pdf_url": "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/JZVR6522.pdf",
+      "scope_decision": {
+        "architecture_relevance_score": 87,
+        "quality_score": 88,
+        "eligibility_class": "A",
+        "workbench_subsystems": [
+          "orchestrator replica set",
+          "message verifier",
+          "fault isolation layer"
+        ],
+        "failure_modes": [
+          "异常 worker 发送伪造状态污染全局决策",
+          "少量故障导致协调算法不收敛",
+          "重试副本没有多数验证就写入状态库"
+        ],
+        "exclusion_reason": null
+      }
+    },
+    "arxiv:2607.19682": {
+      "last_checked_at": "2026-07-23T18:07:13+08:00",
+      "local_pdf_path": "papers/2607.19682/paper.pdf",
+      "scope_decision": {
+        "architecture_relevance_score": 91,
+        "quality_score": 90,
+        "eligibility_class": "B",
+        "workbench_subsystems": [
+          "context retriever",
+          "deterministic scaffold generator",
+          "static verifier",
+          "completion gate"
+        ],
+        "failure_modes": [
+          "LLM 生成产物因缺少项目依赖而无法编译",
+          "脆弱脚手架使修复循环放大不确定性",
+          "仅有文件却没有可执行验证仍被误判成功"
+        ],
+        "exclusion_reason": null
+      }
+    }
+  },
+  "records": [
+    {
+      "canonical_id": "aamas2026-vfup8012",
+      "normalized_title": "heartbeat synchronization in large multi agent systems using one way communication",
+      "title": "Heartbeat Synchronization in Large Multi-Agent Systems Using One-Way Communication",
+      "authors": [
+        "Federico Bergenti",
+        "Simone Dallospedale",
+        "Stefania Monica"
+      ],
+      "affiliations": [
+        "Università di Parma",
+        "Università di Ferrara",
+        "Università di Modena e Reggio Emilia"
+      ],
+      "arxiv_id": null,
+      "arxiv_version": null,
+      "doi": "10.65109/VFUP8012",
+      "openreview_id": null,
+      "venue_id": "VFUP8012",
+      "source_type": "venue",
+      "source_urls": [
+        "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+        "https://doi.org/10.65109/VFUP8012",
+        "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/VFUP8012.pdf"
+      ],
+      "pdf_url": "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/VFUP8012.pdf",
+      "first_discovered_at": "2026-07-23T18:07:13+08:00",
+      "last_checked_at": "2026-07-23T18:07:13+08:00",
+      "paper_date": "2026-05-25",
+      "relevance_tags": [
+        "heartbeat",
+        "one-way-message",
+        "liveness",
+        "decentralized-protocol"
+      ],
+      "relevance_score": 88,
+      "quality_score": 87,
+      "eligibility_class": "A",
+      "eligibility_evidence": [
+        {
+          "kind": "official_proceedings",
+          "note": "IFAAMAS 官方 AAMAS 2026 Research Paper Track 收录 Heartbeat Synchronization 并提供正式 PDF。",
+          "url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/aamas2026-vfup8012/paper.pdf",
+      "version_history": [
+        {
+          "version": "AAMAS2026",
+          "checked_at": "2026-07-23T18:07:13+08:00",
+          "source": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 88,
+          "quality_score": 87,
+          "eligibility_class": "A",
+          "workbench_subsystems": [
+            "lease/heartbeat layer",
+            "worker liveness monitor",
+            "message bus"
+          ],
+          "failure_modes": [
+            "请求—响应式心跳互相等待导致死锁",
+            "大规模 worker 心跳窗口漂移而误判失活",
+            "集中式心跳协调器成为单点瓶颈"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-23T18:07:13+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "aamas2026-hjfb4234",
+      "normalized_title": "automatically benchmarking llm code agents through agent driven annotation and evaluation",
+      "title": "Automatically Benchmarking LLM Code Agents through Agent-driven Annotation and Evaluation",
+      "authors": [
+        "Lingyue Fu",
+        "Bolun Zhang",
+        "Hao Guan",
+        "Yaoming Zhu",
+        "Lin Qiu",
+        "Weiwen Liu",
+        "Xuezhi Cao",
+        "Xunliang Cai",
+        "Weinan Zhang",
+        "Yong Yu"
+      ],
+      "affiliations": [
+        "Shanghai Jiao Tong University",
+        "Meituan"
+      ],
+      "arxiv_id": null,
+      "arxiv_version": null,
+      "doi": "10.65109/HJFB4234",
+      "openreview_id": null,
+      "venue_id": "HJFB4234",
+      "source_type": "venue",
+      "source_urls": [
+        "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+        "https://doi.org/10.65109/HJFB4234",
+        "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/HJFB4234.pdf",
+        "https://github.com/AGI-Eval-Official/PRDBench"
+      ],
+      "pdf_url": "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/HJFB4234.pdf",
+      "first_discovered_at": "2026-07-23T18:07:13+08:00",
+      "last_checked_at": "2026-07-23T18:07:13+08:00",
+      "paper_date": "2026-05-25",
+      "relevance_tags": [
+        "completion-contract",
+        "artifact-validation",
+        "shell-interaction",
+        "file-comparison"
+      ],
+      "relevance_score": 97,
+      "quality_score": 92,
+      "eligibility_class": "A",
+      "eligibility_evidence": [
+        {
+          "kind": "official_proceedings",
+          "note": "IFAAMAS 官方 AAMAS 2026 Research Paper Track 收录 PRDBench 并提供正式 PDF。",
+          "url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/aamas2026-hjfb4234/paper.pdf",
+      "version_history": [
+        {
+          "version": "AAMAS2026",
+          "checked_at": "2026-07-23T18:07:13+08:00",
+          "source": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 97,
+          "quality_score": 92,
+          "eligibility_class": "A",
+          "workbench_subsystems": [
+            "completion verifier",
+            "artifact manifest",
+            "tool sandbox",
+            "evaluation report store"
+          ],
+          "failure_modes": [
+            "Agent 没有生成预期文件却仅凭最终文本被判成功",
+            "文件存在但内容、格式或目录结构不符合契约",
+            "修复轮破坏既有接口，状态仍被错误推进到完成"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-23T18:07:13+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.20300",
+      "normalized_title": "don t trust the label license laundering in ai supply chains",
+      "title": "Don't Trust the Label: License Laundering in AI Supply Chains",
+      "authors": [
+        "James Jewitt",
+        "Hao Li",
+        "Gopi Krishnan Rajbahadur",
+        "Bram Adams",
+        "Ahmed E. Hassan"
+      ],
+      "affiliations": [
+        "Queen's University"
+      ],
+      "arxiv_id": "2607.20300",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.20300",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.20300",
+        "https://arxiv.org/pdf/2607.20300",
+        "https://www.cs.queensu.ca/people/Ahmed/Hassan",
+        "https://www.cs.queensu.ca/news/2023/01/31/dr-ahmed-hassan-named-fellow-of-the-acm/",
+        "https://github.com/SAILResearch/LicenseLaundering/"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.20300",
+      "first_discovered_at": "2026-07-23T18:07:13+08:00",
+      "last_checked_at": "2026-07-23T18:07:13+08:00",
+      "paper_date": "2026-07-22T15:48:04Z",
+      "relevance_tags": [
+        "artifact-provenance",
+        "cross-platform-lineage",
+        "manifest",
+        "supply-chain"
+      ],
+      "relevance_score": 93,
+      "quality_score": 94,
+      "eligibility_class": "B",
+      "eligibility_evidence": [
+        {
+          "kind": "renowned_researcher_official_profile",
+          "note": "Queen's 官方页面确认 Ahmed E. Hassan 为 Canada Research Chair，官方新闻确认其为 ACM Fellow。",
+          "url": "https://www.cs.queensu.ca/news/2023/01/31/dr-ahmed-hassan-named-fellow-of-the-acm/"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2607.20300/paper.pdf",
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-23T18:07:13+08:00",
+          "source": "https://arxiv.org/abs/2607.20300"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 93,
+          "quality_score": 94,
+          "eligibility_class": "B",
+          "workbench_subsystems": [
+            "artifact store",
+            "provenance graph",
+            "link resolver",
+            "policy gate"
+          ],
+          "failure_modes": [
+            "客户端只看到下游 Artifact 标签，丢失服务器端上游来源与约束",
+            "跨平台复制后逻辑身份和 provenance 断链",
+            "本地物化成功但来源清单不完整仍被当作可交付产物"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-23T18:07:13+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "aamas2026-wqmu8577",
+      "normalized_title": "d 3mas decompose deduce and distribute for enhanced knowledge sharing in multi agent systems",
+      "title": "D^3MAS: Decompose, Deduce, and Distribute for Enhanced Knowledge Sharing in Multi-Agent Systems",
+      "authors": [
+        "Heng Zhang",
+        "Yuling Shi",
+        "Xiaodong Gu",
+        "Haochen You",
+        "Zijian Zhang",
+        "Lubin Gan",
+        "Yilei Yuan",
+        "Jin Huang"
+      ],
+      "affiliations": [
+        "South China Normal University",
+        "Shanghai Jiao Tong University",
+        "Columbia University",
+        "University of Pennsylvania",
+        "University of Science and Technology of China",
+        "University of Michigan"
+      ],
+      "arxiv_id": null,
+      "arxiv_version": null,
+      "doi": "10.65109/WQMU8577",
+      "openreview_id": null,
+      "venue_id": "WQMU8577",
+      "source_type": "venue",
+      "source_urls": [
+        "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+        "https://doi.org/10.65109/WQMU8577",
+        "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/WQMU8577.pdf"
+      ],
+      "pdf_url": "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/WQMU8577.pdf",
+      "first_discovered_at": "2026-07-23T18:07:13+08:00",
+      "last_checked_at": "2026-07-23T18:07:13+08:00",
+      "paper_date": "2026-05-25",
+      "relevance_tags": [
+        "hierarchical-orchestration",
+        "knowledge-sharing",
+        "failure-resilience"
+      ],
+      "relevance_score": 90,
+      "quality_score": 89,
+      "eligibility_class": "A",
+      "eligibility_evidence": [
+        {
+          "kind": "official_proceedings",
+          "note": "IFAAMAS 官方 AAMAS 2026 Research Paper Track 收录 D^3MAS 并提供正式 PDF。",
+          "url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/aamas2026-wqmu8577/paper.pdf",
+      "version_history": [
+        {
+          "version": "AAMAS2026",
+          "checked_at": "2026-07-23T18:07:13+08:00",
+          "source": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 90,
+          "quality_score": 89,
+          "eligibility_class": "A",
+          "workbench_subsystems": [
+            "orchestrator",
+            "shared memory",
+            "worker routing"
+          ],
+          "failure_modes": [
+            "冗余 worker 重复推理",
+            "共享记忆噪声传播",
+            "单个 Agent 失效放大到全局"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-23T18:07:13+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "aamas2026-vlua1303",
+      "normalized_title": "legomem modular procedural memory for multi agent llm systems for workflow automation",
+      "title": "LEGOMem: Modular Procedural Memory for Multi-agent LLM Systems for Workflow Automation",
+      "authors": [
+        "Dongge Han",
+        "Camille Couturier",
+        "Daniel Madrigal Diaz",
+        "Xuchao Zhang",
+        "Victor Rühle",
+        "Saravan Rajmohan"
+      ],
+      "affiliations": [
+        "Microsoft"
+      ],
+      "arxiv_id": null,
+      "arxiv_version": null,
+      "doi": "10.65109/VLUA1303",
+      "openreview_id": null,
+      "venue_id": "VLUA1303",
+      "source_type": "venue",
+      "source_urls": [
+        "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+        "https://doi.org/10.65109/VLUA1303",
+        "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/VLUA1303.pdf"
+      ],
+      "pdf_url": "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/VLUA1303.pdf",
+      "first_discovered_at": "2026-07-23T18:07:13+08:00",
+      "last_checked_at": "2026-07-23T18:07:13+08:00",
+      "paper_date": "2026-05-25",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": null,
+      "quality_score": null,
+      "eligibility_class": "A",
+      "eligibility_evidence": [
+        {
+          "kind": "official_proceedings",
+          "note": "IFAAMAS 官方 AAMAS 2026 Research Paper Track 收录 LEGOMem: Modular Procedural Memory for Multi-agent LLM Systems for Workflow Automation 并提供正式 PDF。",
+          "url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        }
+      ],
+      "state": "discovered",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "AAMAS2026",
+          "checked_at": "2026-07-23T18:07:13+08:00",
+          "source": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "discovered",
+          "architecture_relevance_score": null,
+          "quality_score": null,
+          "eligibility_class": "A",
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "fulltext_review_pending",
+          "evaluated_at": "2026-07-23T18:07:13+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "aamas2026-pjgh6650",
+      "normalized_title": "intentguard securing mcp enabled llm agents via post decision semantic plan verification",
+      "title": "IntentGuard: Securing MCP-Enabled LLM Agents via Post-Decision Semantic Plan Verification",
+      "authors": [
+        "Haoran Cheng",
+        "Yunhao Yao",
+        "Jinke Song",
+        "Zhiqiang Wang",
+        "Lan Zhang"
+      ],
+      "affiliations": [
+        "University of Science and Technology of China",
+        "Hong Kong University of Science and Technology"
+      ],
+      "arxiv_id": null,
+      "arxiv_version": null,
+      "doi": "10.65109/PJGH6650",
+      "openreview_id": null,
+      "venue_id": "PJGH6650",
+      "source_type": "venue",
+      "source_urls": [
+        "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+        "https://doi.org/10.65109/PJGH6650",
+        "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/PJGH6650.pdf"
+      ],
+      "pdf_url": "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/PJGH6650.pdf",
+      "first_discovered_at": "2026-07-23T18:07:13+08:00",
+      "last_checked_at": "2026-07-23T18:07:13+08:00",
+      "paper_date": "2026-05-25",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": null,
+      "quality_score": null,
+      "eligibility_class": "A",
+      "eligibility_evidence": [
+        {
+          "kind": "official_proceedings",
+          "note": "IFAAMAS 官方 AAMAS 2026 Research Paper Track 收录 IntentGuard: Securing MCP-Enabled LLM Agents via Post-Decision Semantic Plan Verification 并提供正式 PDF。",
+          "url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        }
+      ],
+      "state": "discovered",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "AAMAS2026",
+          "checked_at": "2026-07-23T18:07:13+08:00",
+          "source": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "discovered",
+          "architecture_relevance_score": null,
+          "quality_score": null,
+          "eligibility_class": "A",
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "fulltext_review_pending",
+          "evaluated_at": "2026-07-23T18:07:13+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "aamas2026-jhfw8307",
+      "normalized_title": "g2cp a graph grounded communication protocol for verifiable and efficient multi agent reasoning",
+      "title": "G2CP: A Graph-Grounded Communication Protocol for Verifiable and Efficient Multi-Agent Reasoning",
+      "authors": [
+        "Karim Ben Khaled",
+        "Davy Monticolo"
+      ],
+      "affiliations": [
+        "Université de Lorraine, LORIA"
+      ],
+      "arxiv_id": null,
+      "arxiv_version": null,
+      "doi": "10.65109/JHFW8307",
+      "openreview_id": null,
+      "venue_id": "JHFW8307",
+      "source_type": "venue",
+      "source_urls": [
+        "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+        "https://doi.org/10.65109/JHFW8307",
+        "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/JHFW8307.pdf"
+      ],
+      "pdf_url": "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/JHFW8307.pdf",
+      "first_discovered_at": "2026-07-23T18:07:13+08:00",
+      "last_checked_at": "2026-07-23T18:07:13+08:00",
+      "paper_date": "2026-05-25",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": null,
+      "quality_score": null,
+      "eligibility_class": "A",
+      "eligibility_evidence": [
+        {
+          "kind": "official_proceedings",
+          "note": "IFAAMAS 官方 AAMAS 2026 Research Paper Track 收录 G2CP: A Graph-Grounded Communication Protocol for Verifiable and Efficient Multi-Agent Reasoning 并提供正式 PDF。",
+          "url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        }
+      ],
+      "state": "discovered",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "AAMAS2026",
+          "checked_at": "2026-07-23T18:07:13+08:00",
+          "source": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "discovered",
+          "architecture_relevance_score": null,
+          "quality_score": null,
+          "eligibility_class": "A",
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "fulltext_review_pending",
+          "evaluated_at": "2026-07-23T18:07:13+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.19703",
+      "normalized_title": "bridging behavior and implementation automated java glue code generation for behavior driven development",
+      "title": "Bridging Behavior and Implementation: Automated Java Glue Code Generation for Behavior-Driven Development",
+      "authors": [
+        "Xinyu Shi",
+        "Zhou Yang",
+        "An Ran Chen"
+      ],
+      "affiliations": [],
+      "arxiv_id": "2607.19703",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.19703",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.19703"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.19703",
+      "first_discovered_at": "2026-07-23T18:07:13+08:00",
+      "last_checked_at": "2026-07-23T18:07:13+08:00",
+      "paper_date": "2026-07-22",
+      "relevance_tags": [
+        "scope-reviewed"
+      ],
+      "relevance_score": 84,
+      "quality_score": 82,
+      "eligibility_class": "none",
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "insufficient_ab_evidence",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-23T18:07:13+08:00",
+          "source": "https://arxiv.org/abs/2607.19703"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 84,
+          "quality_score": 82,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "context retriever",
+            "code generation workflow"
+          ],
+          "failure_modes": [
+            "行为规范与代码映射断裂"
+          ],
+          "exclusion_reason": "insufficient_ab_evidence",
+          "evaluated_at": "2026-07-23T18:07:13+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.19795",
+      "normalized_title": "towards automated formal verification of zkevms using llm guided constraint synthesis",
+      "title": "Towards Automated Formal Verification of zkEVMs Using LLM-Guided Constraint Synthesis",
+      "authors": [
+        "Shichen Huang",
+        "Zhenghe Jiang",
+        "Yi Jiang",
+        "Ling-I Wu",
+        "Jingyang Li",
+        "Guoqiang Li"
+      ],
+      "affiliations": [],
+      "arxiv_id": "2607.19795",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.19795",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.19795"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.19795",
+      "first_discovered_at": "2026-07-23T18:07:13+08:00",
+      "last_checked_at": "2026-07-23T18:07:13+08:00",
+      "paper_date": "2026-07-22",
+      "relevance_tags": [
+        "scope-reviewed"
+      ],
+      "relevance_score": 89,
+      "quality_score": 88,
+      "eligibility_class": "none",
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "insufficient_ab_evidence",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-23T18:07:13+08:00",
+          "source": "https://arxiv.org/abs/2607.19795"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 89,
+          "quality_score": 88,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "formal verifier",
+            "completion arbiter"
+          ],
+          "failure_modes": [
+            "语法正确输出被误当作语义正确"
+          ],
+          "exclusion_reason": "insufficient_ab_evidence",
+          "evaluated_at": "2026-07-23T18:07:13+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.20189",
+      "normalized_title": "how developers use relation chains in gerrit based review ecosystems an empirical study across three open source ecosystems",
+      "title": "How Developers Use Relation Chains in Gerrit-Based Review Ecosystems: An Empirical Study Across Three Open-Source Ecosystems",
+      "authors": [
+        "Ahmed Belhouchette",
+        "Moataz Chouchen",
+        "Marouene Chaieb",
+        "Mohammad Hamdaqa",
+        "Abdelwahab Hamou-Lhadj"
+      ],
+      "affiliations": [],
+      "arxiv_id": "2607.20189",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.20189",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.20189"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.20189",
+      "first_discovered_at": "2026-07-23T18:07:13+08:00",
+      "last_checked_at": "2026-07-23T18:07:13+08:00",
+      "paper_date": "2026-07-22",
+      "relevance_tags": [
+        "scope-reviewed"
+      ],
+      "relevance_score": 82,
+      "quality_score": 86,
+      "eligibility_class": "none",
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "insufficient_ab_evidence",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-23T18:07:13+08:00",
+          "source": "https://arxiv.org/abs/2607.20189"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 82,
+          "quality_score": 86,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "change dependency graph",
+            "CI scheduler"
+          ],
+          "failure_modes": [
+            "依赖变更链被按单个 change 独立处理"
+          ],
+          "exclusion_reason": "insufficient_ab_evidence",
+          "evaluated_at": "2026-07-23T18:07:13+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    }
+  ],
+  "scan_state": {
+    "last_scanned_at": "2026-07-23T18:07:13+08:00",
+    "official_sources": [
+      "https://arxiv.org/list/cs.SE/new",
+      "https://arxiv.org/list/cs.DC/new",
+      "https://arxiv.org/list/cs.OS/new",
+      "https://arxiv.org/list/cs.AI/new",
+      "https://arxiv.org/list/cs.MA/new",
+      "https://arxiv.org/list/cs.CL/new",
+      "https://arxiv.org/list/cs.HC/new",
+      "https://arxiv.org/list/cs.CR/new",
+      "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+    ],
+    "selected_ids": [
+      "aamas2026-hjfb4234",
+      "arxiv:2607.20300",
+      "aamas2026-jzvr6522",
+      "aamas2026-vfup8012",
+      "arxiv:2607.19682"
+    ],
+    "eligible_inventory_ids": [
+      "aamas2026-wqmu8577"
+    ],
+    "discovered_pending_ids": [
+      "aamas2026-vlua1303",
+      "aamas2026-pjgh6650",
+      "aamas2026-jhfw8307"
+    ],
+    "rejected_ids": [
+      "arxiv:2607.19703",
+      "arxiv:2607.19795",
+      "arxiv:2607.20189"
+    ],
+    "inventory_before": 3,
+    "inventory_after": 1,
+    "scan_complete": false,
+    "cursor_note": "The 23 July arXiv batch remained current. Reviewed new cs.SE candidates and resumed AAMAS 2026 proceedings. Corrected WQMU8577 to D^3MAS and created the canonical VFUP8012 Heartbeat record."
+  },
+  "run_log": {
+    "run_id": "agent-workbench-architecture-v1-20260723T180713+0800",
+    "run_time": "2026-07-23T18:07:13+08:00",
+    "active_scope": "agent-workbench-architecture-v1",
+    "window_start": "2026-06-24T00:00:00+08:00",
+    "window_end": "2026-07-23T18:07:13+08:00",
+    "search_terms": [
+      "agent architecture runtime orchestration",
+      "durable workflow heartbeat lease failure detection",
+      "artifact provenance file lifecycle client server sync",
+      "completion contract output validation"
+    ],
+    "arxiv_categories": [
+      "cs.SE",
+      "cs.DC",
+      "cs.OS",
+      "cs.AI",
+      "cs.MA",
+      "cs.CL",
+      "cs.HC",
+      "cs.CR"
+    ],
+    "arxiv_official_page_entries_reviewed": 489,
+    "venue_scans": [
+      {
+        "venue": "AAMAS",
+        "edition": "2026",
+        "official_list_url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+      }
+    ],
+    "cache_added_count": 9,
+    "cache_updated_count": 4,
+    "cache_rejected_count": 3,
+    "metadata_identity_corrections": 1,
+    "hard_gate_review_count": 10,
+    "fulltext_review_count": 9,
+    "reinforcement_learning_excluded_count": 0,
+    "inventory_before": 3,
+    "inventory_after": 1,
+    "selected_count": 5,
+    "selected_ids": [
+      "aamas2026-hjfb4234",
+      "arxiv:2607.20300",
+      "aamas2026-jzvr6522",
+      "aamas2026-vfup8012",
+      "arxiv:2607.19682"
+    ],
+    "admission_counts": {
+      "A": 3,
+      "B": 2
+    },
+    "highest_recommendation": {
+      "canonical_id": "aamas2026-hjfb4234",
+      "title": "Automatically Benchmarking LLM Code Agents through Agent-driven Annotation and Evaluation",
+      "architecture_relevance_score": 97,
+      "quality_score": 92
+    },
+    "failures": [
+      {
+        "kind": "cache_metadata_identity_mismatch",
+        "detail": "aamas2026-wqmu8577 contained Heartbeat metadata but the official WQMU8577 PDF is D^3MAS; corrected and added Heartbeat as VFUP8012.",
+        "resolved": true
+      }
+    ],
+    "verification_notes": [
+      "five selected PDFs parsed as 9/9/9/9/23 pages",
+      "ten local PDF page images rendered and validated",
+      "A-class evidence uses IFAAMAS official proceedings only",
+      "B-class evidence uses official Queen's ACM Fellow/profile evidence or Huawei Cloud affiliation",
+      "report and index contain no scripts, CDN assets, remote images, or broken local links"
+    ],
+    "report_path": "reports/2026-07-23/2026-07-23_18-07.html",
+    "status": "success"
+  }
+}

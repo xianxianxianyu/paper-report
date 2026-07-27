@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><title>Agent 工作台架构论文雷达 · 2026-07-24 14:41</title>
+<style>
+:root{--bg:#f3f6fb;--panel:#fff;--text:#172033;--muted:#5d6a7d;--line:#dce3ee;--accent:#315efb;--good:#0d7a57;--warn:#a25b09;--map:#eef4ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1420;--panel:#171f2e;--text:#edf2ff;--muted:#aeb9ca;--line:#334056;--accent:#8eabff;--good:#72d8b6;--warn:#f1bd6a;--map:#182844}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.72 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(1120px,94vw);margin:42px auto 80px}a{color:var(--accent)}h1{font-size:clamp(32px,5vw,52px);line-height:1.12;margin:.2em 0}h2{margin-top:44px}h3{font-size:25px;line-height:1.3;margin:.2em 0}
+.muted{color:var(--muted)}.hero,.paper,.note{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;margin:18px 0}
+.summary-grid,.figures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.summary-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.stat{border:1px solid var(--line);border-radius:14px;padding:14px}.stat b{display:block;font-size:26px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.tag{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:14px}
+.paper{padding:28px}.paper header{display:grid;grid-template-columns:1fr auto;gap:16px}.rank{font-weight:800;color:var(--good)}.meta{display:flex;flex-wrap:wrap;gap:7px 16px;color:var(--muted);font-size:14px}.evidence{border-left:4px solid var(--good);padding:10px 14px;background:var(--map);border-radius:8px}
+.mapping{background:var(--map);border:1px solid var(--line);border-radius:16px;padding:18px;margin:20px 0}.mapping h4{margin:0 0 8px}.mapping dl{display:grid;grid-template-columns:160px 1fr;gap:8px 16px;margin:0}.mapping dt{font-weight:800}.mapping dd{margin:0}
+figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}figure img{display:block;width:100%;height:auto}figcaption{padding:10px 12px;color:var(--muted);font-size:13px}.label{font-weight:800}.fact{color:var(--good)}.inference{color:var(--warn)}
+@media(max-width:760px){.summary-grid,.figures,.paper header{grid-template-columns:1fr}.mapping dl{grid-template-columns:1fr}.mapping dd{margin:0 0 8px}}
+@media print{body{background:#fff;color:#111}.paper,.hero,.note{break-inside:avoid;box-shadow:none}.paper{break-before:page}a{color:#111;text-decoration:none}}
+</style></head><body><main>
+<section class="hero">
+  <p class="muted">active_scope = agent-workbench-architecture-v1 · 2026-07-24 14:41 · Asia/Shanghai</p>
+  <h1>成功是“验证后提交”，链接是“身份解析后物化”</h1>
+  <p>本轮 5 篇全部为 A 类。最高推荐 <strong>SYSSPEC</strong>：它把生成、独立验证、规格 patch DAG 与可提交实现连成闭环，最直接补上问题 B 的完成契约。SkySync 覆盖问题 A 的字节物化与断点同步；AOrchestra、AppWorld-UL、D³MAS 分别补齐动态编排、人机状态机和任务—推理—记忆依赖图。</p>
+  <div class="summary-grid">
+    <div class="stat"><b>5</b><span class="muted">入选论文</span></div>
+    <div class="stat"><b>A 5 / B 0</b><span class="muted">严格准入</span></div>
+    <div class="stat"><b>1 → 0</b><span class="muted">eligible 库存</span></div>
+    <div class="stat"><b>640</b><span class="muted">arXiv 官方页条目</span></div>
+  </div>
+  <div class="tags"><span class="tag">specification + validator</span><span class="tag">logical Artifact ID</span>
+    <span class="tag">dynamic sub-agent</span><span class="tag">human-in-the-loop</span><span class="tag">graph projection</span></div>
+</section>
+<section class="note">
+  <h2>两类已知故障的首选落地</h2>
+  <p><strong>问题 B：中断后没有产物却误报成功。</strong>采用 SYSSPEC 风格双阶段完成：Agent 只能把候选 Artifact 写入 staging；独立 validator 按 ArtifactSpec 检查文件闭包、hash、schema、测试和业务不变量，签发 receipt 后由 publisher 原子提交。AOrchestra 的 Finish 只是请求提交，不能直接写 success。</p>
+  <p><strong>问题 A：服务器有文件但客户端链接或本地路径失效。</strong>采用 SkySync 的协商与 digest 校验，但身份层必须独立：任务只存 ArtifactID+version，resolver 生成短期 capability 与 manifest；客户端先临时物化、校验 digest，再原子切换本地路径并 ack。物理路径和预签名 URL 都不是 Artifact 身份。</p>
+  <p><strong>协作状态：</strong>AppWorld-UL 要求 needs_user、infeasible、committing 成为耐久状态；D³MAS 的任务/推理/记忆图只做 event store 的可重建投影，防止再造一套漂移的事实源。</p>
+</section>
+<h2>论文简报</h2>
+
+  <article class="paper" id="fast26-sysspec">
+    <header><div><div class="rank">#1 · SYSSPEC</div>
+      <h3>Sharpen the Spec, Cut the Code: A Case for Generative File System with SYSSPEC</h3></div><span class="tag">A 类</span></header>
+    <div class="meta"><span>Qingyuan Liu 等；上海交通大学</span><span>FAST 2026 · Best Paper · Distinguished Artifact Award</span>
+      <span>2026-02-24</span><span>架构 100 / 质量 99</span></div>
+    <p class="evidence"><strong>准入：</strong>USENIX FAST 2026 官方页面核验；同时获 Best Paper 与 Distinguished Artifact Award，代码页本轮返回 HTTP 200。
+      <a href="https://www.usenix.org/conference/fast26/presentation/liu-qingyuan">来源</a> · <a href="https://www.usenix.org/conference/fast26/presentation/liu-qingyuan">准入证据</a> · <a href="../../papers/fast26-sysspec/paper.pdf">本地 PDF</a> · <a href="https://github.com/LLMNativeOS/specfs-ae">代码 / 数据</a></p>
+    <p><span class="label fact">论文结论：</span>自然语言提示不足以约束文件系统这类长期演化的软件；SYSSPEC 用功能前置/后置条件和不变量、模块 rely-guarantee 接口、并发锁与顺序规范替代含混提示。</p><p><span class="label ">核心设计：</span>SpecCompiler 先生成逻辑再补并发，SpecValidator 独立验证并以错误反馈重试，SpecAssistant 帮助编写规范；演化通过作用于规范的 DAG patch 传播到实现，避免局部补丁绕开旧不变量。</p><p><span class="label ">论文证据：</span>生成的 SPECFS 在数百项回归测试上达到与手写基线相当的正确性，并集成 10 个 Ext4 真实特性；论文还报告延迟分配 patch 使 xv6 编译场景的数据写入量下降 99.9%。</p><p><span class="label inference">工程推断：</span>它不能直接证明任意工作台产物正确，但给出了问题 B 最可迁移的完成协议：Agent 输出只是候选，只有规格、清单、测试和不变量全部通过并原子发布后，任务才能变成 success。</p>
+    <div class="mapping">
+      <h4>对多 Agent 工作台的启示</h4>
+      <dl>
+        <dt>对应子系统</dt><dd>completion contract、artifact store、transactional publisher、独立 validator、orchestrator</dd>
+        <dt>具体故障</dt><dd>Agent 中断后文件缺失却误报成功；局部修补破坏旧约束；崩溃留下半提交版本或孤儿 Artifact。</dd>
+        <dt>架构原则</dt><dd>以机器可读规格和 patch DAG 为事实源；生成者与验证者分离；发布是一次可回滚的事务，不是聊天终止动作。</dd>
+        <dt>实现建议</dt><dd>定义 ArtifactSpec(expected_files, schemas, hashes, tests, preconditions, postconditions, invariants)，先在 staging 生成，独立验证器签发 receipt 后再 CAS/原子提升为可见版本。</dd>
+        <dt>验证测试 / 不变量</dt><dd>published ⇒ manifest 闭包完整、每个对象 hash 匹配、所有测试/不变量通过；commit 前崩溃仍可读取旧版本且不存在无主对象。注入漏文件、坏 hash、验证器超时和提交中断，误成功率必须为 0。</dd>
+      </dl>
+    </div>
+    <div class="figures"><figure><img src="../../papers/fast26-sysspec/assets/figure4-sysspec-overview-p6.webp" alt="Figure 4 / PDF 第 6 页：规格、三类 Agent 与生成/验证闭环"><figcaption>Figure 4 / PDF 第 6 页：规格、三类 Agent 与生成/验证闭环。© 原作者，仅用于本地研究评论。</figcaption></figure><figure><img src="../../papers/fast26-sysspec/assets/figures8-10-sysspec-validation-p12.webp" alt="Figures 8–10 / PDF 第 12 页：patch DAG、生成准确率与验证结果"><figcaption>Figures 8–10 / PDF 第 12 页：patch DAG、生成准确率与验证结果。© 原作者，仅用于本地研究评论。</figcaption></figure></div>
+  </article>
+
+  <article class="paper" id="fast26-skysync">
+    <header><div><div class="rank">#2 · SkySync</div>
+      <h3>SkySync: Accelerating File Synchronization with Collaborative Delta Generation</h3></div><span class="tag">A 类</span></header>
+    <div class="meta"><span>Zhihao Zhang 等；厦门大学、阿里云、上海交通大学、清华大学</span><span>FAST 2026</span>
+      <span>2026-02-24</span><span>架构 98 / 质量 96</span></div>
+    <p class="evidence"><strong>准入：</strong>USENIX FAST 2026 官方技术会议页面与 proceedings PDF 核验 A 类；论文未列专用开源仓库。
+      <a href="https://www.usenix.org/conference/fast26/presentation/zhang-zhihao">来源</a> · <a href="https://www.usenix.org/conference/fast26/presentation/zhang-zhihao">准入证据</a> · <a href="../../papers/fast26-skysync/paper.pdf">本地 PDF</a></p>
+    <p><span class="label fact">论文结论：</span>跨云文件同步的大头并非网络，而是客户端和服务端重复计算 chunk checksum。SkySync 复用文件系统、块设备或存储系统已有的完整性元数据来生成 delta。</p><p><span class="label ">核心设计：</span>客户端与服务端先通过 HTTP 协议协商 checksum 列表、matching tokens 与 literal bytes；固定块和内容定义块各有一套增强版 rsync/dsync 路径，存储层 metadata extractor 与同步模块解耦。</p><p><span class="label ">论文证据：</span>两台阿里云跨数据中心主机间 RTT 35ms、500Mbps，五组 25.4–221.3GB 数据集；客户端比基线快 1.2–2.0 倍，服务器计算开销最高下降 89.3%，整体同步快 1.1–2.0 倍且网络流量相当。</p><p><span class="label inference">工程推断：</span>checksum 能证明字节一致，却不能单独解决稳定身份、权限或链接有效期。问题 A 需要在 delta 协议外再包一层 logical Artifact ID、版本和 capability manifest。</p>
+    <div class="mapping">
+      <h4>对多 Agent 工作台的启示</h4>
+      <dl>
+        <dt>对应子系统</dt><dd>client sync、artifact store、sync protocol、integrity verifier、transfer cache、link resolver</dd>
+        <dt>具体故障</dt><dd>服务器文件存在，但客户端拿到旧版、残缺副本或已过期物理路径；两端 chunk 大小或 digest 算法不一致导致错误续传。</dd>
+        <dt>架构原则</dt><dd>身份与位置分离：delta 只负责传输，ArtifactID+version+digest 决定对象；协议先协商版本和校验算法，完成后显式 ack。</dd>
+        <dt>实现建议</dt><dd>resolver 返回 ArtifactID、version、size、chunking、digest algorithm、checksum manifest 与 capability expiry；客户端写临时文件、逐块验证，整体验证后原子 rename 并回传 materialized receipt。</dd>
+        <dt>验证测试 / 不变量</dt><dd>本地物化只有在完整 digest 和 version 与 manifest 一致时可见；服务器不得以路径存在替代 downloadable 状态；断点续传的每个 chunk 都必须验证。监控 stale-link、digest-mismatch 与 resume-retry 率。</dd>
+      </dl>
+    </div>
+    <div class="figures"><figure><img src="../../papers/fast26-skysync/assets/figure4-skysync-architecture-p6.webp" alt="Figure 4 / PDF 第 6 页：客户端—服务端协同 delta 架构"><figcaption>Figure 4 / PDF 第 6 页：客户端—服务端协同 delta 架构。© 原作者，仅用于本地研究评论。</figcaption></figure><figure><img src="../../papers/fast26-skysync/assets/figures7-13-skysync-results-p11.webp" alt="Figures 7–13 / PDF 第 11 页：客户端、服务端与总同步时间结果"><figcaption>Figures 7–13 / PDF 第 11 页：客户端、服务端与总同步时间结果。© 原作者，仅用于本地研究评论。</figcaption></figure></div>
+  </article>
+
+  <article class="paper" id="arxiv-2602-03786">
+    <header><div><div class="rank">#3 · AOrchestra</div>
+      <h3>AOrchestra: Automating Sub-Agent Creation for Agentic Orchestration</h3></div><span class="tag">A 类</span></header>
+    <div class="meta"><span>Jianhao Ruan 等；DeepWisdom、HKUST(GZ)、RUC、ECNU、UdeM &amp; Mila</span><span>ICML 2026 · PMLR 306</span>
+      <span>2026-02-03（v2：02-07）</span><span>架构 99 / 质量 96</span></div>
+    <p class="evidence"><strong>准入：</strong>ICML 2026 官方 Downloads/virtual poster 页面核验；代码仓库本轮返回 HTTP 200。
+      <a href="https://arxiv.org/abs/2602.03786">来源</a> · <a href="https://icml.cc/Downloads/2026">准入证据</a> · <a href="../../papers/2602.03786/paper.pdf">本地 PDF</a> · <a href="https://github.com/FoundationAgents/AOrchestra">代码 / 数据</a></p>
+    <p><span class="label fact">论文结论：</span>把子 Agent 固定成角色或仅当作隔离线程，会在开放任务中产生能力缺口或 context rot。AOrchestra 把任意执行器统一为 Instruction、Context、Tools、Model 四元组并按需创建。</p><p><span class="label ">核心设计：</span>中央 orchestrator 不执行环境动作，只能 Delegate(Φ) 或 Finish(y)；它按子任务裁剪上下文、选择最小工具集和模型。执行器返回子任务摘要、相关 Artifact/文件/引用以及错误日志。</p><p><span class="label ">论文证据：</span>Gemini-3-Flash 配置在 GAIA、Terminal-Bench 2.0、SWE-Bench Verified 上平均 pass@1 为 71.62；相对最强基线提升 16.28%，监督微调提高 11.51 个点，成本感知路由使平均成本下降 18.5%。</p><p><span class="label inference">工程推断：</span>模型发出的 Finish(y) 仍不是产物存在的证明。工作台应保留其“编排器不碰环境”的控制面边界，但让确定性 completion gate 覆盖 Finish。</p>
+    <div class="mapping">
+      <h4>对多 Agent 工作台的启示</h4>
+      <dl>
+        <dt>对应子系统</dt><dd>orchestrator、scheduler、context router、capability/tool registry、completion gate</dd>
+        <dt>具体故障</dt><dd>静态 worker 覆盖不了新子任务；错误上下文或工具授权扩散；编排器把执行器摘要当成真实文件完成。</dd>
+        <dt>架构原则</dt><dd>用类型化 SubAgentSpec 动态组合执行能力；编排控制面与环境执行面分离；子 Agent 只获得最小上下文和最小工具权限。</dd>
+        <dt>实现建议</dt><dd>落地 SubAgentSpec{instruction, contextRefs, toolAllowlist, model, budget, successContract}；结构化返回 ArtifactRef、result、logs，Finish 前由独立验证器检查 Artifact manifest。</dd>
+        <dt>验证测试 / 不变量</dt><dd>orchestrator 永远不能直接改变环境；Finish 仅在全部 required Artifact 存在、hash 可验且测试通过时接受；任何未被 manifest 引用的副作用触发告警。</dd>
+      </dl>
+    </div>
+    <div class="figures"><figure><img src="../../papers/2602.03786/assets/figure3-aorchestra-design-p4.webp" alt="Figure 3 / PDF 第 4 页：按需子 Agent、四元组与 orchestrator 设计"><figcaption>Figure 3 / PDF 第 4 页：按需子 Agent、四元组与 orchestrator 设计。© 原作者，仅用于本地研究评论。</figcaption></figure><figure><img src="../../papers/2602.03786/assets/table1-aorchestra-results-p6.webp" alt="Table 1 / PDF 第 6 页：三项 Agent benchmark 的主结果"><figcaption>Table 1 / PDF 第 6 页：三项 Agent benchmark 的主结果。© 原作者，仅用于本地研究评论。</figcaption></figure></div>
+  </article>
+
+  <article class="paper" id="arxiv-2607-20536">
+    <header><div><div class="rank">#4 · AppWorld-UL</div>
+      <h3>AppWorld-UL: Benchmarking Diverse Agent-User Interactions for Tool-Use</h3></div><span class="tag">A 类</span></header>
+    <div class="meta"><span>Junzhi Chen 等；NYU、Allen Institute for AI、USC、Stony Brook</span><span>ICML 2026 · PMLR 306</span>
+      <span>2026-07-10</span><span>架构 96 / 质量 95</span></div>
+    <p class="evidence"><strong>准入：</strong>ICML 2026 官方 Downloads/virtual poster 页面核验；项目页面本轮返回 HTTP 200。
+      <a href="https://arxiv.org/abs/2607.20536">来源</a> · <a href="https://icml.cc/Downloads/2026">准入证据</a> · <a href="../../papers/2607.20536/paper.pdf">本地 PDF</a> · <a href="https://appworld.dev/appworld-ul">代码 / 数据</a></p>
+    <p><span class="label fact">论文结论：</span>真实工具任务不是单向执行，Agent 必须区分目标欠明确、当前不可行与需要确认三类状态；只检查最终回答无法判断用户交互和真实副作用是否正确。</p><p><span class="label ">核心设计：</span>AppWorld-UL 在 9 个模拟应用、475 个有状态 API 上构造 516 个任务。每个场景受控地引入知识缺口，并用受知识边界约束的用户模拟器回答，评测程序同时检查最终数据库和应询问的信息。</p><p><span class="label ">论文证据：</span>Claude Opus 4.7 总成功率 48.6%，组合子集 35.7%，更严格的 scenario-level 组合指标仅 21.3%；即使强模型，正确发问、不可行反馈和确认仍是主要失败点。</p><p><span class="label inference">工程推断：</span>工作台任务至少需要 running、needs_user、infeasible、committing、succeeded/failed 等耐久状态；成功判定必须绑定环境 state diff，而不是对话是否自然结束。</p>
+    <div class="mapping">
+      <h4>对多 Agent 工作台的启示</h4>
+      <dl>
+        <dt>对应子系统</dt><dd>human-in-the-loop lifecycle、approval gate、state store、event log、completion evaluator</dd>
+        <dt>具体故障</dt><dd>不可逆写入没有确认；发现任务不可行却不终止；Agent 最终回复成功但环境未产生预期副作用或产生了额外副作用。</dd>
+        <dt>架构原则</dt><dd>把需澄清、不可行、待批准建模为一等状态；确认令牌绑定具体计划、前置条件、作用域和过期时间；完成评价同时覆盖交互与环境。</dd>
+        <dt>实现建议</dt><dd>定义 TaskState 与持久化 UserDecision{proposal_hash, scope, expires_at}；每个任务清单声明 expected/forbidden side effects，finalize 时对比数据库或文件系统 diff。</dd>
+        <dt>验证测试 / 不变量</dt><dd>不可逆副作用只能由与当前计划 hash 匹配且未过期的批准令牌触发；succeeded ⇒ 所有预期副作用存在、禁止副作用为零、必要问题均已询问。注入过期确认与不可行任务验证状态机。</dd>
+      </dl>
+    </div>
+    <div class="figures"><figure><img src="../../papers/2607.20536/assets/figure1-appworld-interactions-p1.webp" alt="Figure 1 / PDF 第 1 页：欠明确、不可行与需确认三类交互"><figcaption>Figure 1 / PDF 第 1 页：欠明确、不可行与需确认三类交互。© 原作者，仅用于本地研究评论。</figcaption></figure><figure><img src="../../papers/2607.20536/assets/figure2-appworld-generation-p5.webp" alt="Figure 2 / PDF 第 5 页：受控任务生成与程序化评测流程"><figcaption>Figure 2 / PDF 第 5 页：受控任务生成与程序化评测流程。© 原作者，仅用于本地研究评论。</figcaption></figure></div>
+  </article>
+
+  <article class="paper" id="aamas2026-wqmu8577">
+    <header><div><div class="rank">#5 · D³MAS</div>
+      <h3>D³MAS: Decompose, Deduce, and Distribute for Enhanced Knowledge Sharing in Multi-Agent Systems</h3></div><span class="tag">A 类</span></header>
+    <div class="meta"><span>Heng Zhang 等；华南师范大学、上海交通大学、Columbia、UPenn、USTC、Michigan</span><span>AAMAS 2026 Research Paper · DOI 10.65109/WQMU8577</span>
+      <span>2026-05-25</span><span>架构 90 / 质量 89</span></div>
+    <p class="evidence"><strong>准入：</strong>IFAAMAS 官方 AAMAS 2026 Research Paper Track proceedings 核验 A 类。
+      <a href="https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm">来源</a> · <a href="https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm">准入证据</a> · <a href="../../papers/aamas2026-wqmu8577/paper.pdf">本地 PDF</a></p>
+    <p><span class="label fact">论文结论：</span>多 Agent 的冗余不只发生在消息层，任务拆分、推理和记忆检索彼此脱节会叠加重复劳动。论文测得协作通信中的平均知识重复率为 47.3%。</p><p><span class="label ">核心设计：</span>D³MAS 用统一异构图连接 Decompose、Deduce、Distribute 三层。任务节点暴露依赖与分工，推理节点复用其他 Agent 的结论，分布式记忆按当前信息缺口返回最小充分知识；六类边承载上下行消息。</p><p><span class="label ">论文证据：</span>四个 benchmark 上准确率提高 8.7%–15.6%，知识冗余平均下降 46%；在 10%–30% 噪声记忆和随机 Agent 故障下保持约 80% 准确率，基线下降至约 45%。</p><p><span class="label inference">工程推断：</span>这套图不应成为第二套任务事实源。工作台可把它实现为 event store 的派生投影：节点持稳定 ID 和 provenance，重建失败时从事件流重算。</p>
+    <div class="mapping">
+      <h4>对多 Agent 工作台的启示</h4>
+      <dl>
+        <dt>对应子系统</dt><dd>orchestrator、task graph、shared memory、worker routing、observability projection</dd>
+        <dt>具体故障</dt><dd>worker 重复处理同一子任务；共享记忆把噪声扩散到全局；单 Agent 失败导致依赖链静默断裂；图与真实任务状态漂移。</dd>
+        <dt>架构原则</dt><dd>统一任务、推理和记忆的依赖标识；按信息缺口分享最小充分上下文；协作图是可重建投影，event store 才是事实源。</dd>
+        <dt>实现建议</dt><dd>为 TaskNode、ReasoningNode、MemoryNode 分配稳定 ID，边记录 producer、input_event_seq、artifact_refs 和 supersedes；调度器按依赖就绪触发，失败节点显式传播 blocked/repair。</dd>
+        <dt>验证测试 / 不变量</dt><dd>同一 scope 内原子子任务只能有一个 active owner；每个 reasoning/memory 节点可追溯到输入事件和 Artifact；投影重建后的 node/edge digest 与在线图一致。监控重复率、孤儿边、阻塞传播延迟。</dd>
+      </dl>
+    </div>
+    <div class="figures"><figure><img src="../../papers/aamas2026-wqmu8577/assets/figure2-d3mas-framework-p4.webp" alt="Figure 2 / PDF 第 4 页：任务、推理、记忆三层异构图"><figcaption>Figure 2 / PDF 第 4 页：任务、推理、记忆三层异构图。© 原作者，仅用于本地研究评论。</figcaption></figure><figure><img src="../../papers/aamas2026-wqmu8577/assets/figures4-7-d3mas-results-p8.webp" alt="Figures 4–7 / PDF 第 8 页：敏感性、故障鲁棒性、消融与成本结果"><figcaption>Figures 4–7 / PDF 第 8 页：敏感性、故障鲁棒性、消融与成本结果。© 原作者，仅用于本地研究评论。</figcaption></figure></div>
+  </article>
+
+<section class="note">
+  <h2>检索与证据边界</h2>
+  <p>刷新 cs.SE、cs.DC、cs.OS、cs.AI、cs.MA、cs.CL、cs.HC、cs.CR 最近 30 个自然日的官方 new 页面，页面合计 640 个条目（含交叉列表、替换稿和重复）；对 12 个架构候选执行硬门槛复核，并全文复核 6 篇。库存不足 5 后，继续扫描 ICML 2026 官方 Downloads/virtual poster 与 FAST 2026 官方技术会议页面；同时复用并复核 AAMAS 2026 官方 proceedings 中未发布的 D³MAS。</p>
+  <p>MAS-ProVe 虽高度相关，但核心实验把 process reward model 作为主要验证范式之一，按本 scope“奖励学习有疑问即排除”标记 reinforcement_learning_excluded。Autonomous Topology Mutation 与 MKEvolve 的首次提交早于 30 日窗口；Agentic Context Management 未核验到 A/B 准入证据。四者均入缓存 rejected，没有用于凑数。</p>
+  <p>AOrchestra、MAS-ProVe、AppWorld-UL、SYSSPEC、SkySync 的本地 PDF 均可解析；最终入选 PDF 页数为 22 / 17 / 26 / 28 / 10，共提取 10 张本地架构或结果图。AOrchestra、AppWorld-UL、SYSSPEC 项目页本轮均返回 HTTP 200；SkySync 论文未列专用代码仓库。</p>
+</section>
+</main></body></html>

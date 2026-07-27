@@ -1,0 +1,874 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-27T02:21:50.936Z",
+  "reports": [
+    {
+      "title": "Agent 工作台架构论文雷达 · 2026-07-27 10:11",
+      "timestamp": "2026-07-27 10:11",
+      "scope": "agent-workbench-architecture-v1",
+      "html": "reports/2026-07-27/2026-07-27_10-11.html",
+      "markdown": "research-markdown/reports/2026-07-27_2026-07-27_10-11.md",
+      "paper_count": 5
+    },
+    {
+      "title": "Agent 工作台架构论文雷达 · 2026-07-24 14:41",
+      "timestamp": "2026-07-24 14:41",
+      "scope": "agent-workbench-architecture-v1",
+      "html": "reports/2026-07-24/2026-07-24_14-41.html",
+      "markdown": "research-markdown/reports/2026-07-24_2026-07-24_14-41.md",
+      "paper_count": 5
+    },
+    {
+      "title": "Agent 工作台架构论文雷达 · 2026-07-24 10:15",
+      "timestamp": "2026-07-24 10:15",
+      "scope": "agent-workbench-architecture-v1",
+      "html": "reports/2026-07-24/2026-07-24_10-15.html",
+      "markdown": "research-markdown/reports/2026-07-24_2026-07-24_10-15.md",
+      "paper_count": 5
+    },
+    {
+      "title": "Agent 工作台架构论文雷达 · 2026-07-23 18:07",
+      "timestamp": "2026-07-23 18:07",
+      "scope": "agent-workbench-architecture-v1",
+      "html": "reports/2026-07-23/2026-07-23_18-07.html",
+      "markdown": "research-markdown/reports/2026-07-23_2026-07-23_18-07.md",
+      "paper_count": 5
+    },
+    {
+      "title": "Agent 工作台架构论文雷达 · 2026-07-23 13:41",
+      "timestamp": "2026-07-23 13:41",
+      "scope": "agent-workbench-architecture-v1",
+      "html": "reports/2026-07-23/2026-07-23_13-41.html",
+      "markdown": "research-markdown/reports/2026-07-23_2026-07-23_13-41.md",
+      "paper_count": 5
+    },
+    {
+      "title": "Agent 工作台架构论文雷达 · 2026-07-23 09:25",
+      "timestamp": "2026-07-23 09:25",
+      "scope": "agent-workbench-architecture-v1",
+      "html": "reports/2026-07-23/2026-07-23_09-25.html",
+      "markdown": "research-markdown/reports/2026-07-23_2026-07-23_09-25.md",
+      "paper_count": 5
+    },
+    {
+      "title": "Agent 工作台架构论文雷达 · 2026-07-22 18:31",
+      "timestamp": "2026-07-22 18:31",
+      "scope": "agent-workbench-architecture-v1",
+      "html": "reports/2026-07-22/2026-07-22_18-31.html",
+      "markdown": "research-markdown/reports/2026-07-22_2026-07-22_18-31.md",
+      "paper_count": 5
+    },
+    {
+      "title": "多智能体论文雷达 · 2026-07-22 17:35",
+      "timestamp": "2026-07-22 17:35",
+      "scope": "historical",
+      "html": "reports/2026-07-22/2026-07-22_17-35.html",
+      "markdown": "research-markdown/reports/2026-07-22_2026-07-22_17-35.md",
+      "paper_count": 5
+    },
+    {
+      "title": "多智能体论文雷达 · 2026-07-22 17:10",
+      "timestamp": "2026-07-22 17:10",
+      "scope": "historical",
+      "html": "reports/2026-07-22/2026-07-22_17-10.html",
+      "markdown": "research-markdown/reports/2026-07-22_2026-07-22_17-10.md",
+      "paper_count": 0
+    },
+    {
+      "title": "多智能体论文雷达 · 2026-07-22 15:08",
+      "timestamp": "2026-07-22 15:08",
+      "scope": "historical",
+      "html": "reports/2026-07-22/2026-07-22_15-08.html",
+      "markdown": "research-markdown/reports/2026-07-22_2026-07-22_15-08.md",
+      "paper_count": 0
+    },
+    {
+      "title": "多智能体论文雷达 · 2026-07-22 13:50",
+      "timestamp": "2026-07-22 13:50",
+      "scope": "historical",
+      "html": "reports/2026-07-22/2026-07-22_13-50.html",
+      "markdown": "research-markdown/reports/2026-07-22_2026-07-22_13-50.md",
+      "paper_count": 0
+    },
+    {
+      "title": "多智能体论文雷达 · 2026-07-22 09:54",
+      "timestamp": "2026-07-22 09:54",
+      "scope": "historical",
+      "html": "reports/2026-07-22/2026-07-22_09-54.html",
+      "markdown": "research-markdown/reports/2026-07-22_2026-07-22_09-54.md",
+      "paper_count": 0
+    },
+    {
+      "title": "多智能体论文雷达 · 2026-07-21 18:13",
+      "timestamp": "2026-07-21 18:13",
+      "scope": "historical",
+      "html": "reports/2026-07-21/2026-07-21_18-13.html",
+      "markdown": "research-markdown/reports/2026-07-21_2026-07-21_18-13.md",
+      "paper_count": 0
+    },
+    {
+      "title": "多智能体论文雷达 · 2026-07-21 16:21",
+      "timestamp": "2026-07-21 16:21",
+      "scope": "historical",
+      "html": "reports/2026-07-21/2026-07-21_16-21.html",
+      "markdown": "research-markdown/reports/2026-07-21_2026-07-21_16-21.md",
+      "paper_count": 0
+    },
+    {
+      "title": "多智能体论文雷达 · 2026-07-21 13:44",
+      "timestamp": "2026-07-21 13:44",
+      "scope": "historical",
+      "html": "reports/2026-07-21/2026-07-21_13-44.html",
+      "markdown": "research-markdown/reports/2026-07-21_2026-07-21_13-44.md",
+      "paper_count": 0
+    },
+    {
+      "title": "多智能体论文雷达 · 2026-07-21 12:19",
+      "timestamp": "2026-07-21 12:19",
+      "scope": "historical",
+      "html": "reports/2026-07-21/2026-07-21_12-19.html",
+      "markdown": "research-markdown/reports/2026-07-21_2026-07-21_12-19.md",
+      "paper_count": 5
+    },
+    {
+      "title": "多智能体论文雷达｜2026-07-21 11:28",
+      "timestamp": "2026-07-21 11:28",
+      "scope": "historical",
+      "html": "reports/2026-07-21/2026-07-21_11-28.html",
+      "markdown": "research-markdown/reports/2026-07-21_2026-07-21_11-28.md",
+      "paper_count": 5
+    }
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2607.22024",
+      "title": "Agent Security Needs Redefinition through a Holistic Framework",
+      "tags": [
+        "A 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-27 10:11",
+      "reportRelative": "reports/2026-07-27/2026-07-27_10-11.html",
+      "markdownRelative": "research-markdown/papers/arxiv-2607-22024.md",
+      "pdfRelative": "papers/2607.22024/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "arxiv-2607.22015",
+      "title": "Are Production Cloud Skills Adequately Tested? Measuring and Governing Skill Test Coverage in Practice",
+      "tags": [
+        "B 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-27 10:11",
+      "reportRelative": "reports/2026-07-27/2026-07-27_10-11.html",
+      "markdownRelative": "research-markdown/papers/arxiv-2607-22015.md",
+      "pdfRelative": "papers/2607.22015/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "arxiv-2607.21758",
+      "title": "HUMANLY: A Configurable and Traceable Environment for Human-AI Collaborative Writing",
+      "tags": [
+        "B 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-27 10:11",
+      "reportRelative": "reports/2026-07-27/2026-07-27_10-11.html",
+      "markdownRelative": "research-markdown/papers/arxiv-2607-21758.md",
+      "pdfRelative": "papers/2607.21758/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "arxiv-2607.21888",
+      "title": "No Snake Oil: Verifying Python Package Builds",
+      "tags": [
+        "B 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-27 10:11",
+      "reportRelative": "reports/2026-07-27/2026-07-27_10-11.html",
+      "markdownRelative": "research-markdown/papers/arxiv-2607-21888.md",
+      "pdfRelative": "papers/2607.21888/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "arxiv-2607.21746",
+      "title": "PRISM: Evaluating POSIX Storage Systems for AI Research Workflows",
+      "tags": [
+        "B 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-27 10:11",
+      "reportRelative": "reports/2026-07-27/2026-07-27_10-11.html",
+      "markdownRelative": "research-markdown/papers/arxiv-2607-21746.md",
+      "pdfRelative": "papers/2607.21746/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "arxiv-2602-03786",
+      "title": "AOrchestra: Automating Sub-Agent Creation for Agentic Orchestration",
+      "tags": [
+        "A 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-24 14:41",
+      "reportRelative": "reports/2026-07-24/2026-07-24_14-41.html",
+      "markdownRelative": "research-markdown/papers/arxiv-2602-03786.md",
+      "pdfRelative": "papers/2602.03786/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "arxiv-2607-20536",
+      "title": "AppWorld-UL: Benchmarking Diverse Agent-User Interactions for Tool-Use",
+      "tags": [
+        "A 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-24 14:41",
+      "reportRelative": "reports/2026-07-24/2026-07-24_14-41.html",
+      "markdownRelative": "research-markdown/papers/arxiv-2607-20536.md",
+      "pdfRelative": "papers/2607.20536/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "aamas2026-wqmu8577",
+      "title": "D³MAS: Decompose, Deduce, and Distribute for Enhanced Knowledge Sharing in Multi-Agent Systems",
+      "tags": [
+        "A 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-24 14:41",
+      "reportRelative": "reports/2026-07-24/2026-07-24_14-41.html",
+      "markdownRelative": "research-markdown/papers/aamas2026-wqmu8577.md",
+      "pdfRelative": "papers/aamas2026-wqmu8577/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "fast26-sysspec",
+      "title": "Sharpen the Spec, Cut the Code: A Case for Generative File System with SYSSPEC",
+      "tags": [
+        "A 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-24 14:41",
+      "reportRelative": "reports/2026-07-24/2026-07-24_14-41.html",
+      "markdownRelative": "research-markdown/papers/fast26-sysspec.md",
+      "pdfRelative": "papers/fast26-sysspec/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "fast26-skysync",
+      "title": "SkySync: Accelerating File Synchronization with Collaborative Delta Generation",
+      "tags": [
+        "A 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-24 14:41",
+      "reportRelative": "reports/2026-07-24/2026-07-24_14-41.html",
+      "markdownRelative": "research-markdown/papers/fast26-skysync.md",
+      "pdfRelative": "papers/fast26-skysync/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "aamas2026-jhfw8307",
+      "title": "G2CP: A Graph-Grounded Communication Protocol for Verifiable and Efficient Multi-Agent Reasoning",
+      "tags": [
+        "A 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-24 10:15",
+      "reportRelative": "reports/2026-07-24/2026-07-24_10-15.html",
+      "markdownRelative": "research-markdown/papers/aamas2026-jhfw8307.md",
+      "pdfRelative": "papers/aamas2026-jhfw8307/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "aamas2026-pjgh6650",
+      "title": "IntentGuard: Securing MCP-Enabled LLM Agents via Post-Decision Semantic Plan Verification",
+      "tags": [
+        "A 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-24 10:15",
+      "reportRelative": "reports/2026-07-24/2026-07-24_10-15.html",
+      "markdownRelative": "research-markdown/papers/aamas2026-pjgh6650.md",
+      "pdfRelative": "papers/aamas2026-pjgh6650/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "aamas2026-vlua1303",
+      "title": "LEGOMem: Modular Procedural Memory for Multi-agent LLM Systems for Workflow Automation",
+      "tags": [
+        "A 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-24 10:15",
+      "reportRelative": "reports/2026-07-24/2026-07-24_10-15.html",
+      "markdownRelative": "research-markdown/papers/aamas2026-vlua1303.md",
+      "pdfRelative": "papers/aamas2026-vlua1303/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "arxiv:2607.20709",
+      "title": "NVIDIA-labs OO Agents: Native Python Object-Oriented Agents",
+      "tags": [
+        "B 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-24 10:15",
+      "reportRelative": "reports/2026-07-24/2026-07-24_10-15.html",
+      "markdownRelative": "research-markdown/papers/arxiv-2607-20709.md",
+      "pdfRelative": "papers/2607.20709/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "arxiv:2607.20911",
+      "title": "Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction",
+      "tags": [
+        "B 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-24 10:15",
+      "reportRelative": "reports/2026-07-24/2026-07-24_10-15.html",
+      "markdownRelative": "research-markdown/papers/arxiv-2607-20911.md",
+      "pdfRelative": "papers/2607.20911/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "aamas2026-hjfb4234",
+      "title": "Automatically Benchmarking LLM Code Agents through Agent-driven Annotation and Evaluation",
+      "tags": [
+        "A 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-23 18:07",
+      "reportRelative": "reports/2026-07-23/2026-07-23_18-07.html",
+      "markdownRelative": "research-markdown/papers/aamas2026-hjfb4234.md",
+      "pdfRelative": "papers/aamas2026-hjfb4234/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "aamas2026-jzvr6522",
+      "title": "Byzantine Fault Tolerance in Distributed Constraint Optimization Problems",
+      "tags": [
+        "A 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-23 18:07",
+      "reportRelative": "reports/2026-07-23/2026-07-23_18-07.html",
+      "markdownRelative": "research-markdown/papers/aamas2026-jzvr6522.md",
+      "pdfRelative": "papers/aamas2026-jzvr6522/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "arxiv:2607.19682",
+      "title": "Context Matters: Improving the Practical Reliability of LLM-Based Unit Test Generation",
+      "tags": [
+        "B 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-23 18:07",
+      "reportRelative": "reports/2026-07-23/2026-07-23_18-07.html",
+      "markdownRelative": "research-markdown/papers/arxiv-2607-19682.md",
+      "pdfRelative": "papers/2607.19682/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "arxiv:2607.20300",
+      "title": "Don't Trust the Label: License Laundering in AI Supply Chains",
+      "tags": [
+        "B 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-23 18:07",
+      "reportRelative": "reports/2026-07-23/2026-07-23_18-07.html",
+      "markdownRelative": "research-markdown/papers/arxiv-2607-20300.md",
+      "pdfRelative": "papers/2607.20300/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "aamas2026-vfup8012",
+      "title": "Heartbeat Synchronization in Large Multi-Agent Systems Using One-Way Communication",
+      "tags": [
+        "A 类"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-23 18:07",
+      "reportRelative": "reports/2026-07-23/2026-07-23_18-07.html",
+      "markdownRelative": "research-markdown/papers/aamas2026-vfup8012.md",
+      "pdfRelative": "papers/aamas2026-vfup8012/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "1-coharden-同一-agent-生成的-测试通过-不是独立证明",
+      "title": "1. CoHarden：同一 Agent 生成的“测试通过”不是独立证明",
+      "tags": [
+        "B 类",
+        "架构 99 · 质量 95",
+        "Microsoft",
+        "2026-07-22"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-23 13:41",
+      "reportRelative": "reports/2026-07-23/2026-07-23_13-41.html",
+      "markdownRelative": "research-markdown/papers/1-coharden-同一-agent-生成的-测试通过-不是独立证明.md",
+      "pdfRelative": "papers/2607.19843/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "2-tracedev-让每个需求都能追到实际-artifact",
+      "title": "2. TraceDev：让每个需求都能追到实际 Artifact",
+      "tags": [
+        "A 类 · ISSTA 2026",
+        "架构 98 · 质量 94",
+        "2026-07-20"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-23 13:41",
+      "reportRelative": "reports/2026-07-23/2026-07-23_13-41.html",
+      "markdownRelative": "research-markdown/papers/2-tracedev-让每个需求都能追到实际-artifact.md",
+      "pdfRelative": "papers/2607.18886/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "3-perfagent-把-首个通过-改成-外层控制器择优提交",
+      "title": "3. PerfAgent：把“首个通过”改成“外层控制器择优提交”",
+      "tags": [
+        "B 类",
+        "架构 97 · 质量 93",
+        "IBM Research",
+        "2026-07-22"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-23 13:41",
+      "reportRelative": "reports/2026-07-23/2026-07-23_13-41.html",
+      "markdownRelative": "research-markdown/papers/3-perfagent-把-首个通过-改成-外层控制器择优提交.md",
+      "pdfRelative": "papers/2607.19653/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "4-harness-evolution-模型固定-工作台版本仍能让质量回退",
+      "title": "4. Harness Evolution：模型固定，工作台版本仍能让质量回退",
+      "tags": [
+        "B 类",
+        "架构 94 · 质量 95",
+        "Ahmed E. Hassan · ACM Fellow",
+        "v2"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-23 13:41",
+      "reportRelative": "reports/2026-07-23/2026-07-23_13-41.html",
+      "markdownRelative": "research-markdown/papers/4-harness-evolution-模型固定-工作台版本仍能让质量回退.md",
+      "pdfRelative": "papers/2607.03691/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "5-acp-把-agent-通信压缩成可验证的有限协议",
+      "title": "5. µACP：把 Agent 通信压缩成可验证的有限协议",
+      "tags": [
+        "A 类 · AAMAS 2026",
+        "架构 92 · 质量 86",
+        "Research Paper Track"
+      ],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-23 13:41",
+      "reportRelative": "reports/2026-07-23/2026-07-23_13-41.html",
+      "markdownRelative": "research-markdown/papers/5-acp-把-agent-通信压缩成可验证的有限协议.md",
+      "pdfRelative": "papers/aamas2026-phrw6922/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "receipt",
+      "title": "1. RECEIPT：把 Agent 结果当“候选”，把可重放证据当“提交”",
+      "tags": [],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-23 09:25",
+      "reportRelative": "reports/2026-07-23/2026-07-23_09-25.html",
+      "markdownRelative": "research-markdown/papers/receipt.md",
+      "pdfRelative": "papers/2607.18575/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "arbiter",
+      "title": "2. ARBITER：Agent 可以规划，但不能成为 Kubernetes principal",
+      "tags": [],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-23 09:25",
+      "reportRelative": "reports/2026-07-23/2026-07-23_09-25.html",
+      "markdownRelative": "research-markdown/papers/arbiter.md",
+      "pdfRelative": "papers/2607.19182/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "rocqstar",
+      "title": "3. RocqStar：完成不是“输出了一段文本”，而是 proof checker 接受",
+      "tags": [],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-23 09:25",
+      "reportRelative": "reports/2026-07-23/2026-07-23_09-25.html",
+      "markdownRelative": "research-markdown/papers/rocqstar.md",
+      "pdfRelative": "papers/aamas2026-zqxk7747/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "reactree",
+      "title": "4. ReAcTree：把长任务拆成可单独失败和回退的子树",
+      "tags": [],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-23 09:25",
+      "reportRelative": "reports/2026-07-23/2026-07-23_09-25.html",
+      "markdownRelative": "research-markdown/papers/reactree.md",
+      "pdfRelative": "papers/aamas2026-ucgt7089/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "streambus",
+      "title": "5. STREAMBUS：让远端文件的“可执行可用性”成为传输语义",
+      "tags": [],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-23 09:25",
+      "reportRelative": "reports/2026-07-23/2026-07-23_09-25.html",
+      "markdownRelative": "research-markdown/papers/streambus.md",
+      "pdfRelative": "papers/nsdi26-streambus/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "fractal",
+      "title": "1. Fractal：恢复“未完成的数据流”，而不是重跑整项任务",
+      "tags": [],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-22 18:31",
+      "reportRelative": "reports/2026-07-22/2026-07-22_18-31.html",
+      "markdownRelative": "research-markdown/papers/fractal.md",
+      "pdfRelative": "papers/nsdi26-fractal/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "parasync",
+      "title": "2. ParaSync：文件名是定位提示，内容哈希才是 Artifact 身份",
+      "tags": [],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-22 18:31",
+      "reportRelative": "reports/2026-07-22/2026-07-22_18-31.html",
+      "markdownRelative": "research-markdown/papers/parasync.md",
+      "pdfRelative": "papers/fast26-parasync/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "pilot",
+      "title": "3. PILOT：让恢复逻辑先在“影子世界”里失败",
+      "tags": [],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-22 18:31",
+      "reportRelative": "reports/2026-07-22/2026-07-22_18-31.html",
+      "markdownRelative": "research-markdown/papers/pilot.md",
+      "pdfRelative": "papers/nsdi26-pilot/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "agentix",
+      "title": "4. Agentix：外部中断是运行时状态，不是“Agent 还在想”",
+      "tags": [],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-22 18:31",
+      "reportRelative": "reports/2026-07-22/2026-07-22_18-31.html",
+      "markdownRelative": "research-markdown/papers/agentix.md",
+      "pdfRelative": "papers/nsdi26-agentix/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "procllm",
+      "title": "5. ProcLLM：子任务只有在 verifier 通过后才允许出队",
+      "tags": [],
+      "evidenceClass": "",
+      "architecture": true,
+      "latestTimestamp": "2026-07-22 18:31",
+      "reportRelative": "reports/2026-07-22/2026-07-22_18-31.html",
+      "markdownRelative": "research-markdown/papers/procllm.md",
+      "pdfRelative": "papers/aamas2026-vevz5917/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "groupdebate-enhancing-the-efficiency-of-multi-agent-debate-using-group-discussion",
+      "title": "GroupDebate: Enhancing the Efficiency of Multi-Agent Debate Using Group Discussion",
+      "tags": [],
+      "evidenceClass": "",
+      "architecture": false,
+      "latestTimestamp": "2026-07-22 17:35",
+      "reportRelative": "reports/2026-07-22/2026-07-22_17-35.html",
+      "markdownRelative": "research-markdown/papers/groupdebate-enhancing-the-efficiency-of-multi-agent-debate-using-group-discussion.md",
+      "pdfRelative": "papers/aamas2026-dsdx8860/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "parallelized-planning-acting-for-multi-agent-llm-systems-in-minecraft",
+      "title": "Parallelized Planning-Acting for Multi-Agent LLM Systems in Minecraft",
+      "tags": [],
+      "evidenceClass": "",
+      "architecture": false,
+      "latestTimestamp": "2026-07-22 17:35",
+      "reportRelative": "reports/2026-07-22/2026-07-22_17-35.html",
+      "markdownRelative": "research-markdown/papers/parallelized-planning-acting-for-multi-agent-llm-systems-in-minecraft.md",
+      "pdfRelative": "papers/aamas2026-exaj9853/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "regms-retrieval-grounded-multi-agent-scenario-analysis-for-climate-risk",
+      "title": "ReGMS: Retrieval-Grounded Multi-Agent Scenario Analysis for Climate Risk",
+      "tags": [],
+      "evidenceClass": "",
+      "architecture": false,
+      "latestTimestamp": "2026-07-22 17:35",
+      "reportRelative": "reports/2026-07-22/2026-07-22_17-35.html",
+      "markdownRelative": "research-markdown/papers/regms-retrieval-grounded-multi-agent-scenario-analysis-for-climate-risk.md",
+      "pdfRelative": "papers/aamas2026-ravt8220/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "reputation-as-a-solution-to-cooperation-collapse-in-llm-based-mass",
+      "title": "Reputation as a Solution to Cooperation Collapse in LLM-based MASs",
+      "tags": [],
+      "evidenceClass": "",
+      "architecture": false,
+      "latestTimestamp": "2026-07-22 17:35",
+      "reportRelative": "reports/2026-07-22/2026-07-22_17-35.html",
+      "markdownRelative": "research-markdown/papers/reputation-as-a-solution-to-cooperation-collapse-in-llm-based-mass.md",
+      "pdfRelative": "papers/aamas2026-uehn4980/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "why-and-whom-to-communicate",
+      "title": "Why and Whom to Communicate?",
+      "tags": [],
+      "evidenceClass": "",
+      "architecture": false,
+      "latestTimestamp": "2026-07-22 17:35",
+      "reportRelative": "reports/2026-07-22/2026-07-22_17-35.html",
+      "markdownRelative": "research-markdown/papers/why-and-whom-to-communicate.md",
+      "pdfRelative": "papers/aamas2026-tayo7266/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "2607-14713",
+      "title": "1. Does Multi-Agent Debate Improve AI Feedback on Research Papers?",
+      "tags": [
+        "多智能体辩论",
+        "LLM-as-a-Judge",
+        "元科学",
+        "预注册实验"
+      ],
+      "evidenceClass": "",
+      "architecture": false,
+      "latestTimestamp": "2026-07-21 12:19",
+      "reportRelative": "reports/2026-07-21/2026-07-21_12-19.html",
+      "markdownRelative": "research-markdown/papers/2607-14713.md",
+      "pdfRelative": "papers/2607.14713/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "2607-16133",
+      "title": "2. When Do Multi-Agent Systems Help? An Information Bottleneck Perspective",
+      "tags": [
+        "MAS vs SAS",
+        "信息瓶颈",
+        "通信压缩",
+        "Agent 评测"
+      ],
+      "evidenceClass": "",
+      "architecture": false,
+      "latestTimestamp": "2026-07-21 12:19",
+      "reportRelative": "reports/2026-07-21/2026-07-21_12-19.html",
+      "markdownRelative": "research-markdown/papers/2607-16133.md",
+      "pdfRelative": "papers/2607.16133/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "2607-07989",
+      "title": "3. Who Broke the System? Failure Localization in LLM-Based Multi-Agent Systems",
+      "tags": [
+        "故障定位",
+        "多智能体可靠性",
+        "Judge-Evaluator",
+        "长轨迹诊断"
+      ],
+      "evidenceClass": "",
+      "architecture": false,
+      "latestTimestamp": "2026-07-21 12:19",
+      "reportRelative": "reports/2026-07-21/2026-07-21_12-19.html",
+      "markdownRelative": "research-markdown/papers/2607-07989.md",
+      "pdfRelative": "papers/2607.07989/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "2607-11250",
+      "title": "4. Multi-Agent LLMs Fail to Explore Each Other",
+      "tags": [
+        "同伴探索",
+        "上下文 Bandit",
+        "Agent 异质性",
+        "负结果"
+      ],
+      "evidenceClass": "",
+      "architecture": false,
+      "latestTimestamp": "2026-07-21 12:19",
+      "reportRelative": "reports/2026-07-21/2026-07-21_12-19.html",
+      "markdownRelative": "research-markdown/papers/2607-11250.md",
+      "pdfRelative": "papers/2607.11250/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "2607-17266",
+      "title": "5. Debate-on-Graph: Reliable and Adaptive Reasoning of Large Language Model on Uncertain Knowledge Graph",
+      "tags": [
+        "多智能体辩论",
+        "不确定知识图谱",
+        "问答",
+        "自适应检索"
+      ],
+      "evidenceClass": "",
+      "architecture": false,
+      "latestTimestamp": "2026-07-21 12:19",
+      "reportRelative": "reports/2026-07-21/2026-07-21_12-19.html",
+      "markdownRelative": "research-markdown/papers/2607-17266.md",
+      "pdfRelative": "papers/2607.17266/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "2607-18102",
+      "title": "FinSAgent: Corpus-Aligned Multi-Agent RAG Framework for Evidence-Grounded SEC Filing Question Answering",
+      "tags": [
+        "强烈推荐",
+        "Financial QA",
+        "Multi-Agent RAG",
+        "Evidence Grounding",
+        "尚未录用的高质量预印本"
+      ],
+      "evidenceClass": "",
+      "architecture": false,
+      "latestTimestamp": "2026-07-21 11:28",
+      "reportRelative": "reports/2026-07-21/2026-07-21_11-28.html",
+      "markdownRelative": "research-markdown/papers/2607-18102.md",
+      "pdfRelative": "papers/2607.18102/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "2607-18006",
+      "title": "MADA-RL: Multi-Agent Debate-Aware Reinforcement Learning for Parameter-Efficient Reasoning in Compact Models",
+      "tags": [
+        "推荐",
+        "Multi-Agent Debate",
+        "GRPO",
+        "LoRA",
+        "TMLR 审稿中，尚未录用"
+      ],
+      "evidenceClass": "",
+      "architecture": false,
+      "latestTimestamp": "2026-07-21 11:28",
+      "reportRelative": "reports/2026-07-21/2026-07-21_11-28.html",
+      "markdownRelative": "research-markdown/papers/2607-18006.md",
+      "pdfRelative": "papers/2607.18006/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "2606-23664",
+      "title": "MAS-PromptBench: When Does Prompt Optimization Improve Multi-Agent LLM Systems?",
+      "tags": [
+        "强烈推荐",
+        "LLM MAS",
+        "Prompt Optimization",
+        "Benchmark",
+        "尚未录用的高质量预印本"
+      ],
+      "evidenceClass": "",
+      "architecture": false,
+      "latestTimestamp": "2026-07-21 11:28",
+      "reportRelative": "reports/2026-07-21/2026-07-21_11-28.html",
+      "markdownRelative": "research-markdown/papers/2606-23664.md",
+      "pdfRelative": "papers/2606.23664/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "2607-14178",
+      "title": "ReasFlow: Assisting Reasoning-Centric Scientific Discovery in Applied Mathematics via a Knowledge-Based Multi-Agent System",
+      "tags": [
+        "推荐（带保留）",
+        "AI Scientist",
+        "Verification Loop",
+        "Applied Mathematics",
+        "尚未录用的高质量预印本"
+      ],
+      "evidenceClass": "",
+      "architecture": false,
+      "latestTimestamp": "2026-07-21 11:28",
+      "reportRelative": "reports/2026-07-21/2026-07-21_11-28.html",
+      "markdownRelative": "research-markdown/papers/2607-14178.md",
+      "pdfRelative": "papers/2607.14178/paper.pdf",
+      "researchCount": 1
+    },
+    {
+      "id": "2607-17914",
+      "title": "Value-Aware Prediction for Robust Multi-Agent Coordination Under Communication Loss",
+      "tags": [
+        "推荐",
+        "MARL",
+        "Robust Communication",
+        "MPE",
+        "作者声称 IROS 2026 录用，未独立核验"
+      ],
+      "evidenceClass": "",
+      "architecture": false,
+      "latestTimestamp": "2026-07-21 11:28",
+      "reportRelative": "reports/2026-07-21/2026-07-21_11-28.html",
+      "markdownRelative": "research-markdown/papers/2607-17914.md",
+      "pdfRelative": "papers/2607.17914/paper.pdf",
+      "researchCount": 1
+    }
+  ],
+  "blogs": [
+    {
+      "title": "金融 RAG 的敌人不是没读够，而是读错了｜FinSAgent 深度分析",
+      "htmlRelative": "blogs/2026-07-21/finsagent.html",
+      "markdownRelative": "research-markdown/blogs/2026-07-21_finsagent.md"
+    },
+    {
+      "title": "别急着优化每个 Agent 的 Prompt｜MAS-PromptBench 深度分析",
+      "htmlRelative": "blogs/2026-07-21/mas-promptbench.html",
+      "markdownRelative": "research-markdown/blogs/2026-07-21_mas-promptbench.md"
+    }
+  ]
+}

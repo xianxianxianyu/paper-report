@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>多智能体论文雷达 · 2026-07-22 17:35</title>
+  <style>
+    :root{color-scheme:light dark;--bg:#f5f7fb;--card:#fff;--ink:#172033;--muted:#5f6b7a;--line:#dfe5ee;--accent:#3457d5;--soft:#edf2ff;--good:#087f5b;--warn:#9a6700;--shadow:0 10px 28px rgba(21,31,56,.08)}
+    @media(prefers-color-scheme:dark){:root{--bg:#0e1420;--card:#151d2b;--ink:#edf2fa;--muted:#aeb9ca;--line:#2d394d;--accent:#91a7ff;--soft:#1d2941;--good:#63e6be;--warn:#ffd43b;--shadow:none}}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.72 system-ui,-apple-system,"Segoe UI","Noto Sans SC",sans-serif}main{max-width:1120px;margin:auto;padding:34px 22px 64px}header,.note,.paper,.summary{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}header{padding:28px 30px;margin-bottom:18px}h1{margin:0 0 8px;font-size:clamp(28px,4vw,44px);line-height:1.18}h2{font-size:clamp(22px,3vw,31px);line-height:1.28;margin:.25rem 0}.lede{font-size:18px;color:var(--muted);margin:0}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}.stat{padding:12px 14px;border-radius:12px;background:var(--soft)}.stat b{display:block;font-size:24px}.stat span,.meta{color:var(--muted);font-size:14px}.note,.summary{padding:20px 24px;margin:18px 0}.paper{padding:26px 28px;margin:22px 0}.rank{display:flex;gap:16px;align-items:flex-start}.score{display:grid;place-items:center;min-width:64px;height:64px;border-radius:16px;background:var(--accent);color:#fff;font-size:25px;font-weight:800}.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.badge{display:inline-block;padding:3px 9px;border-radius:999px;background:var(--soft);color:var(--accent);font-size:13px;font-weight:700}.meta-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px 18px;padding:16px 0;border-bottom:1px solid var(--line)}p{margin:.85em 0}.facts strong{color:var(--good)}.judgment strong{color:var(--warn)}.links{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0 4px}.links a{color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:9px;padding:5px 9px}.figures{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}figure{margin:0;border:1px solid var(--line);border-radius:13px;overflow:hidden;background:var(--bg)}img{display:block;width:100%;height:auto}figcaption{padding:9px 11px;color:var(--muted);font-size:13px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;margin-top:12px}th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--muted);font-size:13px}.source{font-size:13px;color:var(--muted)}a{color:var(--accent)}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}footer{color:var(--muted);text-align:center;margin-top:30px;font-size:13px}
+    @media(max-width:760px){main{padding:18px 12px 42px}.stats,.meta-grid,.figures{grid-template-columns:1fr}header,.paper{padding:20px}.rank{display:block}.score{margin-bottom:12px}}
+    @media print{body{background:#fff;color:#000}main{max-width:none;padding:0}.paper,header,.note,.summary{box-shadow:none;break-inside:avoid}.links{display:none}}
+  </style>
+</head>
+<body><main>
+  <header>
+    <div class="meta">手动单轮 · 2026-07-22 17:35 CST · 检索窗口 2026-06-23—2026-07-22</div>
+    <h1>多智能体论文雷达</h1>
+    <p class="lede">近期 arXiv 无增量后，严格按自动化规则从当前最新 AAMAS 2026 正式 proceedings 补池。本轮 5 篇均为 Research Paper Track A 类论文，没有用作者自述或预印本模板代替录用证据。</p>
+    <div class="stats">
+      <div class="stat"><b>5</b><span>本轮入选</span></div>
+      <div class="stat"><b>5 A / 0 B</b><span>准入类别</span></div>
+      <div class="stat"><b>39</b><span>缓存总记录</span></div>
+      <div class="stat"><b>0</b><span>本轮结束未发布库存</span></div>
+    </div>
+  </header>
+
+  <section class="note">
+    <strong>发现与补池结论。</strong>八个 arXiv 官方分类 <code>new</code> 页面与 17:10 快照的论文 ID 集合和 SHA-256 全部一致，因此新增/重要新版为 0。IFAAMAS 的会议归档把 2026 列为 AAMAS 当前最新届次，官方 volume 标明第 25 届、ISBN 979-8-4007-2317-9；补池扫描在 5 篇合格完整研究论文入队后停止并保存游标。质量分仍按主题契合、创新、实验与证据、开放复现、应用价值综合评估，最低 82，没有因库存不足降低 70 分门槛。
+  </section>
+
+  <section class="summary">
+    <strong>本轮判断。</strong>最高推荐是 COBE：它把“为何通信”转化为可学习的双目标成本—收益前沿，而不是再加一个手调罚项。RepuNet 则提供了最值得关注的可靠性结果：信誉机制比 gossip 本身更决定长期合作是否崩溃。工程上最可直接迁移的是并行 planning/acting，但其收益与手工技能 DAG 强耦合；ReGMS 的垂直价值高，却也是证据最需要降温的一篇。
+    <div class="table-wrap"><table>
+      <thead><tr><th>论文</th><th>方向</th><th>质量</th><th>可复现性</th><th>关键风险</th></tr></thead>
+      <tbody>
+        <tr><td>COBE</td><td>MARL 通信</td><td>94</td><td>未找到公开代码</td><td>仅合成环境与同质通信成本</td></tr>
+        <tr><td>RepuNet</td><td>Agent 社会可靠性</td><td>93</td><td>代码公开</td><td>20 个模拟 Agent、信誉可被操纵</td></tr>
+        <tr><td>Parallelized Planning-Acting</td><td>具身协作</td><td>91</td><td>官方仓库公开</td><td>并行收益与技能库贡献难拆分</td></tr>
+        <tr><td>GroupDebate</td><td>辩论效率</td><td>89</td><td>未找到公开代码</td><td>会议版与 arXiv 数字不同</td></tr>
+        <tr><td>ReGMS</td><td>气候风险应用</td><td>82</td><td>未找到公开代码</td><td>部分指标由硬约束保证</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <article class="paper">
+    <div class="rank"><span class="score">94</span><div><h2>Why and Whom to Communicate?</h2><div class="badges"><span class="badge">A 类 · 最高推荐</span><span class="badge">MARL</span><span class="badge">通信成本</span></div></div></div>
+    <div class="meta-grid">
+      <div><b>作者：</b>Yi-Yu Lin, Jiahao Zhang, Xiao-Jun Zeng</div><div><b>机构：</b>University of Manchester；Huawei Technologies</div>
+      <div><b>Venue：</b>AAMAS 2026 Research Paper Track</div><div><b>DOI：</b>10.65109/TAYO7266</div>
+      <div><b>准入：</b>A 类；IFAAMAS 正式 proceedings 与 DOI</div><div><b>日期：</b>2026-05-25</div>
+    </div>
+    <div class="links"><a href="https://www.ifaamas.org/Proceedings/aamas2026/pdfs/TAYO7266.pdf">官方 PDF</a><a href="https://doi.org/10.65109/TAYO7266">DOI</a><a href="../../papers/aamas2026-tayo7266/paper.pdf">本地 PDF</a></div>
+    <p><strong>问题与方法。</strong>现有多智能体通信常以固定拓扑、门控阈值、预算或 reward penalty 控制开销，但它们没有真正回答“这一条消息为什么值得发”。COBE 把团队回报和通信占用设为两个一等目标：通信策略预测发送意图的长期收益与成本，在当前 on-policy batch 上构造经验 Pareto front，再用曲率选择 knee point，动态决定给谁发、何时发。Actor、集中式 critic 与离散通信门通过 PPO、GAE 和 straight-through Gumbel-Sigmoid 联合训练。</p>
+    <p class="facts"><strong>已验证事实。</strong>论文在 Cooperative Navigation、Predator-Prey 和 Traffic Junction 上对比 CommFormer、IC3Net、I2C、MAGIC、TarMAC 五个开放基线。COBE 在 CN 取得 −6.2±0.6 reward、39%±1.9% 通信，I2C 为 −7.3±1.2、66%±5.7%；在 PP 为 −7.2±0.7、38%±2.1%，I2C 为 −9.5±1.0、72%±2.5%。Traffic Junction medium/hard 分别只用 33%/36% 通信，reward 为 −2.8/−3.7。相同约 40% 通信下，双目标 COBE 的 CN reward −6.2，固定预算版本为 −7.8，说明改进不只是“少发消息”。</p>
+    <p><strong>作者主张。</strong>作者把曲率 knee point 解释为单位通信成本带来最大边际价值的位置，并主张这消除了人工调权重/预算。消融支持该方向：在 PP 中，中位点启发式以 47% 通信取得 −7.3，COBE 以 38% 取得 −7.2；但“无需调参”仍是相对说法，模型、训练和前沿估计本身仍有设计选择。</p>
+    <p class="judgment"><strong>独立判断与局限。</strong>这是本轮最清晰的通信控制原语，可迁移到带网络费、延迟或隐私成本的 Agent 平台。但三个环境都较小且结构简单，通信成本被归一化为同质有向边比例，没有真实带宽、延迟、丢包、异构消息大小或 critic 失真；论文也未给出可核验代码仓库。它证明的是合成 MARL 环境中的优良前沿，不是生产 Agent 网络的即插即用策略。</p>
+    <div class="figures">
+      <figure><img src="../../papers/aamas2026-tayo7266/assets/figure1-cobe-p3.webp" alt="COBE 架构页"><figcaption>Figure 1 所在页：COBE 架构与通信目标形成。来源：IFAAMAS 官方 PDF，第 3 页。© 原作者，仅用于本地研究评论。</figcaption></figure>
+      <figure><img src="../../papers/aamas2026-tayo7266/assets/table1-results-p6.webp" alt="COBE 主结果页"><figcaption>Table 1 所在页：三类环境 reward 与 Comm% 主结果。来源：IFAAMAS 官方 PDF，第 6 页。© 原作者，仅用于本地研究评论。</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="paper">
+    <div class="rank"><span class="score">93</span><div><h2>Reputation as a Solution to Cooperation Collapse in LLM-based MASs</h2><div class="badges"><span class="badge">A 类 · 强烈推荐</span><span class="badge">可靠性</span><span class="badge">Agent 社会</span></div></div></div>
+    <div class="meta-grid">
+      <div><b>作者：</b>Siyue Ren 等 8 人</div><div><b>机构：</b>Northwestern Polytechnical University、Kyushu University、SCUT、Shanghai AI Laboratory 等</div>
+      <div><b>Venue：</b>AAMAS 2026 Research Paper Track</div><div><b>DOI：</b>10.65109/UEHN4980</div>
+      <div><b>准入：</b>A 类；IFAAMAS 正式 proceedings 与 DOI</div><div><b>arXiv：</b>2505.05029</div>
+    </div>
+    <div class="links"><a href="https://www.ifaamas.org/Proceedings/aamas2026/pdfs/UEHN4980.pdf">官方 PDF</a><a href="https://doi.org/10.65109/UEHN4980">DOI</a><a href="https://arxiv.org/abs/2505.05029">arXiv</a><a href="https://github.com/RGB-0000FF/RepuNet">代码</a><a href="../../papers/aamas2026-uehn4980/paper.pdf">本地 PDF</a></div>
+    <p><strong>问题与方法。</strong>RepuNet 处理的不是无利益冲突的“协调”，而是个体理性可能摧毁集体收益的合作困境。每个 Agent 保存自我信誉和同伴信誉，直接相遇或间接 gossip 触发 LLM 更新；信誉又控制未来连边、断边和伙伴选择。这个双层闭环把 Agent 行为和社会网络共同作为状态，而不是只在 prompt 中添加“请合作”。</p>
+    <p class="facts"><strong>已验证事实。</strong>实验使用 20 个 GPT-4o mini Agent，在 Prisoner’s Dilemma、自愿节能参与、投资信任三个场景各重复 5 次。完整 RepuNet 在最后五轮的合作/参与/履约率为 0.93±0.04、0.85±0.03、0.98±0.02；完全去掉 RepuNet 后为 0.09±0.07、0.19±0.06、0.17±0.08。只去掉信誉时降到 0.46/0.29/0.26，去掉 gossip 仍有 0.90/0.81/0.96，说明信誉状态与伙伴选择是主因，gossip 只是增益。论文还报告约 90% gossip 为正向。</p>
+    <p><strong>作者主张。</strong>作者认为信誉使合作 Agent 形成簇、剥削者被社会隔离，并让个体为维护声誉自我约束。会议正文还称在三种 LLM 上做了稳健性检查，但具体附录仅在 arXiv 版，正式 9 页版本不足以独立复核全部跨模型结果。</p>
+    <p class="judgment"><strong>独立判断与局限。</strong>可复现代码和强消融使它成为本轮最扎实的 LLM-Agent 可靠性论文之一；然而 20 个模拟 Agent、五次运行仍很小，信誉内容由同一类 LLM 生成和解释，未测试伪身份、串谋、诽谤、Sybil、信誉冷启动或跨任务迁移。生产系统要采用时，应把信誉视为可审计的受攻击状态，不能直接让自然语言 gossip 决定权限或交易。</p>
+    <div class="figures">
+      <figure><img src="../../papers/aamas2026-uehn4980/assets/figure1-repunet-p2.webp" alt="RepuNet 架构页"><figcaption>Figure 1 所在页：Agent 信誉与网络演化双层闭环。来源：IFAAMAS 官方 PDF，第 2 页。© 原作者，仅用于本地研究评论。</figcaption></figure>
+      <figure><img src="../../papers/aamas2026-uehn4980/assets/table1-ablation-p8.webp" alt="RepuNet 消融结果"><figcaption>Table 1 所在页：三个合作困境的核心消融。来源：IFAAMAS 官方 PDF，第 8 页。© 原作者，仅用于本地研究评论。</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="paper">
+    <div class="rank"><span class="score">91</span><div><h2>Parallelized Planning-Acting for Multi-Agent LLM Systems in Minecraft</h2><div class="badges"><span class="badge">A 类 · 推荐</span><span class="badge">具身协作</span><span class="badge">运行时架构</span></div></div></div>
+    <div class="meta-grid">
+      <div><b>作者：</b>Yaoru Li, Shunyu Liu, Tongya Zheng, Li Sun, Mingli Song</div><div><b>机构：</b>Zhejiang University、NTU、Hangzhou City University</div>
+      <div><b>Venue：</b>AAMAS 2026 Research Paper Track</div><div><b>DOI：</b>10.65109/EXAJ9853</div>
+      <div><b>准入：</b>A 类；IFAAMAS 正式 proceedings 与 DOI</div><div><b>arXiv：</b>2503.03505</div>
+    </div>
+    <div class="links"><a href="https://www.ifaamas.org/Proceedings/aamas2026/pdfs/EXAJ9853.pdf">官方 PDF</a><a href="https://doi.org/10.65109/EXAJ9853">DOI</a><a href="https://arxiv.org/abs/2503.03505">arXiv</a><a href="https://github.com/zju-vipa/odyssey">官方仓库</a><a href="../../papers/aamas2026-exaj9853/paper.pdf">本地 PDF</a></div>
+    <p><strong>问题与方法。</strong>许多 LLM Agent 先计划、再执行，LLM 延迟期间环境继续变化。该系统为每个 Agent 拆出 planning thread 和 acting thread：规划线程读取观察、团队聊天与当前动作，把最新提案写入单槽 action buffer；执行线程运行技能，并接受由 LLM 发出的 interrupt/restart。集中式 memory 每秒更新观察、聊天与动作史，手工 DAG 技能库则递归处理采集和合成依赖，覆盖 790 多种物品。</p>
+    <p class="facts"><strong>已验证事实。</strong>在 8 个资源采集任务上，3 Agent 相对单 Agent 把 Diamond Armor 平均时间从 28.3±6.1 分钟降到 13.7±4.1，Transport System 从 37.8±12.6 降到 22.0±10.1。Boss combat 每个设置 12 次：Ender Dragon 在 3/5/10/20 Agent 下成功率为 0%/41.7%/91.7%/100%；Wither 为 41.7%/75%/100%/100%。递归分解消融后，石器、铁器、钻石任务成功率均降为 0。视觉观察在 10 Agent 时明显更差，例如 Wither 从文本的 100% 降至 66.7%，Ender Dragon 从 91.7% 降至 50%。</p>
+    <p><strong>作者主张。</strong>作者把 PVP 中的优势归因于中断机制可即时换目标、回血和沟通，并认为规划—执行重叠可隐藏 LLM 延迟。官方 GitHub 仓库明确宣布已开放与该论文对齐的 Multi-Agent Framework 和技能库，当前仓库有实质安装与任务说明。</p>
+    <p class="judgment"><strong>独立判断与局限。</strong>双线程、可抢占执行、最新值覆盖队列是可迁移的 Agent runtime 模式；但实验只使用 Qwen-Plus/Qwen-VL-Plus，且高层技能 DAG 自动承担了大量规划工作。资源与 boss 结果混合了多 Agent、并行调度、集中记忆和强手工技能库的贡献，缺少与最新 Minecraft MAS 的完整等预算对比。集中式 memory 与共享服务器在更大规模也可能成为一致性和吞吐瓶颈。</p>
+    <div class="figures">
+      <figure><img src="../../papers/aamas2026-exaj9853/assets/figure1-architecture-p3.webp" alt="并行规划执行架构"><figcaption>Figure 1 所在页：双线程、action buffer、集中记忆和技能 DAG。来源：IFAAMAS 官方 PDF，第 3 页。© 原作者，仅用于本地研究评论。</figcaption></figure>
+      <figure><img src="../../papers/aamas2026-exaj9853/assets/table2-boss-results-p7.webp" alt="Boss 战结果"><figcaption>Table 2 所在页：三类 Boss、不同 Agent 数的 12 次试验。来源：IFAAMAS 官方 PDF，第 7 页。© 原作者，仅用于本地研究评论。</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="paper">
+    <div class="rank"><span class="score">89</span><div><h2>GroupDebate: Enhancing the Efficiency of Multi-Agent Debate Using Group Discussion</h2><div class="badges"><span class="badge">A 类 · 推荐</span><span class="badge">多智能体辩论</span><span class="badge">Token 效率</span></div></div></div>
+    <div class="meta-grid">
+      <div><b>作者：</b>Tongxuan Liu 等 8 人</div><div><b>机构：</b>USTC、JD.com、CASIA、Beihang University</div>
+      <div><b>Venue：</b>AAMAS 2026 Research Paper Track</div><div><b>DOI：</b>10.65109/DSDX8860</div>
+      <div><b>准入：</b>A 类；IFAAMAS 正式 proceedings 与 DOI</div><div><b>arXiv：</b>2409.14051</div>
+    </div>
+    <div class="links"><a href="https://www.ifaamas.org/Proceedings/aamas2026/pdfs/DSDX8860.pdf">官方 PDF</a><a href="https://doi.org/10.65109/DSDX8860">DOI</a><a href="https://arxiv.org/abs/2409.14051">arXiv</a><a href="../../papers/aamas2026-dsdx8860/paper.pdf">本地 PDF</a></div>
+    <p><strong>问题与方法。</strong>全连接多轮辩论会让每个 Agent 反复读取所有输出，token 近似随 Agent 与轮次的交叉项膨胀。GroupDebate 把 M 个 Agent 分为 N 组：先组内辩论，再把各组最后摘要放入共享池，下一阶段跨组读取摘要；同时“forget”旧轮细节。作者推导 token 复杂度从 MAD 的二次交互项，变为组内项与阶段间摘要项的折中，并用组数和阶段数控制成本。</p>
+    <p class="facts"><strong>已验证事实。</strong>AAMAS 正式版使用 GPT-3.5、GPT-4、DeepSeek-R1-Distill-Qwen-32B、DeepSeek-R1、DeepSeek-V3，在 Arithmetic、GSM8K、MMLU、MATH、GPQA 上做五次独立零样本实验。相同 5 Agent、3 轮下，正式版报告 token 最大降幅依次为 34.8%/45.2%/46.9%/39.3%/30.6%。例如 GPT-4 的 MMLU：GD 为 83.7%、13.0k token，MAD 为 79.0%、20.0k；DeepSeek-R1 的 GPQA：GD 63.0%、72.9k，MAD 62.0%、148.2k。6 Agent、4 轮的 MMLU 中，3+3 分组得到 76.1%、20.3k，未分组 MAD 为 68.8%、36.0k。</p>
+    <p><strong>证据边界。</strong>arXiv 页面仍展示早期版本的更高“51.7% token 降幅、25% accuracy 提升”，而 AAMAS 正式 PDF 摘要和主结果改为最高 46.9% 与 21.9%。本报告只使用正式 proceedings 数字；这不是可互换的同一组结果。会议版未提供可核验代码仓库。</p>
+    <p class="judgment"><strong>独立判断与局限。</strong>分组加摘要是简单有效的通信拓扑压缩，且作者自己发现超过 4 轮后精度会下降、更多组不总是更好，这比“多 Agent 必然更强”的叙事可信。局限是最优 N、阶段数 S 尚未解决，token 仍显著高于单 Agent CoT；任务集中在可自动评分的推理题，不能证明在软件工程、调研或真实分工中仍保留关键少数意见。没有代码也限制了 prompt、停止条件和成本口径的复核。</p>
+    <div class="figures">
+      <figure><img src="../../papers/aamas2026-dsdx8860/assets/figure4-groupdebate-p4.webp" alt="GroupDebate 流程"><figcaption>Figure 4 所在页：组内讨论、共享摘要池和跨组阶段。来源：IFAAMAS 官方 PDF，第 4 页。© 原作者，仅用于本地研究评论。</figcaption></figure>
+      <figure><img src="../../papers/aamas2026-dsdx8860/assets/table1-results-p6.webp" alt="GroupDebate 主结果"><figcaption>Table 1 所在页：五种模型/任务的精度与 token 成本。来源：IFAAMAS 官方 PDF，第 6 页。© 原作者，仅用于本地研究评论。</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="paper">
+    <div class="rank"><span class="score">82</span><div><h2>ReGMS: Retrieval-Grounded Multi-Agent Scenario Analysis for Climate Risk</h2><div class="badges"><span class="badge">A 类 · 垂直应用</span><span class="badge">气候风险</span><span class="badge">合规与溯源</span></div></div></div>
+    <div class="meta-grid">
+      <div><b>作者：</b>Yun Wing Kiang, King Hang Lam</div><div><b>机构：</b>Department of ECE, The University of Hong Kong</div>
+      <div><b>Venue：</b>AAMAS 2026 Research Paper Track</div><div><b>DOI：</b>10.65109/RAVT8220</div>
+      <div><b>准入：</b>A 类；IFAAMAS 正式 proceedings 与 DOI</div><div><b>开放性：</b>未找到 arXiv 或公开代码</div>
+    </div>
+    <div class="links"><a href="https://www.ifaamas.org/Proceedings/aamas2026/pdfs/RAVT8220.pdf">官方 PDF</a><a href="https://doi.org/10.65109/RAVT8220">DOI</a><a href="../../papers/aamas2026-ravt8220/paper.pdf">本地 PDF</a></div>
+    <p><strong>问题与方法。</strong>ReGMS 面向 IFRS S2/TCFD 气候情景披露，把 Design、Transition、Physical、Standards、Assurance 等 Agent 串成固定 DAG。每个 Agent 从封闭的 NGFS、CMIP6/NEX-GDDP、标准条文语料中检索，关键变量被外部证据约束；Standards/Assurance 可 veto 并回退。系统使用 NGFS Phase V 的 Current Policies 与 Net Zero 2050，结合 APAC 区域的极端热/降水指标，生成 2020–2050 的转型、物理风险、缓解与适应叙事。</p>
+    <p class="facts"><strong>已验证事实。</strong>两种情景下，ReGMS 的碳价 RMSE 都为 0；Current Policies 的 hazard-adaptation Spearman ρ=0.87、gap=0.21，Single-LLM 为 0.45、0.32；Net Zero 中 ReGMS 为 0.87、0.01，而 Single-LLM 为 −0.63、1.11。MARL 版本对 hazard 对齐更好，但碳价 RMSE 为 0.9/1.3。ReGMS 的 mitigation 年增速为 1.25%/1.28%，能区分两种政策情景。论文明确说详细 ablation 因篇幅省略，合规与可追溯性也只做定性检查。</p>
+    <p><strong>作者主张。</strong>作者认为专业分工、检索和 assurance loop 能同时保持外部路径一致性、物理风险响应与合规叙事，优于一个带检索的单 LLM。其“随机博弈收敛”实际被正文限定为固定顺序、确定性提示下有限步到达约束满足状态，并不是学习策略的理论收敛。</p>
+    <p class="judgment"><strong>独立判断与局限。</strong>对企业 Agent 系统最有价值的是“数据证据→专业 Agent→标准检查→Assurance veto→引用链”这条 pipeline，不是分数本身。碳价 RMSE=0 是硬编码跟随 NGFS 的设计结果，Planner 与 Independent 同样为 0；2020–2045 的 hazard 数据缺失且不插值，使中短期物理风险证据很弱。仅两个情景、无代码、无数值合规基线、消融缺失，意味着 82 分已经包含对工程框架的价值，不能把它读成成熟的监管级工具。</p>
+    <div class="figures">
+      <figure><img src="../../papers/aamas2026-ravt8220/assets/figure1-architecture-p4.webp" alt="ReGMS 架构"><figcaption>Figure 1 所在页：检索、专业 Agent 与 Assurance 工作流。来源：IFAAMAS 官方 PDF，第 4 页。© 原作者，仅用于本地研究评论。</figcaption></figure>
+      <figure><img src="../../papers/aamas2026-ravt8220/assets/table1-results-p8.webp" alt="ReGMS 结果表"><figcaption>Table 1 所在页：两种 NGFS 情景的转型与物理风险指标。来源：IFAAMAS 官方 PDF，第 8 页。© 原作者，仅用于本地研究评论。</figcaption></figure>
+    </div>
+  </article>
+
+  <section class="note">
+    <strong>缓存与扫描摘要。</strong>本轮启动时将 34 条 <code>seen-papers.json</code> 旧记录原子迁移到 <code>paper-cache.json</code> 的 <code>published</code> 状态；历史未结构化保存的作者、机构与 A/B 证据保持空值，没有反向猜测。5 篇 AAMAS 论文以 DOI/venue ID/title 指纹去重后进入 <code>queued</code>，报告与产物验证成功后转为 <code>published</code>。AAMAS 2026 扫描游标已写入 <code>venue-scan-state.json</code>，下轮会跳过本轮五个 paper ID 后继续，不重扫或重发。
+  </section>
+  <footer>本地研究评论 · 所有论文图页版权归原作者 · 页面无脚本、无 CDN</footer>
+</main></body></html>

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><title>Agent 工作台架构论文雷达 · 2026-07-24 10:15</title>
+<style>
+:root{--bg:#f3f6fb;--panel:#fff;--text:#172033;--muted:#5d6a7d;--line:#dce3ee;--accent:#315efb;--good:#0d7a57;--warn:#a25b09;--map:#eef4ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1420;--panel:#171f2e;--text:#edf2ff;--muted:#aeb9ca;--line:#334056;--accent:#8eabff;--good:#72d8b6;--warn:#f1bd6a;--map:#182844}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.72 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(1120px,94vw);margin:42px auto 80px}a{color:var(--accent)}h1{font-size:clamp(32px,5vw,52px);line-height:1.12;margin:.2em 0}h2{margin-top:44px}h3{font-size:25px;line-height:1.3;margin:.2em 0}
+.muted{color:var(--muted)}.hero,.paper,.note{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;margin:18px 0}
+.summary-grid,.figures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.summary-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.stat{border:1px solid var(--line);border-radius:14px;padding:14px}.stat b{display:block;font-size:26px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.tag{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:14px}
+.paper{padding:28px}.paper header{display:grid;grid-template-columns:1fr auto;gap:16px}.rank{font-weight:800;color:var(--good)}.meta{display:flex;flex-wrap:wrap;gap:7px 16px;color:var(--muted);font-size:14px}.evidence{border-left:4px solid var(--good);padding:10px 14px;background:var(--map);border-radius:8px}
+.mapping{background:var(--map);border:1px solid var(--line);border-radius:16px;padding:18px;margin:20px 0}.mapping h4{margin:0 0 8px}.mapping dl{display:grid;grid-template-columns:160px 1fr;gap:8px 16px;margin:0}.mapping dt{font-weight:800}.mapping dd{margin:0}
+figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}figure img{display:block;width:100%;height:auto}figcaption{padding:10px 12px;color:var(--muted);font-size:13px}.label{font-weight:800}.fact{color:var(--good)}.inference{color:var(--warn)}
+@media(max-width:760px){.summary-grid,.figures,.paper header{grid-template-columns:1fr}.mapping dl{grid-template-columns:1fr}.mapping dd{margin:0 0 8px}}
+@media print{body{background:#fff;color:#111}.paper,.hero,.note{break-inside:avoid;box-shadow:none}.paper{break-before:page}a{color:#111;text-decoration:none}}
+</style></head><body><main>
+<section class="hero">
+  <p class="muted">active_scope = agent-workbench-architecture-v1 · 2026-07-24 10:15 · Asia/Shanghai</p>
+  <h1>“完成”必须是 Artifact 提交；“协作”必须是可重放协议</h1>
+  <p>本轮 5 篇（A 3 / B 2）。最高推荐 <strong>WorkBuddy Bench</strong>：它把聊天结束与产物完成彻底分开，用版本化任务包、声明输出路径、干净沙箱、最终 workspace 和多层 verifier 共同决定成功。NOOA 补上 runtime 的 typed termination；G²CP、IntentGuard 与 LEGOMem 分别覆盖稳定 UID/消息审计、工具调用前验证和已验证轨迹记忆。</p>
+  <div class="summary-grid">
+    <div class="stat"><b>5</b><span class="muted">入选论文</span></div>
+    <div class="stat"><b>A 3 / B 2</b><span class="muted">严格准入</span></div>
+    <div class="stat"><b>1 → 1</b><span class="muted">eligible 库存</span></div>
+    <div class="stat"><b>646</b><span class="muted">官方页面条目</span></div>
+  </div>
+  <div class="tags"><span class="tag">artifact-not-chat</span><span class="tag">typed termination</span>
+    <span class="tag">logical UID / resolver</span><span class="tag">MCP plan verification</span><span class="tag">procedural memory</span></div>
+</section>
+<section class="note">
+  <h2>本轮落地结论</h2>
+  <p><strong>问题 B（漏产物却误报成功）：</strong>采用 WorkBuddy + NOOA 的组合：task manifest 声明 required outputs，runtime 只接受带 Artifact ID、digest、证据与 verification command 的 typed TaskResult；在干净物化环境完成存在性、结构、跨文件、状态与交互验证后才能提交 success。</p>
+  <p><strong>问题 A（服务器有文件但客户端链接失效）：</strong>采用 G²CP 风格 logical UID + version + digest + signed resolver manifest；server object key、本地路径和分享 URI 都是 location，不进入任务事实身份。客户端必须用同一 manifest version 解析。</p>
+  <p><strong>工具与记忆边界：</strong>IntentGuard 在执行前用隔离上下文验证 intent/tool/parameter provenance；LEGOMem 只允许已通过 completion contract 的轨迹进入程序性记忆，并绑定 workspace revision、工具版本与过期策略。</p>
+</section>
+<h2>论文简报</h2>
+
+  <article class="paper" id="arxiv:2607.20911">
+    <header><div><div class="rank">#1 · WorkBuddy Bench</div>
+      <h3>Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction</h3></div><span class="tag">B 类</span></header>
+    <div class="meta"><span>Tencent WorkBuddy Bench Team；Youtu、Keen Security、WorkBuddy、Yunding Security Lab</span><span>arXiv:2607.20911 v1</span>
+      <span>2026-07-23</span><span>架构 99 / 质量 97</span></div>
+    <p class="evidence"><strong>准入：</strong>Tencent 官方 GitHub 组织与论文贡献者页共同核验 B 类；未声称正式录用。
+      <a href="https://arxiv.org/abs/2607.20911">来源</a> · <a href="https://github.com/Tencent/workbuddy-bench">准入证据</a> · <a href="../../papers/2607.20911/paper.pdf">本地 PDF</a> · <a href="https://github.com/Tencent/workbuddy-bench">代码 / 数据</a></p>
+    <p><span class="label fact">核验事实：</span>论文把 Code、Web、Office、Security 共 260 个任务统一为同一种可复现任务包：task.toml、instruction、environment、workspace 与 agent 不可见的 evaluation assets。每个任务先通过 baseline≤0.3、oracle=1.0 的准入门，避免初始状态已满足或参考解仍无法通过的伪任务。</p><p><span class="label ">论文设计：</span>它把完成定义在 agent 结束后的 final workspace，而非聊天文本。Web 明确采用 artifact-not-chat contract；Office 同时检查文件存在、结构、跨文件关系、状态变化、副作用与固定证据；交互式 Web 还由 agent judge 实际操作运行中的产物，验证持久化、跨状态一致性和恢复。</p><p><span class="label ">论文证据：</span>Code 80、Web 70、Office 50、Security 60 个任务在两种 harness 下各跑三次。Office 的规则权重按任务设置为 0.70–0.95；作者复核的低分样本集中出现跨文件不一致、记录缺少来源/当前状态、结构化文件不可解析和产物未验证等完成性故障。</p><p><span class="label inference">工程判断：</span>这是本轮对问题 A/B 最直接的证据。局限是 Web/Office 仍含模型 judge 偏差，Code 以 Python 为主，公开任务会逐步污染；因此工作台应借鉴任务包、manifest 和多层 verifier，而不照搬跨赛道总分或把 judge 结论当状态事实。</p>
+    <div class="mapping">
+      <h4>对多 Agent 工作台的启示</h4>
+      <dl>
+        <dt>对应子系统</dt><dd>completion verifier、artifact manifest、workspace materializer、client resolver、tool sandbox、evaluation event store</dd>
+        <dt>具体故障</dt><dd>服务器已有文件但客户端按错误路径/version 解析；Agent 只返回说明或生成部分文件，跨文件/状态不一致却误报成功。</dd>
+        <dt>架构原则</dt><dd>Artifact-not-chat；最终状态由声明产物、确定性规则、语义证据和运行中交互共同验证，成功状态不由 Agent 自报。</dd>
+        <dt>实现建议</dt><dd>任务启动时冻结 manifest(task_id, workspace_version, required_outputs, logical_artifact_id, resolver_base, verifier_set)；提交后在干净环境物化并运行存在性、哈希、结构、跨文件关系、状态/交互检查，全部通过后一次性提交 success。</dd>
+        <dt>验证测试 / 不变量</dt><dd>每个 succeeded task 的 required_outputs 必须全部可由同一 manifest version 在服务器与客户端解析；任一 fatal output、解析、跨文件或交互状态检查失败，状态不得为 succeeded。</dd>
+      </dl>
+    </div>
+    <div class="figures"><figure><img src="../../papers/2607.20911/assets/figure1-workbuddy-overview-p2.webp" alt="Figure 1 / PDF 第 2 页：统一任务包、隔离执行与四赛道总体结构"><figcaption>Figure 1 / PDF 第 2 页：统一任务包、隔离执行与四赛道总体结构。© 原作者，仅用于本地研究评论。</figcaption></figure><figure><img src="../../papers/2607.20911/assets/figure4-web-artifact-evaluation-p11.webp" alt="Figure 4 / PDF 第 11 页：从 Artifact 交付到规则、语义和交互状态验证"><figcaption>Figure 4 / PDF 第 11 页：从 Artifact 交付到规则、语义和交互状态验证。© 原作者，仅用于本地研究评论。</figcaption></figure><figure><img src="../../papers/2607.20911/assets/figure7-office-completion-flow-p14.webp" alt="Figure 7 / PDF 第 14 页：Office 最终 workspace 的规则—证据双通道完成判定"><figcaption>Figure 7 / PDF 第 14 页：Office 最终 workspace 的规则—证据双通道完成判定。© 原作者，仅用于本地研究评论。</figcaption></figure></div>
+  </article>
+
+  <article class="paper" id="arxiv:2607.20709">
+    <header><div><div class="rank">#2 · NOOA</div>
+      <h3>NVIDIA-labs OO Agents: Native Python Object-Oriented Agents</h3></div><span class="tag">B 类</span></header>
+    <div class="meta"><span>Paul Furgale 等；NVIDIA</span><span>arXiv:2607.20709 v1</span>
+      <span>2026-07-22</span><span>架构 99 / 质量 96</span></div>
+    <p class="evidence"><strong>准入：</strong>论文标题、首页版权和作者团队明确归属 NVIDIA，核验 B 类；论文所列 GitHub 地址本轮返回 404。
+      <a href="https://arxiv.org/abs/2607.20709">来源</a> · <a href="https://arxiv.org/pdf/2607.20709">准入证据</a> · <a href="../../papers/2607.20709/paper.pdf">本地 PDF</a></p>
+    <p><span class="label fact">核验事实：</span>NOOA 把 Agent 定义为普通 Python 对象：字段是显式状态，方法是能力，docstring 是提示，类型注解是输入/输出契约。带真实方法体的工作走确定性代码，省略号方法由 Predict 或 CodeAct 循环执行；asyncio 直接表达并发，不另造工作流 DSL。</p><p><span class="label ">论文设计：</span>每轮上下文由静态块、追加式 typed event history 和动态状态块组成；长历史可折叠为 summary event，但完整事件仍可查询。Agentic method 只有调用 return_result 后，结果通过返回类型验证才结束；失败会回到循环，而不是把一段无 tool call 的文本当完成。</p><p><span class="label ">论文证据：</span>在 SWE-bench Verified 上 NOOA 以 GPT-5.5 xhigh 达到 82.2%，OpenCode/PI 为 78.6%/78.2%；Terminal-Bench 2.0 high 为 73.0%，OpenCode/PI 为 60.7%/68.5%。轨迹分析指出，OpenCode 的失败试验中 77% 在十步内过早终止，而 NOOA 要求返回 root cause、证据和验证命令的 typed TaskResult。</p><p><span class="label inference">工程判断：</span>类型化终止和显式对象状态可直接修复问题 B，也能让 Artifact 引用以 live object/logical ID 存在而不是被序列化成脆弱路径。关键局限是模型代码在 Agent 自身进程执行；论文明确要求外层容器/VM/权限沙箱，当前声称的公开仓库链接也不可访问，复现性需降级。</p>
+    <div class="mapping">
+      <h4>对多 Agent 工作台的启示</h4>
+      <dl>
+        <dt>对应子系统</dt><dd>agent runtime、typed method contract、event store、state renderer、completion gate、tool sandbox</dd>
+        <dt>具体故障</dt><dd>Agent 无证据提前结束；上下文压缩丢失状态；工具结果序列化后对象身份/类型丢失；模型代码越权宿主进程。</dd>
+        <dt>架构原则</dt><dd>把 Agent loop 变成有类型输入输出的方法调用；确定性状态转换移出模型；完成必须通过返回类型、证据和验证命令契约。</dd>
+        <dt>实现建议</dt><dd>为每个 task 定义 TaskResult(status, artifact_ids, digests, evidence_refs, verification_command)；runtime 维护 append-only typed events 与显式 task object，模型代码只在外层 OS 沙箱中执行。</dd>
+        <dt>验证测试 / 不变量</dt><dd>没有通过 TaskResult schema、Artifact resolver 和 verification_command 的运行不得结束为 success；事件 tag 单调且完整，压缩只改变可见视图、不删除事实日志。</dd>
+      </dl>
+    </div>
+    <div class="figures"><figure><img src="../../papers/2607.20709/assets/figure2-codeact-loop-p5.webp" alt="Figure 2 / PDF 第 5 页：CodeAct 的上下文—执行—状态—类型化返回循环"><figcaption>Figure 2 / PDF 第 5 页：CodeAct 的上下文—执行—状态—类型化返回循环。© 原作者，仅用于本地研究评论。</figcaption></figure><figure><img src="../../papers/2607.20709/assets/figures3-4-context-events-p6.webp" alt="Figures 3–4 / PDF 第 6 页：静态/动态上下文与 typed event history"><figcaption>Figures 3–4 / PDF 第 6 页：静态/动态上下文与 typed event history。© 原作者，仅用于本地研究评论。</figcaption></figure><figure><img src="../../papers/2607.20709/assets/tables3-4-benchmark-results-p14.webp" alt="Tables 3–4 / PDF 第 14 页：SWE-bench 与 Terminal-Bench 结果"><figcaption>Tables 3–4 / PDF 第 14 页：SWE-bench 与 Terminal-Bench 结果。© 原作者，仅用于本地研究评论。</figcaption></figure></div>
+  </article>
+
+  <article class="paper" id="aamas2026-pjgh6650">
+    <header><div><div class="rank">#3 · IntentGuard / VISTA</div>
+      <h3>IntentGuard: Securing MCP-Enabled LLM Agents via Post-Decision Semantic Plan Verification</h3></div><span class="tag">A 类</span></header>
+    <div class="meta"><span>Haoran Cheng、Yunhao Yao、Jinke Song、Zhiqiang Wang、Lan Zhang</span><span>AAMAS 2026 Extended Abstract · DOI 10.65109/PJGH6650</span>
+      <span>2026-05-25</span><span>架构 99 / 质量 92</span></div>
+    <p class="evidence"><strong>准入：</strong>IFAAMAS 官方 AAMAS 2026 proceedings 独立核验 A 类。
+      <a href="https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm">来源</a> · <a href="https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm">准入证据</a> · <a href="../../papers/aamas2026-pjgh6650/paper.pdf">本地 PDF</a></p>
+    <p><span class="label fact">核验事实：</span>IntentGuard 针对 MCP Tool Metadata Poisoning：攻击者不必制造非法调用，只需让 Agent 生成语法和权限都合法、但偏离用户意图的计划。论文不继续强化被污染的规划上下文，而是在决策后、执行前增加独立语义验证。</p><p><span class="label ">论文设计：</span>VISTA 为每个动作建立 Isolated Verification Context，只保留用户请求、服务器、已选工具、该工具描述与参数；随后分别验证工具是否匹配用户意图，以及每个参数是否来自 User_Query、Tool_Default 或非法来源。任一步失败，整条计划拒绝执行。</p><p><span class="label ">论文证据：</span>MCPIntentEval 包含来自 45 个 MCP server、353 个工具、7 个 Agent 模型的 7,967 条调用响应。VISTA 在七个数据集的 F1 均超过 94.9%，代表数据集上达到 97.9%，推理耗时约 7.29 秒；使用单个 Qwen3-8B judge、三次运行。</p><p><span class="label inference">工程判断：</span>它给 tool gateway 一个清晰的 pre-commit gate，尤其适合高风险写操作。局限是三页扩展摘要、依赖单一 judge，且参数 provenance 仍由语义判断得出；因此高风险操作还需 schema、policy、授权 token 和 pre-state 的确定性校验。</p>
+    <div class="mapping">
+      <h4>对多 Agent 工作台的启示</h4>
+      <dl>
+        <dt>对应子系统</dt><dd>tool gateway、semantic plan verifier、parameter provenance checker、approval gate</dd>
+        <dt>具体故障</dt><dd>MCP metadata 注入让 Agent 选择错误工具或伪造参数来源，但调用仍合法并造成副作用。</dd>
+        <dt>架构原则</dt><dd>规划与验证上下文隔离；先冻结候选 plan，再以最小可信上下文逐步验证工具意图和参数 provenance。</dd>
+        <dt>实现建议</dt><dd>tool call 提交前生成不可变 PlanEnvelope(user_intent_hash, tool_id, args, provenance, policy_version)；验证器不读取未选工具描述，写操作还要求授权与 pre-state 匹配。</dd>
+        <dt>验证测试 / 不变量</dt><dd>任何已执行写调用都必须有通过的 intent/tool/parameter 三联验证记录；参数只能绑定用户输入、schema 默认值或已批准上一步输出，未知 provenance 必须 fail closed。</dd>
+      </dl>
+    </div>
+    <div class="figures"><figure><img src="../../papers/aamas2026-pjgh6650/assets/results-vista-verification-p2.webp" alt="Table 1 / Figures 1–2 / PDF 第 2 页：VISTA 双维验证、TPR/FPR 与开销"><figcaption>Table 1 / Figures 1–2 / PDF 第 2 页：VISTA 双维验证、TPR/FPR 与开销。© 原作者，仅用于本地研究评论。</figcaption></figure></div>
+  </article>
+
+  <article class="paper" id="aamas2026-jhfw8307">
+    <header><div><div class="rank">#4 · G²CP</div>
+      <h3>G2CP: A Graph-Grounded Communication Protocol for Verifiable and Efficient Multi-Agent Reasoning</h3></div><span class="tag">A 类</span></header>
+    <div class="meta"><span>Karim Ben Khaled、Davy Monticolo</span><span>AAMAS 2026 Extended Abstract · DOI 10.65109/JHFW8307</span>
+      <span>2026-05-25</span><span>架构 98 / 质量 91</span></div>
+    <p class="evidence"><strong>准入：</strong>IFAAMAS 官方 AAMAS 2026 proceedings 独立核验 A 类；代码仓库本轮可访问。
+      <a href="https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm">来源</a> · <a href="https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm">准入证据</a> · <a href="../../papers/aamas2026-jhfw8307/paper.pdf">本地 PDF</a> · <a href="https://github.com/karim0bkh/G2CP_AAMAS">代码 / 数据</a></p>
+    <p><span class="label fact">核验事实：</span>G²CP 用 typed graph operation 取代 Agent 间自由文本，每条消息包含 sender、receiver、performative、operation 与 conversation context。Traverse/Update 只操作稳定图 UID，Update 受 schema 与 RBAC 约束，结果携带 provenance。</p><p><span class="label ">论文设计：</span>每个 performative 创建 created→active→fulfilled/violated 的 social commitment；Confirm 必须带图证据。消息用 HMAC-SHA256 签名并写入追加式审计日志，LLM 只在用户边界做实体映射、意图分类和自然语言生成，内部协调可确定性重放。</p><p><span class="label ">论文证据：</span>在 367 节点、538 边的工业维护图上评估 521 个查询，G²CP 报告 F1 0.90、每查询 768 token、幻觉率 0.02；最强结构化基线为 0.74 F1，21 个专家案例中命中 19 个根因。样本规模和单域图仍限制泛化。</p><p><span class="label inference">工程判断：</span>这是本轮最适合解决问题 A 的协议论文：客户端链接不应携带服务器物理路径，而应携带可签名、可回放的 logical artifact UID 与图边；同一 commitment 也能把“已完成”绑定到可核验产物证据，补上问题 B。</p>
+    <div class="mapping">
+      <h4>对多 Agent 工作台的启示</h4>
+      <dl>
+        <dt>对应子系统</dt><dd>message protocol、shared knowledge graph、commitment state machine、audit log、link resolver</dd>
+        <dt>具体故障</dt><dd>handoff 语义漂移；Artifact 只剩服务器路径；Agent 声称完成但没有 fulfillment 证据；消息篡改无法追踪。</dd>
+        <dt>架构原则</dt><dd>内部协调只传类型化操作和稳定 UID；每个请求形成有终态和证据的 commitment，日志可签名、可重放。</dd>
+        <dt>实现建议</dt><dd>消息统一为 Envelope(id, sender, receiver, performative, entity_uid, operation, precondition, evidence_refs, signature)；Artifact resolver 以 entity_uid+version+digest 映射 server object、本地副本和分享 URI。</dd>
+        <dt>验证测试 / 不变量</dt><dd>同一 entity_uid/version 的 digest 跨 resolver 一致；fulfilled commitment 必须引用存在且可验证的证据节点；任何 Update 都能从 append-only log 重放并通过 schema/RBAC。</dd>
+      </dl>
+    </div>
+    <div class="figures"><figure><img src="../../papers/aamas2026-jhfw8307/assets/figure1-g2cp-protocol-results-p2.webp" alt="Figure 1 / Table 1 / PDF 第 2 页：G²CP 协议架构、审计与主结果"><figcaption>Figure 1 / Table 1 / PDF 第 2 页：G²CP 协议架构、审计与主结果。© 原作者，仅用于本地研究评论。</figcaption></figure></div>
+  </article>
+
+  <article class="paper" id="aamas2026-vlua1303">
+    <header><div><div class="rank">#5 · LEGOMem</div>
+      <h3>LEGOMem: Modular Procedural Memory for Multi-agent LLM Systems for Workflow Automation</h3></div><span class="tag">A 类</span></header>
+    <div class="meta"><span>Dongge Han 等；Microsoft</span><span>AAMAS 2026 Extended Abstract · DOI 10.65109/VLUA1303</span>
+      <span>2026-05-25</span><span>架构 95 / 质量 86</span></div>
+    <p class="evidence"><strong>准入：</strong>IFAAMAS 官方 proceedings 核验 A 类；全部作者为 Microsoft，同时满足 B。
+      <a href="https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm">来源</a> · <a href="https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm">准入证据</a> · <a href="../../papers/aamas2026-vlua1303/paper.pdf">本地 PDF</a></p>
+    <p><span class="label fact">核验事实：</span>LEGOMem 从成功执行轨迹提炼两级 procedural memory：给 orchestrator 的完整任务计划/推理，以及给专门 worker 的子任务行为和工具交互。记忆库按语义索引，推理时先帮助拆解和选 Agent，再把相关 subtask memory 分配给执行者。</p><p><span class="label ">论文设计：</span>它比较 vanilla、动态子任务检索和 query rewriting 三种策略，并把“记忆放哪儿”与“如何检索”分开消融。最稳定的结论不是某个检索器获胜，而是 orchestrator 与 task agents 同时获得角色匹配记忆，优于只给一侧。</p><p><span class="label ">论文证据：</span>OfficeBench 上，LEGOMem 相对无记忆的 LLM、混合和小模型团队分别提升 12.61、12.72、13.38 个绝对成功率点；LLM-only overall 从 45.83% 到 58.44%。结果来自三个随机种子，但仅三页扩展摘要，缺少长期漂移、错误记忆和真实恢复实验。</p><p><span class="label inference">工程判断：</span>工作台应把“成功轨迹”定义为已通过 completion contract 的事件流和 Artifact manifest，而不是 Agent 自写总结；否则会把误报成功沉淀为程序性记忆。记忆还应绑定 scope、工具版本、workspace revision 与过期策略。</p>
+    <div class="mapping">
+      <h4>对多 Agent 工作台的启示</h4>
+      <dl>
+        <dt>对应子系统</dt><dd>orchestrator memory、worker memory、trajectory distiller、memory router</dd>
+        <dt>具体故障</dt><dd>恢复后重复规划；worker 获得局部经验但 orchestrator 委派错误；错误/过期轨迹污染相似任务。</dd>
+        <dt>架构原则</dt><dd>只从已验证成功轨迹提炼记忆；完整任务记忆给 orchestrator，子任务记忆按角色和上下文分发给 worker。</dd>
+        <dt>实现建议</dt><dd>在 finalize 后异步生成 ProcedureMemory(scope, task_fingerprint, tool_versions, workspace_revision, steps, artifact_manifest, verifier_receipt, expires_at)，检索时同时检查角色与兼容性。</dd>
+        <dt>验证测试 / 不变量</dt><dd>任何可注入 procedural memory 都必须引用可复核 verifier receipt；工具/schema/workspace 主版本不兼容时不得自动注入，过期记忆只能进入候选复核。</dd>
+      </dl>
+    </div>
+    <div class="figures"><figure><img src="../../papers/aamas2026-vlua1303/assets/figure1-legomem-architecture-p1.webp" alt="Figure 1 / PDF 第 1 页：成功轨迹提炼与 orchestrator/worker 分层分配"><figcaption>Figure 1 / PDF 第 1 页：成功轨迹提炼与 orchestrator/worker 分层分配。© 原作者，仅用于本地研究评论。</figcaption></figure><figure><img src="../../papers/aamas2026-vlua1303/assets/tables-memory-placement-p2.webp" alt="Tables 1–2 / PDF 第 2 页：三种团队与记忆放置消融"><figcaption>Tables 1–2 / PDF 第 2 页：三种团队与记忆放置消融。© 原作者，仅用于本地研究评论。</figcaption></figure></div>
+  </article>
+
+<section class="note">
+  <h2>检索与证据边界</h2>
+  <p>刷新 cs.SE、cs.DC、cs.OS、cs.AI、cs.MA、cs.CL、cs.HC、cs.CR 官方 new 页面，共 646 条页面条目（含交叉列表、替换稿与重复）；继续复核 AAMAS 2026 官方 proceedings。实际硬门槛复核 16 个候选，全文复核 6 篇；AINTMA 因强化学习核心组件硬排除。</p>
+  <p>Verifier-First IaC、Workload-Aware Caching 与 ExecuGraph 的首次提交早于 30 日窗口；IssueTrojanBench、Delivery-not-Storage、pAI-Econ、FedAgentKE、Continuous Assurance 与 Petri-Net 测试生成虽相关，但没有核验到 A/B 准入证据，均入缓存 rejected。D³MAS 继续保留为 eligible 库存。</p>
+  <p>NOOA 论文声明的 GitHub 仓库在 2026-07-24 10:15（Asia/Shanghai）返回 404，因此只以本地 PDF 复核内容并降低复现性判断；WorkBuddy 与 G²CP 仓库可访问。A 类只使用 IFAAMAS 官方 proceedings。</p>
+</section>
+</main></body></html>

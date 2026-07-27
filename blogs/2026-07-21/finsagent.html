@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="从证据供应链视角深度分析 FinSAgent：金融多智能体 RAG 的关键不在 Agent 数量，而在语料对齐、检索规划和证据有效性。">
+  <title>金融 RAG 的敌人不是没读够，而是读错了｜FinSAgent 深度分析</title>
+  <style>
+    :root{--bg:#eef2ed;--paper:#fbfdf8;--ink:#172119;--muted:#5f6c62;--line:#cfdbd0;--green:#126b4f;--lime:#78a61d;--navy:#1f4168;--red:#a53e31;--gold:#9b6b09;--soft:#e4ebe2;--shadow:0 18px 55px rgba(22,54,36,.10)}
+    @media(prefers-color-scheme:dark){:root{--bg:#0d1511;--paper:#152019;--ink:#edf5ee;--muted:#afbeb2;--line:#314238;--green:#67d1a7;--lime:#b8da6c;--navy:#8fb8e9;--red:#ff9889;--gold:#e8c171;--soft:#1e2c23;--shadow:none}}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.86 Georgia,"Noto Serif SC","Songti SC","STSong",serif}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px}.topbar{font:14px/1.4 system-ui,"PingFang SC",sans-serif;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--paper) 92%,transparent);position:sticky;top:0;z-index:20;backdrop-filter:blur(12px)}.topbar .inner{width:min(1180px,92vw);margin:auto;display:flex;justify-content:space-between;gap:20px;padding:12px 0}.topbar nav{display:flex;gap:16px}.hero{padding:76px 0 52px;border-bottom:1px solid var(--line);background:linear-gradient(115deg,rgba(18,107,79,.15),transparent 50%),repeating-linear-gradient(90deg,transparent 0,transparent 79px,rgba(18,107,79,.035) 80px)}.hero-inner{width:min(1060px,92vw);margin:auto}.kicker{font:750 13px/1.3 system-ui,"PingFang SC",sans-serif;letter-spacing:.16em;color:var(--green);text-transform:uppercase}.hero h1{font-size:clamp(40px,7vw,74px);line-height:1.09;letter-spacing:-.04em;max-width:1000px;margin:.24em 0}.dek{font-size:clamp(20px,2.4vw,27px);line-height:1.55;max-width:900px;color:var(--muted)}.meta{font:14px/1.6 system-ui,"PingFang SC",sans-serif;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:28px}.layout{width:min(1180px,92vw);margin:42px auto 90px;display:grid;grid-template-columns:235px minmax(0,760px);gap:58px;justify-content:center}.toc{font:14px/1.5 system-ui,"PingFang SC",sans-serif;position:sticky;top:70px;align-self:start;border-top:3px solid var(--ink);padding-top:14px}.toc strong{display:block;margin-bottom:8px}.toc a{display:block;color:var(--muted);text-decoration:none;padding:6px 0;border-bottom:1px solid var(--line)}.toc a:hover{color:var(--green)}article{min-width:0}.lead{font-size:21px;line-height:1.9}.summary{background:var(--green);color:#f4fff8;padding:26px 30px;border-radius:3px;margin:32px 0}.summary h2{color:inherit;margin-top:0}.summary ul{margin-bottom:0}.summary b{color:#dfffca}h2{font-size:34px;line-height:1.25;margin:2.1em 0 .65em;letter-spacing:-.025em}h3{font:750 21px/1.4 system-ui,"PingFang SC",sans-serif;margin:1.7em 0 .5em}p{margin:1em 0}.dropcap:first-letter{float:left;font-size:75px;line-height:.78;padding:.12em .1em 0 0;color:var(--green);font-weight:700}.pull{font-size:28px;line-height:1.5;border-left:6px solid var(--green);margin:42px 0;padding:10px 0 10px 25px;color:var(--green)}.pipeline{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:28px 0;font:14px/1.5 system-ui,"PingFang SC",sans-serif}.pipeline div{position:relative;background:var(--paper);border:1px solid var(--line);padding:15px 13px}.pipeline div:not(:last-child):after{content:"→";position:absolute;right:-14px;top:50%;z-index:2;color:var(--green);font-weight:900}.pipeline b{display:block;color:var(--green)}.fact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}.fact{border-top:4px solid var(--green);background:var(--paper);box-shadow:var(--shadow);padding:18px}.fact strong{display:block;font:800 30px/1.1 system-ui,sans-serif;color:var(--green)}.fact span{font:14px/1.5 system-ui,"PingFang SC",sans-serif;color:var(--muted)}.data-table{width:100%;border-collapse:collapse;font:15px/1.5 system-ui,"PingFang SC",sans-serif;margin:24px 0}.data-table th,.data-table td{padding:11px;border-bottom:1px solid var(--line);text-align:left}.data-table th{border-top:2px solid var(--ink)}.good{color:var(--green);font-weight:750}.bad{color:var(--red);font-weight:750}figure{margin:38px 0;background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow)}figure img{display:block;width:100%;max-height:760px;object-fit:contain;background:#fff}figcaption{padding:14px 18px;font:13px/1.6 system-ui,"PingFang SC",sans-serif;color:var(--muted);border-top:1px solid var(--line)}.insight,.caveat,.audit{padding:20px 23px;margin:28px 0;border:1px solid var(--line);background:var(--paper)}.insight{border-left:5px solid var(--lime)}.caveat{border-left:5px solid var(--red)}.audit{border-left:5px solid var(--gold)}.insight b,.caveat b,.audit b{font-family:system-ui,"PingFang SC",sans-serif}.checklist{counter-reset:item;list-style:none;padding:0}.checklist li{counter-increment:item;position:relative;padding:16px 0 16px 58px;border-bottom:1px solid var(--line)}.checklist li:before{content:counter(item);position:absolute;left:0;top:15px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:white;font:800 15px/1 system-ui}.sourcebox{margin-top:60px;padding-top:22px;border-top:3px solid var(--ink);font:14px/1.7 system-ui,"PingFang SC",sans-serif;color:var(--muted)}.next{margin-top:46px;padding:24px;background:var(--soft);font-family:system-ui,"PingFang SC",sans-serif}.next a{font-weight:750}.badge{display:inline-block;padding:3px 9px;border:1px solid currentColor;border-radius:999px;font:12px/1.5 system-ui,sans-serif;color:var(--gold)}
+    @media(max-width:850px){.layout{grid-template-columns:1fr}.toc{position:static}.fact-grid{grid-template-columns:1fr}.pipeline{grid-template-columns:1fr}.pipeline div:not(:last-child):after{content:"↓";right:50%;top:auto;bottom:-18px}.topbar nav{display:none}.hero{padding-top:52px}.hero h1{font-size:42px}}
+    @media print{.topbar,.toc,.next{display:none}.layout{display:block;width:100%}.hero{padding:24px 0}.hero h1{font-size:44px}body{background:#fff;color:#111}figure,.fact{box-shadow:none;break-inside:avoid}a{color:#111}}
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="inner"><a href="../../index.html">多智能体论文雷达</a><nav><a href="mas-promptbench.html">← 上一篇：MAS-PromptBench</a><a href="#evidence">实验怎么看</a><a href="#playbook">落地清单</a></nav></div></header>
+  <section class="hero"><div class="hero-inner">
+    <div class="kicker">Paper Reading · Financial Agents</div>
+    <h1>金融 RAG 的敌人不是没读够，而是读错了</h1>
+    <p class="dek">FinSAgent 真正有意思的地方，不是安排了五个“金融专家”轮流发言，而是把金融问答重新定义为一条证据供应链：前端要问对语料，后端要辨别看似相关却无效的证据。</p>
+    <div class="meta"><span>论文：FinSAgent</span><span>arXiv:2607.18102v1</span><span>Chi et al.</span><span>2026-07-21 阅读笔记</span><span class="badge">尚未录用的预印本</span></div>
+  </div></section>
+
+  <main class="layout">
+    <aside class="toc"><strong>本文目录</strong><a href="#thesis">1. 不是长上下文问题</a><a href="#misalignment">2. 双端错配</a><a href="#architecture">3. 系统怎么工作</a><a href="#agents">4. Agent 分工的价值</a><a href="#evidence">5. 证据够不够硬</a><a href="#gate">6. 特征门控</a><a href="#failure">7. 错误迁移</a><a href="#limits">8. 证据缺口</a><a href="#playbook">9. 落地清单</a></aside>
+    <article>
+      <p class="lead dropcap">很多金融 RAG 系统的直觉是：文档太长，所以要切块；问题太复杂，所以多放几个 Agent；答案不够稳，所以让它们辩论。FinSAgent 提供了一个更锋利的诊断：真正的瓶颈往往不是模型“读得不够多”，而是系统从一开始就没有找到正确证据，或者把监管模板、通用风险段落当成了公司特定事实。</p>
+
+      <section class="summary">
+        <h2>先给结论</h2>
+        <ul>
+          <li><b>FinSAgent 的核心贡献是 corpus alignment，不是 Agent 数量。</b>它同时修正查询生成和证据选择两端的错配。</li>
+          <li>角色 Agent 有价值，是因为它们锚定 10-K 的信息结构并各自检索，而不是因为“多观点辩论”天然更聪明。</li>
+          <li>固定约 35 个上下文块后，完整系统仍显著提高召回，说明主要收益来自证据质量而非塞入更多文本。</li>
+          <li>论文的离线实验、消融和人工盲评较扎实；但代码未公开、两套数据私有，且线上评分的报告存在数量不一致和细节缺失。</li>
+        </ul>
+      </section>
+
+      <h2 id="thesis">1. 为什么 SEC 问答不是普通的“长文档问答”</h2>
+      <p>SEC 文件有三种同时存在、而通用 RAG 容易低估的结构性困难。</p>
+      <h3>第一，相关不等于有效</h3>
+      <p>几乎所有上市公司的 10-K 都会谈监管、网络安全、宏观风险、供应链与诉讼。一个段落与“主要风险”高度语义相关，并不代表它能回答“这家公司当前最关键的经营风险是什么”。模板化披露会制造大量高相似度的假阳性。</p>
+      <h3>第二，证据类型彼此异质</h3>
+      <p>一个判断可能同时需要 MD&amp;A 的经营叙述、Risk Factors 的风险条目、财务表格中的数字、脚注中的口径和不同年度之间的变化。把所有内容切成同质文本块，会丢失表格、年份、章节和文档位置这些关键信号。</p>
+      <h3>第三，用户问题使用的是“分析语言”，文件使用的是“披露语言”</h3>
+      <p>用户问“扩张是否可持续”，文件不会原样出现这句话；它可能分别写门店增长、资本支出、区域收入、现金流和风险敞口。问题必须先被改写成语料真正使用的结构与术语。</p>
+      <blockquote class="pull">所以，金融问答不是把更大的上下文交给更强的模型，而是让正确证据以正确顺序进入模型。</blockquote>
+
+      <h2 id="misalignment">2. 论文最重要的概念：prior–corpus misalignment</h2>
+      <p>作者把失败归因于“模型先验与目标语料之间的错配”，并指出它在证据供应链的两端对称出现：</p>
+      <div class="pipeline"><div><b>用户问题</b>分析语言、目标宽泛</div><div><b>查询规划</b>若只靠模型先验，会漏掉语料术语</div><div><b>证据排序</b>若只靠语义相似，会偏爱模板假阳性</div><div><b>最终回答</b>流畅但证据错位</div></div>
+      <p>这是我认为全文最值得复用的框架。大多数 RAG 优化只改一端：查询扩展解决“没搜到”，reranker 解决“排错了”。FinSAgent 的观点是，这两个问题来自同一个原因：模型不知道这个具体数据库怎样组织知识、怎样判定证据有效。</p>
+
+      <h2 id="architecture">3. 系统怎么工作：五个角色，四段证据管线</h2>
+      <figure><a href="https://arxiv.org/pdf/2607.18102"><img src="../../papers/2607.18102/assets/fig2-framework-p4.webp" alt="FinSAgent 完整系统架构"></a><figcaption>Figure 2 / PDF 第 4 页：FinSAgent 的四阶段框架。来源：arXiv 官方 PDF。© 原作者，仅用于本地研究评论。</figcaption></figure>
+      <h3>阶段一：角色不是人设，而是检索责任边界</h3>
+      <p>系统设置 General、Quantitative、Market、Legal、Company 五类 Agent。General 总是激活，其他角色动态激活。每个角色不是仅对同一批材料发表意见，而是形成自己的分析视角和子查询，从源头扩大互补证据覆盖。</p>
+      <h3>阶段二：查询先看“本地数据库长什么样”</h3>
+      <p>每个角色通过轻量检索生成语料局部视图，再据此分解子查询。这一步很关键：查询不再只是用户问题的同义改写，而是被本地文件的章节、术语和内容条件化。</p>
+      <h3>阶段三：多路径检索后，不完全相信语义分数</h3>
+      <p>系统并行使用 dense、BM25、section summary 和 table 路径。跨编码器给出语义 reranker 分数后，一个 LightGBM gate 再利用检索路径、词项/数字/年份重叠、chunk 元数据等非语义特征，压低“看起来很相关但证据无效”的块。</p>
+      <h3>阶段四：Agent 先对子问题作答，再集中合成</h3>
+      <p>它没有采用长串辩论，而是并行生成角色子答案后一次合成。这使角色专门化主要依靠并行取证，而不是多轮相互说服。</p>
+
+      <h2 id="agents">4. 多 Agent 在这里为什么不是装饰</h2>
+      <p>论文给出的激活统计很有说服力：General 在 512 个问题中全部激活，Quant 363 次，Market 168 次，Company 113 次，Legal 只有 43 次（8%）。如果只看调用频率，Legal 似乎可以删除；但它仍贡献了 27 个其他角色没有找到的独占真值块。</p>
+      <div class="fact-grid"><div class="fact"><strong>8%</strong><span>Legal Agent 激活率</span></div><div class="fact"><strong>27</strong><span>Legal 独占真值块</span></div><div class="fact"><strong>5 roles</strong><span>每个角色都有独占证据贡献</span></div></div>
+      <p>这提供了一个比“多 Agent 准确率更高”更好的角色保留标准：<strong>某个角色是否带来不可替代的证据</strong>。低频角色不一定冗余；只要它在高风险问题上拥有独占覆盖，就可能值得存在。</p>
+      <div class="insight"><b>我的判断：</b>FinSAgent 的角色设计有效，是因为 10-K 本身已经有稳定的信息分区。它把组织结构映射到语料结构。对于没有清晰章节规范、内容高度混杂的语料，这种角色化未必同样成立。</div>
+
+      <h2 id="evidence">5. 实验到底说明了什么</h2>
+      <h3>5.1 固定上下文预算后，召回仍提高</h3>
+      <p>检索消融把最终上下文固定在约 35 个 chunk，避免“多 Agent 只是塞了更多内容”的解释。单 Agent 到完整系统的 Macro-Recall 变化如下：</p>
+      <table class="data-table"><thead><tr><th>数据集</th><th>单 Agent</th><th>完整 FinSAgent</th><th>变化</th></tr></thead><tbody>
+        <tr><td>Zeekr</td><td>28</td><td>40</td><td class="good">+12</td></tr><tr><td>Lotus</td><td>41</td><td>50</td><td class="good">+9</td></tr><tr><td>FinDER</td><td>50</td><td>60</td><td class="good">+10</td></tr><tr><td>FinanceBench</td><td>58</td><td>76</td><td class="good">+18</td></tr><tr><td>SECQUE</td><td>60</td><td>83</td><td class="good">+23</td></tr>
+      </tbody></table>
+      <figure><a href="https://arxiv.org/pdf/2607.18102"><img src="../../papers/2607.18102/assets/table3-ablation-p7.webp" alt="FinSAgent 检索消融和 Agent 贡献"></a><figcaption>Table 3 与 Figure 3 / PDF 第 7 页：固定上下文预算下的检索消融与角色贡献。来源：arXiv 官方 PDF。© 原作者，仅用于本地研究评论。</figcaption></figure>
+      <p>但这里有一个很好的负结果：FinanceBench 在加上 DB-aware decomposition 后一度达到 80，完整系统反而回落到 76。作者解释，该公开版本每家公司文件较浅，证据多集中在单份 10-K；固定 35 块预算下，额外广度会挤掉本来足够的证据。这说明<strong>更多检索视角不是无条件有益</strong>。</p>
+
+      <h3>5.2 长上下文并没有消灭检索规划</h3>
+      <p>在最适合整份长上下文输入的 FinanceBench 上，直接把完整 10-K 交给前沿长上下文模型，Correctness 为 2.98，严格完全正确率 44.8%（64/143）；同一比较中的 FinSAgent（DeepSeek-v3.1）为 3.32。长上下文在表达清晰度上占优，但在事实一致性和分析深度上落后。</p>
+      <p>这不是说长上下文无用，而是提醒我们：窗口能装下全文，不代表模型会把注意力配置给正确证据。容量解决“能不能放进去”，检索规划解决“该看什么”。</p>
+
+      <h3>5.3 人工盲评支持自动裁判，但样本仍有限</h3>
+      <p>150 条答案的金融背景人工盲评中，FinSAgent 平均 1.48/2，完全正确率 66%；FinDebate 为 1.22 和 52%，MoA 为 0.98 和 40%。人类与 LLM Correctness 的 Spearman ρ=0.70，92.7% 的评分差在 1 分以内。</p>
+      <p>这是积极证据，但不能完全消除 LLM-as-judge 风险：150 条只覆盖一个数据集和三种系统，且正文主表仍是 1–5 Likert 自动评分。更可靠的结论是“排序大体被人工复现”，不是“所有绝对分数都可信”。</p>
+
+      <h3>5.4 多 Agent 不一定更慢，关键看并行还是辩论</h3>
+      <p>按 Table 6 的分阶段总时延，FinSAgent 为 38.01 秒、53,276 tokens；MoA 为 71.42 秒、62,387 tokens；FinDebate 为 155.44 秒、166,292 tokens。最耗时的是并行子答案阶段 23.54 秒，但只计并发调用的最长路径。</p>
+      <figure><a href="https://arxiv.org/pdf/2607.18102"><img src="../../papers/2607.18102/assets/table6-overhead-p8.webp" alt="FinSAgent 延迟和 token 开销"></a><figcaption>Table 6 与 Figure 4 / PDF 第 8 页：FinSAgent 通过并行角色取证降低相对延迟。注意表中 total latency 与图中 TTFT 是不同口径。来源：arXiv 官方 PDF。© 原作者，仅用于本地研究评论。</figcaption></figure>
+      <div class="audit"><b>口径提醒：</b>正文段落、Table 6 与 Figure 4 同时使用 total latency 和 TTFT，数值并不相同。Blog 采用 Table 6 的分阶段总时延做系统比较，不把 TTFT 当成完整响应时间。</div>
+
+      <h2 id="gate">6. 最有工程味的一层：特征门控不是“再加一个 LLM”</h2>
+      <p>Gate 使用 31 个特征：15 个检索路径特征、11 个词项/数字/年份重叠特征、3 个 chunk 元数据、1 个查询语言特征，以及 reranker 分数。训练数据来自自动的域内 hard-negative 流程，正例率下采样到约 20%。</p>
+      <p>SHAP 重要性中，reranker 分数仍占主导（约 0.47），其次是查询数字数量（0.17）和页码（0.09）。这说明 gate 不是替代语义模型，而是在它最容易犯错的地方补上“非语义常识”：年份对不对、数字是否重合、这个块从什么路径被找到、位于文档哪里。</p>
+      <p>在 Lotus 上，门控强度 λ 从 0.1 到 0.6 的提升大体进入平台期，说明轻度惩罚已能压低最明显的假阳性。这比依赖一个更大的 LLM 逐块验证便宜，也更容易解释。</p>
+      <div class="caveat"><b>但可迁移性不能想当然。</b>页码、章节位置、数字重叠在 SEC 文件里很有意义，换到合同、病历或科研论文时，特征分布和“有效证据”定义会改变。LightGBM gate 需要重新标注或重新生成 hard negatives，不能作为通用即插即用模块。</div>
+
+      <h2 id="failure">7. 一个很成熟的信号：错误没有消失，而是向下游迁移</h2>
+      <p>在 SECQUE 和 Zeekr 上，FinSAgent 的错误总数约为 26 和 33，基线约为 68–82 和 55–68。查询误解 D1 从基线最高 31% 降到 15%/6%，多实体场景中的证据融合错误也下降。</p>
+      <p>但 FinSAgent 出现了基线中不明显的数值精度错误 C1：在 SECQUE 错误中约占 15%。作者的解释很有意思——基线更早就在检索或理解阶段失败，根本走不到精确计算这一步；FinSAgent 修好上游后，剩余瓶颈才暴露为舍入、百分比/基点、单位和口径。</p>
+      <figure><a href="https://arxiv.org/pdf/2607.18102"><img src="../../papers/2607.18102/assets/fig6-7-errors-p13.webp" alt="FinSAgent 错误类型分布"></a><figcaption>Figure 6–7 / PDF 第 13 页：错误总量下降，同时剩余问题转向数值精度。来源：arXiv 官方 PDF。© 原作者，仅用于本地研究评论。</figcaption></figure>
+      <p>这是比“幻觉减少”更可信的系统演化图景：可靠性工程不是一次性消灭错误，而是逐层把失败从不可控的上游错证据，推到更容易用计算器、规则和校验器处理的下游数值问题。</p>
+
+      <h2 id="limits">8. 我会对哪些结论保持保留</h2>
+      <div class="caveat"><b>代码和完整复现资产未公开。</b>论文给出较多管线细节，但 LightGBM 训练数据、生产语料、提示和两套专有汽车数据并不能由读者完整重建。</div>
+      <div class="caveat"><b>两套私有数据贡献了真实业务感，也削弱了可审计性。</b>公开基准上的结果仍然有价值，但最能体现多实体和冗余语料优势的 Lotus、Zeekr 无法独立验证。</div>
+      <div class="caveat"><b>线上实验的报告不闭环。</b>摘要写“三臂随机线上实验、1,000 条匿名评分”，引言写“约 1,400 条”，当前 PDF 的实验章节没有提供对应设计、分组、显著性或结果表。因此本文不把线上评分作为主要证据。</div>
+      <div class="caveat"><b>同骨干兼任生成与裁判并不能自动消除偏差。</b>它让各系统受到相同的潜在自偏好，但不能证明这种偏好对不同输出风格完全对称。</div>
+      <div class="caveat"><b>作者也承认机制分离仍不足。</b>未来还需将 DB-aware decomposition 与静态语料概览/术语适配比较，并将 feature gate 与显式 NLI/claim verifier 在等成本下比较。</div>
+
+      <h2 id="playbook">9. 如果要把这套思路迁移到真实系统</h2>
+      <ol class="checklist">
+        <li><strong>先画语料地图，再画 Agent 组织图。</strong>角色应该对应稳定、互补的证据区，而不是凭空创造“专家人设”。</li>
+        <li><strong>把查询规划和证据排序分开评测。</strong>分别测 query recall、chunk recall、有效证据率和最终答案，避免只看一个总分。</li>
+        <li><strong>固定最终上下文预算做消融。</strong>否则多 Agent 的收益可能只是更多 token，而不是更好证据。</li>
+        <li><strong>为低频角色衡量独占贡献。</strong>调用少不等于无用；如果没有独占证据，再考虑合并或删除。</li>
+        <li><strong>给语义 reranker 增加域特定非语义信号。</strong>年份、单位、文档版本、章节、来源权威性往往比再加一次“相关性判断”更重要。</li>
+        <li><strong>将数值计算从生成模型中剥离。</strong>当上游检索变好后，计算逻辑、单位换算和时期校验会成为主要瓶颈，应交给确定性工具。</li>
+        <li><strong>让最终答案带引用级证据。</strong>用户需要点击到具体 filing、章节、表格和期间，而不是只看到“多 Agent 一致同意”。</li>
+        <li><strong>高风险决策保留人审。</strong>论文自身也明确说明系统不是投资、法律或财务建议；生产部署应有专家复核、审计日志与拒答边界。</li>
+      </ol>
+
+      <h2>10. 最终判断：这是一篇关于“证据组织”的论文</h2>
+      <p>FinSAgent 很容易被归类为“金融领域的多 Agent RAG”。但从 Blog 写作视角，我更愿意把它定义为一篇证据组织论文。它告诉我们：当语料有固定结构、强冗余和高风险错误时，提升可靠性的主战场不是让 Agent 讨论得更久，而是让不同角色找到互补证据，让查询使用语料自己的语言，让排序器区别“主题相关”和“事实有效”。</p>
+      <p>它最值得借鉴的不是五个角色名称，而是这条设计原则：</p>
+      <blockquote class="pull">先修证据供应链，再谈推理链；先保证送进模型的材料有效，再要求模型给出漂亮答案。</blockquote>
+      <p>如果未来代码和线上实验细节能够补齐，这套架构会是金融、法律、合规、医疗指南等规范化重语料场景的重要参考。就当前 v1 而言，我认为它的方法设计强、消融扎实、工程启发明确，但证据开放性仍不足，适合精读与重实现，不适合直接拿表中分数当作生产可靠性证明。</p>
+
+      <div class="sourcebox"><strong>证据边界与来源</strong><br>本文依据 arXiv v1 全文与本地 PDF 撰写；作者实验未被独立复现。论文当前未见录用声明，也未发现公开代码链接。<br><a href="https://arxiv.org/abs/2607.18102">arXiv 摘要页</a> · <a href="https://arxiv.org/pdf/2607.18102">官方 PDF</a> · <a href="../../papers/2607.18102/paper.pdf">本地 PDF</a> · <a href="../../reports/2026-07-21/2026-07-21_11-28.html#2607-18102">返回小时报告</a></div>
+      <div class="next">上一篇：<a href="mas-promptbench.html">别急着优化每个 Agent 的 Prompt——MAS-PromptBench 深度分析 ←</a></div>
+    </article>
+  </main>
+</body>
+</html>

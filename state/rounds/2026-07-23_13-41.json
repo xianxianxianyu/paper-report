@@ -1,0 +1,893 @@
+{
+  "run_id": "agent-workbench-architecture-v1-20260723T134139+0800",
+  "run_time": "2026-07-23T13:41:39+08:00",
+  "active_scope": "agent-workbench-architecture-v1",
+  "report_path": "reports/2026-07-23/2026-07-23_13-41.html",
+  "selected_ids": [
+    "arxiv:2607.19843",
+    "arxiv:2607.18886",
+    "arxiv:2607.19653",
+    "arxiv:2607.03691",
+    "aamas2026-phrw6922"
+  ],
+  "record_updates": {
+    "arxiv:2607.18886": {
+      "last_checked_at": "2026-07-23T13:41:39+08:00",
+      "local_pdf_path": "papers/2607.18886/paper.pdf",
+      "relevance_score": 98,
+      "quality_score": 94,
+      "scope_decision": {
+        "architecture_relevance_score": 98,
+        "quality_score": 94,
+        "eligibility_class": "A",
+        "workbench_subsystems": [
+          "artifact manifest",
+          "traceability graph",
+          "completion verifier",
+          "shared context",
+          "client link resolver"
+        ],
+        "failure_modes": [
+          "需求节点没有对应产物却被遗漏",
+          "预期文件缺失仍误报成功",
+          "服务器 Artifact 与客户端路径映射脱节"
+        ]
+      }
+    },
+    "arxiv:2607.03691": {
+      "last_checked_at": "2026-07-23T13:41:39+08:00",
+      "local_pdf_path": "papers/2607.03691/paper.pdf",
+      "relevance_score": 94,
+      "quality_score": 95,
+      "scope_decision": {
+        "architecture_relevance_score": 94,
+        "quality_score": 95,
+        "eligibility_class": "B",
+        "workbench_subsystems": [
+          "agent harness",
+          "orchestrator state machine",
+          "context manager",
+          "tool runtime",
+          "release quality gates"
+        ],
+        "failure_modes": [
+          "升级 harness 后质量回归却归因于模型",
+          "token 与工具调用翻倍但无质量收益",
+          "传统 CI 通过但 Agent 行为回归"
+        ]
+      }
+    }
+  },
+  "records": [
+    {
+      "canonical_id": "arxiv:2607.19653",
+      "normalized_title": "perfagent profiler guided iterative refinement for repository level code optimization",
+      "title": "PerfAgent: Profiler-Guided Iterative Refinement for Repository-Level Code Optimization",
+      "authors": [
+        "Ryan Deng",
+        "Yuanzhe Liu",
+        "Bastian Lipka",
+        "Yao Ma",
+        "Xuhao Chen",
+        "Tim Kaler",
+        "Jatin Ganhotra"
+      ],
+      "affiliations": [
+        "Massachusetts Institute of Technology",
+        "Rensselaer Polytechnic Institute",
+        "IBM",
+        "Michigan State University",
+        "IBM Research"
+      ],
+      "arxiv_id": "2607.19653",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.19653",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.19653",
+        "https://arxiv.org/pdf/2607.19653",
+        "https://research.ibm.com/people/jatin-ganhotra"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.19653",
+      "first_discovered_at": "2026-07-23T13:41:39+08:00",
+      "last_checked_at": "2026-07-23T13:41:39+08:00",
+      "paper_date": "2026-07-22T01:19:42Z",
+      "relevance_tags": [
+        "verifier-in-the-loop",
+        "profiling",
+        "completion-contract",
+        "best-output-selection"
+      ],
+      "relevance_score": 97,
+      "quality_score": 93,
+      "eligibility_class": "B",
+      "eligibility_evidence": [
+        {
+          "kind": "top_industry_researcher_official_profile",
+          "note": "IBM Research official profile identifies Jatin Ganhotra as Senior Research Engineer for AI for Code at the T.J. Watson Research Center.",
+          "url": "https://research.ibm.com/people/jatin-ganhotra"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2607.19653/paper.pdf",
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-23T13:41:39+08:00",
+          "source": "https://arxiv.org/abs/2607.19653"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 97,
+          "quality_score": 93,
+          "eligibility_class": "B",
+          "workbench_subsystems": [
+            "agent runtime",
+            "observability",
+            "completion verifier",
+            "artifact selector",
+            "tool sandbox"
+          ],
+          "failure_modes": [
+            "Agent 在首个表面成功结果后提前结束",
+            "选择最后一次输出而不是最佳已验证输出",
+            "评估脚本可被缓存副作用欺骗"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-23T13:41:39+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.19843",
+      "normalized_title": "beyond fail to pass iterative hardening of co generated bug reproduction tests and fixes",
+      "title": "Beyond Fail-to-Pass: Iterative Hardening of Co-Generated Bug Reproduction Tests and Fixes",
+      "authors": [
+        "Yuhao Tan",
+        "Zhibang Yang",
+        "Fangkai Yang",
+        "Yuan Yao",
+        "Yu Kang",
+        "Lu Wang",
+        "Pu Zhao",
+        "Xin Zhang",
+        "Xiaoxing Ma",
+        "Qingwei Lin",
+        "Saravan Rajmohan",
+        "Dongmei Zhang"
+      ],
+      "affiliations": [
+        "Nanjing University",
+        "Peking University",
+        "Microsoft"
+      ],
+      "arxiv_id": "2607.19843",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.19843",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.19843",
+        "https://arxiv.org/pdf/2607.19843",
+        "https://aka.ms/CoHarden",
+        "https://www.microsoft.com/en-us/research/people/saravar/"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.19843",
+      "first_discovered_at": "2026-07-23T13:41:39+08:00",
+      "last_checked_at": "2026-07-23T13:41:39+08:00",
+      "paper_date": "2026-07-22T07:30:07Z",
+      "relevance_tags": [
+        "completion-contract",
+        "independent-verification",
+        "mutation-testing",
+        "artifact-coupling"
+      ],
+      "relevance_score": 99,
+      "quality_score": 95,
+      "eligibility_class": "B",
+      "eligibility_evidence": [
+        {
+          "kind": "top_industry_researcher_official_profile",
+          "note": "Microsoft Research official profile identifies coauthor Saravan Rajmohan as Vice President and Distinguished Engineer leading M365 Research.",
+          "url": "https://www.microsoft.com/en-us/research/people/saravar/"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2607.19843/paper.pdf",
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-23T13:41:39+08:00",
+          "source": "https://arxiv.org/abs/2607.19843"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 99,
+          "quality_score": 95,
+          "eligibility_class": "B",
+          "workbench_subsystems": [
+            "completion verifier",
+            "artifact manifest",
+            "clean replay sandbox",
+            "workflow state machine"
+          ],
+          "failure_modes": [
+            "Agent 同时生成错误产物和宽松验证器却自洽通过",
+            "预期文件存在但语义不完整仍误报成功",
+            "单一 fail-to-pass 信号掩盖错误副作用"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-23T13:41:39+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "aamas2026-phrw6922",
+      "normalized_title": "acp a formal calculus for expressive resource constrained agent communication",
+      "title": "µACP: A Formal Calculus for Expressive, Resource-Constrained Agent Communication",
+      "authors": [
+        "Arnab Mallick",
+        "Indraveni Chebolu"
+      ],
+      "affiliations": [
+        "Centre for Development of Advanced Computing"
+      ],
+      "arxiv_id": null,
+      "arxiv_version": null,
+      "doi": "10.65109/PHRW6922",
+      "openreview_id": null,
+      "venue_id": "PHRW6922",
+      "source_type": "venue",
+      "source_urls": [
+        "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+        "https://doi.org/10.65109/PHRW6922",
+        "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/PHRW6922.pdf"
+      ],
+      "pdf_url": "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/PHRW6922.pdf",
+      "first_discovered_at": "2026-07-23T11:26:05+08:00",
+      "last_checked_at": "2026-07-23T13:41:39+08:00",
+      "paper_date": "2026-05-25",
+      "relevance_tags": [
+        "agent-protocol",
+        "correlation-id",
+        "resource-budget",
+        "formal-verification"
+      ],
+      "relevance_score": 92,
+      "quality_score": 86,
+      "eligibility_class": "A",
+      "eligibility_evidence": [
+        {
+          "kind": "official_proceedings",
+          "note": "IFAAMAS official AAMAS 2026 proceedings list µACP in the Research Paper Track and provide the official PDF.",
+          "url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/aamas2026-phrw6922/paper.pdf",
+      "version_history": [
+        {
+          "version": "AAMAS2026",
+          "checked_at": "2026-07-23T13:41:39+08:00",
+          "source": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 92,
+          "quality_score": 86,
+          "eligibility_class": "A",
+          "workbench_subsystems": [
+            "agent message protocol",
+            "orchestrator",
+            "resource governor",
+            "conversation state store"
+          ],
+          "failure_modes": [
+            "消息缺少关联 ID 导致错误任务被确认",
+            "重试或重复消息破坏会话状态",
+            "Agent 消耗超预算后仍继续执行"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-23T13:41:39+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.19682",
+      "normalized_title": "context matters improving the practical reliability of llm based unit test generation",
+      "title": "Context Matters: Improving the Practical Reliability of LLM-Based Unit Test Generation",
+      "authors": [
+        "Junjie Chen",
+        "Ziqi Wang",
+        "Lin Yang",
+        "Chen Yang",
+        "Xiao Chu",
+        "Jianyi Zhou",
+        "Guangtai Liang",
+        "Qianxiang Wang",
+        "Dong Wang"
+      ],
+      "affiliations": [
+        "Tianjin University",
+        "Huawei Cloud"
+      ],
+      "arxiv_id": "2607.19682",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.19682",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.19682",
+        "https://arxiv.org/pdf/2607.19682"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.19682",
+      "first_discovered_at": "2026-07-23T13:41:39+08:00",
+      "last_checked_at": "2026-07-23T13:41:39+08:00",
+      "paper_date": "2026-07-22",
+      "relevance_tags": [
+        "deterministic-scaffold",
+        "static-analysis",
+        "context-retrieval",
+        "test-generation"
+      ],
+      "relevance_score": 91,
+      "quality_score": 90,
+      "eligibility_class": "B",
+      "eligibility_evidence": [
+        {
+          "kind": "top_industry_affiliation",
+          "note": "The paper's author block lists four coauthors at Huawei Cloud with huawei.com corporate addresses.",
+          "url": "https://arxiv.org/pdf/2607.19682"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2607.19682/paper.pdf",
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-23T13:41:39+08:00",
+          "source": "https://arxiv.org/abs/2607.19682"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 91,
+          "quality_score": 90,
+          "eligibility_class": "B",
+          "workbench_subsystems": [
+            "context retriever",
+            "deterministic scaffold generator",
+            "static verifier"
+          ],
+          "failure_modes": [
+            "LLM 生成测试因缺依赖而无法编译",
+            "迭代式 LLM 修复放大不稳定性"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-23T13:41:39+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.20050",
+      "normalized_title": "sequencefi non intrusive temporal fault injection for microservice systems",
+      "title": "SequenceFI: Non-intrusive Temporal Fault Injection for Microservice Systems",
+      "authors": [
+        "Yuzhen Tan",
+        "Jian Wang",
+        "Bing Li",
+        "Shaolin Tan"
+      ],
+      "affiliations": [
+        "Wuhan University",
+        "Zhongguancun Laboratory"
+      ],
+      "arxiv_id": "2607.20050",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.20050",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.20050",
+        "https://arxiv.org/pdf/2607.20050"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.20050",
+      "first_discovered_at": "2026-07-23T13:41:39+08:00",
+      "last_checked_at": "2026-07-23T13:41:39+08:00",
+      "paper_date": "2026-07-22T11:48:55Z",
+      "relevance_tags": [
+        "temporal-fault-injection",
+        "side-effects",
+        "distributed-tracing"
+      ],
+      "relevance_score": 96,
+      "quality_score": 92,
+      "eligibility_class": "none",
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "insufficient_ab_evidence",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2607.20050/paper.pdf",
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-23T13:41:39+08:00",
+          "source": "https://arxiv.org/abs/2607.20050"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 96,
+          "quality_score": 92,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "fault injector",
+            "distributed trace",
+            "recovery test harness"
+          ],
+          "failure_modes": [
+            "副作用发生后才中断导致重复提交",
+            "并发响应顺序触发错误成功状态"
+          ],
+          "exclusion_reason": "insufficient_ab_evidence",
+          "evaluated_at": "2026-07-23T13:41:39+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.19430",
+      "normalized_title": "channelguard safe models do not compose into safe multi agent systems",
+      "title": "ChannelGuard: Safe Models Do Not Compose into Safe Multi-Agent Systems",
+      "authors": [
+        "Elias Hossain",
+        "Md Mehedi Hasan Nipu",
+        "Fatema Tuj Johora Faria",
+        "Tasfia Nuzhat Ornee",
+        "Maleeha Sheikh"
+      ],
+      "affiliations": [
+        "University of Central Florida",
+        "North South University",
+        "Ahsanullah University of Science and Technology",
+        "Purdue University Fort Wayne"
+      ],
+      "arxiv_id": "2607.19430",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.19430",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.19430",
+        "https://arxiv.org/pdf/2607.19430"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.19430",
+      "first_discovered_at": "2026-07-23T13:41:39+08:00",
+      "last_checked_at": "2026-07-23T13:41:39+08:00",
+      "paper_date": "2026-07",
+      "relevance_tags": [
+        "inter-agent-channel",
+        "tool-poisoning",
+        "defense-in-depth"
+      ],
+      "relevance_score": 92,
+      "quality_score": 88,
+      "eligibility_class": "none",
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "insufficient_ab_evidence",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2607.19430/paper.pdf",
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-23T13:41:39+08:00",
+          "source": "https://arxiv.org/abs/2607.19430"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 92,
+          "quality_score": 88,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "inter-agent message bus",
+            "tool gateway",
+            "security observability"
+          ],
+          "failure_modes": [
+            "恶意工具结果沿 Agent 链传播",
+            "依赖云侧过滤造成不可见安全漂移"
+          ],
+          "exclusion_reason": "insufficient_ab_evidence",
+          "evaluated_at": "2026-07-23T13:41:39+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.19361",
+      "normalized_title": "stateful guardrails for multi turn llm systems a conversational risk accumulation framework",
+      "title": "Stateful Guardrails for Multi-Turn LLM Systems: A Conversational Risk Accumulation Framework",
+      "authors": [
+        "Sanjay Mishra",
+        "Divya Chukkapalli",
+        "Ganesh R. Naik"
+      ],
+      "affiliations": [],
+      "arxiv_id": "2607.19361",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.19361",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.19361"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.19361",
+      "first_discovered_at": "2026-07-23T13:41:39+08:00",
+      "last_checked_at": "2026-07-23T13:41:39+08:00",
+      "paper_date": "2026-06-03T02:55:17Z",
+      "relevance_tags": [
+        "stateful-guardrail",
+        "trajectory-observability"
+      ],
+      "relevance_score": 80,
+      "quality_score": 79,
+      "eligibility_class": "none",
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "first_submission_outside_30_day_window",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-23T13:41:39+08:00",
+          "source": "https://arxiv.org/abs/2607.19361"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 80,
+          "quality_score": 79,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "session risk state",
+            "trajectory monitor"
+          ],
+          "failure_modes": [
+            "逐轮累积风险被单次检查遗漏"
+          ],
+          "exclusion_reason": "first_submission_outside_30_day_window",
+          "evaluated_at": "2026-07-23T13:41:39+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2602.09345",
+      "normalized_title": "agentcgroup understanding and controlling os resources of ai agents",
+      "title": "AgentCgroup: Understanding and Controlling OS Resources of AI Agents",
+      "authors": [
+        "Yusheng Zheng",
+        "Jiakun Fan",
+        "Quanzhi Fu",
+        "Yiwei Yang",
+        "Wei Zhang",
+        "Andi Quinn"
+      ],
+      "affiliations": [],
+      "arxiv_id": "2602.09345",
+      "arxiv_version": "v3",
+      "doi": "10.48550/arXiv.2602.09345",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2602.09345"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2602.09345",
+      "first_discovered_at": "2026-07-23T13:41:39+08:00",
+      "last_checked_at": "2026-07-23T13:41:39+08:00",
+      "paper_date": "2026-02-10T02:37:42Z",
+      "relevance_tags": [
+        "resource-governance",
+        "ebpf",
+        "tool-call-isolation"
+      ],
+      "relevance_score": 95,
+      "quality_score": 91,
+      "eligibility_class": "none",
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "first_submission_outside_30_day_window",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v3",
+          "checked_at": "2026-07-23T13:41:39+08:00",
+          "source": "https://arxiv.org/abs/2602.09345"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 95,
+          "quality_score": 91,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "tool sandbox",
+            "resource governor",
+            "scheduler"
+          ],
+          "failure_modes": [
+            "容器级配额无法捕获工具调用瞬时内存峰值",
+            "并发 Agent 资源争用"
+          ],
+          "exclusion_reason": "first_submission_outside_30_day_window",
+          "evaluated_at": "2026-07-23T13:41:39+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.19966",
+      "normalized_title": "towards reliable c to rust translation with rule guided reasoning and reinforcement learning",
+      "title": "Towards Reliable C-to-Rust Translation with Rule-Guided Reasoning and Reinforcement Learning",
+      "authors": [
+        "Feng Luo",
+        "Jiachen Liu",
+        "Cuiyun Gao",
+        "Jia Feng",
+        "Kui Liu"
+      ],
+      "affiliations": [],
+      "arxiv_id": "2607.19966",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.19966",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.19966"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.19966",
+      "first_discovered_at": "2026-07-23T13:41:39+08:00",
+      "last_checked_at": "2026-07-23T13:41:39+08:00",
+      "paper_date": "2026-07-22",
+      "relevance_tags": [
+        "reinforcement-learning"
+      ],
+      "relevance_score": 0,
+      "quality_score": null,
+      "eligibility_class": "none",
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "reinforcement_learning_excluded",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-23T13:41:39+08:00",
+          "source": "https://arxiv.org/abs/2607.19966"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 0,
+          "quality_score": null,
+          "eligibility_class": null,
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "reinforcement_learning_excluded",
+          "evaluated_at": "2026-07-23T13:41:39+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    }
+  ],
+  "scan_state": {
+    "last_scanned_at": "2026-07-23T13:41:39+08:00",
+    "official_sources": [
+      "https://arxiv.org/list/cs.SE/new",
+      "https://arxiv.org/list/cs.DC/new",
+      "https://arxiv.org/list/cs.OS/new",
+      "https://arxiv.org/list/cs.AI/new",
+      "https://arxiv.org/list/cs.MA/new",
+      "https://arxiv.org/list/cs.CL/new",
+      "https://arxiv.org/list/cs.HC/new",
+      "https://arxiv.org/list/cs.CR/new",
+      "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+    ],
+    "selected_ids": [
+      "arxiv:2607.19843",
+      "arxiv:2607.18886",
+      "arxiv:2607.19653",
+      "arxiv:2607.03691",
+      "aamas2026-phrw6922"
+    ],
+    "eligible_inventory_ids": [
+      "aamas2026-jzvr6522",
+      "aamas2026-wqmu8577",
+      "arxiv:2607.19682"
+    ],
+    "rejected_ids": [
+      "arxiv:2607.20050",
+      "arxiv:2607.19430",
+      "arxiv:2607.19361",
+      "arxiv:2602.09345",
+      "arxiv:2607.19966"
+    ],
+    "inventory_before": 4,
+    "inventory_after": 3,
+    "scan_complete": false,
+    "cursor_note": "Eight official arXiv new pages changed to the 23 July batch (489 page entries including cross-lists and replacements). Hard-gate review covered eight arXiv candidates. AAMAS 2026 official proceedings supplied µACP; CATGen and two prior AAMAS papers remain eligible."
+  },
+  "run_log": {
+    "run_id": "agent-workbench-architecture-v1-20260723T134139+0800",
+    "run_time": "2026-07-23T13:41:39+08:00",
+    "active_scope": "agent-workbench-architecture-v1",
+    "window_start": "2026-06-24T00:00:00+08:00",
+    "window_end": "2026-07-23T13:41:39+08:00",
+    "arxiv_categories": [
+      "cs.SE",
+      "cs.DC",
+      "cs.OS",
+      "cs.AI",
+      "cs.MA",
+      "cs.CL",
+      "cs.HC",
+      "cs.CR"
+    ],
+    "arxiv_page_entry_count_including_duplicates_and_replacements": 489,
+    "arxiv_review_count": 8,
+    "venue_scans": [
+      {
+        "venue": "AAMAS",
+        "edition": "2026",
+        "official_list_url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+        "checked_paper_ids": [
+          "PHRW6922"
+        ],
+        "scan_complete": false,
+        "stop_reason": "Five-paper target reached after selecting one protocol/formal-methods paper for direction diversity."
+      }
+    ],
+    "cache_added_count": 9,
+    "cache_updated_count": 2,
+    "cache_rejected_count": 5,
+    "inventory_before": 4,
+    "inventory_after": 3,
+    "hard_gate_review_count": 9,
+    "fulltext_review_count": 8,
+    "reinforcement_learning_excluded_count": 1,
+    "selected_count": 5,
+    "selected_ids": [
+      "arxiv:2607.19843",
+      "arxiv:2607.18886",
+      "arxiv:2607.19653",
+      "arxiv:2607.03691",
+      "aamas2026-phrw6922"
+    ],
+    "admission_counts": {
+      "A": 2,
+      "B": 3
+    },
+    "failures": [],
+    "source_attempts": [
+      {
+        "source": "arXiv official category new pages",
+        "result": "All eight required categories showed the 23 July batch; combined page entries were 489 including cross-lists and replacements."
+      },
+      {
+        "source": "official B evidence",
+        "result": "IBM Research and Microsoft Research official profiles verified PerfAgent and CoHarden; Huawei Cloud corporate affiliations were confirmed from CATGen's author block."
+      },
+      {
+        "source": "IFAAMAS AAMAS 2026 official proceedings",
+        "result": "Official proceedings list µACP in the Research Paper Track and provide the nine-page PDF."
+      }
+    ],
+    "verification_notes": [
+      "five selected PDFs parsed completely (29, 23, 16, 46 and 9 pages)",
+      "ten local architecture, workflow, ablation and results page images validated",
+      "an interrupted 11:23 run had left three PDFs without queued state; all were re-hashed and parsed before reuse",
+      "report and index use local assets only and are validated before publication state advances",
+      "paper cache, seen state, venue state and JSONL are updated through temporary files and atomic replacement"
+    ],
+    "highest_recommendation": {
+      "canonical_id": "arxiv:2607.19843",
+      "title": "Beyond Fail-to-Pass: Iterative Hardening of Co-Generated Bug Reproduction Tests and Fixes",
+      "architecture_relevance_score": 99,
+      "quality_score": 95
+    },
+    "report_path": "reports/2026-07-23/2026-07-23_13-41.html",
+    "status": "success"
+  }
+}

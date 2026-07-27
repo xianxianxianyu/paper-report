@@ -1,0 +1,1362 @@
+{
+  "run_id": "agent-workbench-architecture-v1-20260727T101102+0800",
+  "run_time": "2026-07-27T10:11:02+08:00",
+  "active_scope": "agent-workbench-architecture-v1",
+  "report_path": "reports/2026-07-27/2026-07-27_10-11.html",
+  "selected_ids": [
+    "arxiv:2607.22015",
+    "arxiv:2607.22024",
+    "arxiv:2607.21888",
+    "arxiv:2607.21758",
+    "arxiv:2607.21746"
+  ],
+  "records": [
+    {
+      "canonical_id": "arxiv:2607.22015",
+      "normalized_title": "are production cloud skills adequately tested measuring and governing skill test coverage in practice",
+      "title": "Are Production Cloud Skills Adequately Tested? Measuring and Governing Skill Test Coverage in Practice",
+      "authors": [
+        "Haotian Si",
+        "Junyi Chen",
+        "Shuyang Yu",
+        "Ruifeng Nie",
+        "Jiate Li",
+        "Jianqiang Zhao",
+        "Meng Li",
+        "Dengcheng He"
+      ],
+      "affiliations": [
+        "Alibaba Cloud",
+        "Columbia University",
+        "Aalto University"
+      ],
+      "arxiv_id": "2607.22015",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.22015",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.22015",
+        "https://arxiv.org/pdf/2607.22015"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.22015",
+      "first_discovered_at": "2026-07-27T10:11:02+08:00",
+      "last_checked_at": "2026-07-27T10:11:02+08:00",
+      "paper_date": "2026-07-24",
+      "relevance_tags": [
+        "skill-testing",
+        "completion-contract",
+        "release-gate",
+        "observability"
+      ],
+      "relevance_score": 99,
+      "quality_score": 96,
+      "eligibility_class": "B",
+      "eligibility_evidence": [
+        {
+          "kind": "head_company_affiliation",
+          "note": "论文首页列明全部核心作者属于 Alibaba Cloud；阿里云官方文档核验 Cloud Skills Portal 为其正式产品。",
+          "url": "https://www.alibabacloud.com/help/en/skillsportal/learn-about-the-alibaba-cloud-agent-skills-portal"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2607.22015/paper.pdf",
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-27T10:11:02+08:00",
+          "source": "https://arxiv.org/abs/2607.22015"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 99,
+          "quality_score": 96,
+          "eligibility_class": "B",
+          "workbench_subsystems": [
+            "skill registry",
+            "completion gate",
+            "test governance",
+            "release pipeline"
+          ],
+          "failure_modes": [
+            "技能只覆盖成功路径却被发布",
+            "Agent 未执行清理或验证分支仍报告完成",
+            "测试集通过但关键操作义务从未被覆盖"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-27T10:11:02+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      },
+      "venue": "arXiv 预印本",
+      "pdf_sha256": "72c9b9674f66ff9c6ecf7582b160e86a84be7a89584757ca26672042b0bc0e03"
+    },
+    {
+      "canonical_id": "arxiv:2607.22024",
+      "normalized_title": "agent security needs redefinition through a holistic framework",
+      "title": "Agent Security Needs Redefinition through a Holistic Framework",
+      "authors": [
+        "Vincent Siu",
+        "Jingxuan He",
+        "Kyle Montgomery",
+        "Zhun Wang",
+        "Chenguang Wang",
+        "Dawn Song"
+      ],
+      "affiliations": [
+        "UC Santa Cruz",
+        "UC Berkeley"
+      ],
+      "arxiv_id": "2607.22024",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.22024",
+      "openreview_id": null,
+      "venue_id": "icml2026-position-agent-security",
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.22024",
+        "https://arxiv.org/pdf/2607.22024"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.22024",
+      "first_discovered_at": "2026-07-27T10:11:02+08:00",
+      "last_checked_at": "2026-07-27T10:11:02+08:00",
+      "paper_date": "2026-07-24",
+      "relevance_tags": [
+        "authorization",
+        "task-alignment",
+        "data-isolation",
+        "trajectory-audit"
+      ],
+      "relevance_score": 98,
+      "quality_score": 92,
+      "eligibility_class": "A",
+      "eligibility_evidence": [
+        {
+          "kind": "official_accepted_or_proceedings",
+          "note": "ICML 2026 官方 Downloads 列表收录该 Position Paper；论文首页列明 PMLR 306 proceedings。",
+          "url": "https://icml.cc/Downloads/2026"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2607.22024/paper.pdf",
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-27T10:11:02+08:00",
+          "source": "https://arxiv.org/abs/2607.22024"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 98,
+          "quality_score": 92,
+          "eligibility_class": "A",
+          "workbench_subsystems": [
+            "authorization plane",
+            "tool sandbox",
+            "context lineage",
+            "memory isolation"
+          ],
+          "failure_modes": [
+            "同一危险动作无法区分合法用户请求与注入指令",
+            "跨任务记忆泄漏凭据或敏感 Artifact",
+            "静态快照测试遗漏长轨迹授权漂移"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-27T10:11:02+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      },
+      "venue": "ICML 2026 · PMLR 306（Position Paper）",
+      "pdf_sha256": "f7328eef3488f103168b7664cd7f19c0f2db018098f4ccf016995688797f7492"
+    },
+    {
+      "canonical_id": "arxiv:2607.21888",
+      "normalized_title": "no snake oil verifying python package builds",
+      "title": "No Snake Oil: Verifying Python Package Builds",
+      "authors": [
+        "Jens Dietrich",
+        "Spencer Sun",
+        "Tim W. White",
+        "Behnaz Hassanshahi"
+      ],
+      "affiliations": [
+        "Victoria University of Wellington",
+        "Oracle Inc",
+        "Oracle Labs Australia"
+      ],
+      "arxiv_id": "2607.21888",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.21888",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.21888",
+        "https://arxiv.org/pdf/2607.21888"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.21888",
+      "first_discovered_at": "2026-07-27T10:11:02+08:00",
+      "last_checked_at": "2026-07-27T10:11:02+08:00",
+      "paper_date": "2026-07-24",
+      "relevance_tags": [
+        "artifact-provenance",
+        "reproducible-build",
+        "equivalence-proof",
+        "supply-chain"
+      ],
+      "relevance_score": 96,
+      "quality_score": 95,
+      "eligibility_class": "B",
+      "eligibility_evidence": [
+        {
+          "kind": "head_company_researcher_official_profile",
+          "note": "Oracle Labs 官方研究员页确认 Behnaz Hassanshahi 为 Principal Researcher；论文首页列明 Oracle Inc。",
+          "url": "https://labs.oracle.com/pls/apex/f?p=94065:11:107901269247533:2193"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2607.21888/paper.pdf",
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-27T10:11:02+08:00",
+          "source": "https://arxiv.org/abs/2607.21888"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 96,
+          "quality_score": 95,
+          "eligibility_class": "B",
+          "workbench_subsystems": [
+            "artifact verifier",
+            "provenance store",
+            "build sandbox",
+            "publisher"
+          ],
+          "failure_modes": [
+            "生成文件存在但不是声明源码或版本的产物",
+            "只比较 hash 把良性非确定性当作失败",
+            "宽松比较掩盖真正的恶意差异"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-27T10:11:02+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      },
+      "venue": "arXiv 预印本",
+      "pdf_sha256": "3c1f9f0e1ff211392aa4fa8773f8241d2d3aea4b7f4d51a68da51098fa2eb0e8"
+    },
+    {
+      "canonical_id": "arxiv:2607.21758",
+      "normalized_title": "humanly a configurable and traceable environment for human ai collaborative writing",
+      "title": "HUMANLY: A Configurable and Traceable Environment for Human-AI Collaborative Writing",
+      "authors": [
+        "Shenzhe Zhu",
+        "Haoqian Zhang",
+        "Xu Yang",
+        "Jingyu Tang",
+        "Yi Nian",
+        "Xiaoxue Du",
+        "Shu Yang",
+        "Alex Pentland",
+        "Joachim Baumann",
+        "Jiaxin Pei"
+      ],
+      "affiliations": [
+        "UT Austin",
+        "University of Toronto",
+        "Stanford University",
+        "MIT",
+        "USC",
+        "KAUST"
+      ],
+      "arxiv_id": "2607.21758",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.21758",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.21758",
+        "https://arxiv.org/pdf/2607.21758"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.21758",
+      "first_discovered_at": "2026-07-27T10:11:02+08:00",
+      "last_checked_at": "2026-07-27T10:11:02+08:00",
+      "paper_date": "2026-07-23",
+      "relevance_tags": [
+        "event-sourcing",
+        "artifact-certificate",
+        "client-server",
+        "human-in-the-loop"
+      ],
+      "relevance_score": 95,
+      "quality_score": 89,
+      "eligibility_class": "B",
+      "eligibility_evidence": [
+        {
+          "kind": "notable_researcher_official_profile",
+          "note": "MIT 官方页面确认共同作者 Alex Pentland 为 National Academy of Engineering 成员并列出重要奖项。",
+          "url": "https://professional.mit.edu/programs/faculty-profiles/alex-pentland"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2607.21758/paper.pdf",
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-27T10:11:02+08:00",
+          "source": "https://arxiv.org/abs/2607.21758"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 95,
+          "quality_score": 89,
+          "eligibility_class": "B",
+          "workbench_subsystems": [
+            "client workspace",
+            "event store",
+            "artifact certificate",
+            "policy service"
+          ],
+          "failure_modes": [
+            "只保留最终文件无法证明生成过程与工具使用",
+            "客户端显示完成但服务端证据链不完整",
+            "日志、文件与证书相互漂移或被外部修改"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-27T10:11:02+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      },
+      "venue": "arXiv 预印本",
+      "pdf_sha256": "41d51c5c4a5aa407fb8c483f66ce4eef65f24596d778c27b603a8d1dadb9b3b6"
+    },
+    {
+      "canonical_id": "arxiv:2607.21746",
+      "normalized_title": "prism evaluating posix storage systems for ai research workflows",
+      "title": "PRISM: Evaluating POSIX Storage Systems for AI Research Workflows",
+      "authors": [
+        "Adithya Kumar",
+        "Aditya Basu",
+        "Jacob Kahn",
+        "Parth Malani",
+        "Leo Huang",
+        "Kalyan Saladi"
+      ],
+      "affiliations": [
+        "FAIR at Meta"
+      ],
+      "arxiv_id": "2607.21746",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.21746",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.21746",
+        "https://arxiv.org/pdf/2607.21746"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.21746",
+      "first_discovered_at": "2026-07-27T10:11:02+08:00",
+      "last_checked_at": "2026-07-27T10:11:02+08:00",
+      "paper_date": "2026-07-23",
+      "relevance_tags": [
+        "storage-benchmark",
+        "checkpoint",
+        "workspace",
+        "regression-detection"
+      ],
+      "relevance_score": 93,
+      "quality_score": 93,
+      "eligibility_class": "B",
+      "eligibility_evidence": [
+        {
+          "kind": "head_company_affiliation",
+          "note": "论文首页列明全部作者属于 FAIR at Meta，并给出 meta.com 通讯邮箱。",
+          "url": "https://arxiv.org/pdf/2607.21746"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2607.21746/paper.pdf",
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-27T10:11:02+08:00",
+          "source": "https://arxiv.org/abs/2607.21746"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 93,
+          "quality_score": 93,
+          "eligibility_class": "B",
+          "workbench_subsystems": [
+            "workspace storage",
+            "checkpoint store",
+            "storage observability",
+            "client materialization"
+          ],
+          "failure_modes": [
+            "共享文件系统回归导致 checkpoint 读写卡死",
+            "小文件/元数据瓶颈被峰值吞吐掩盖",
+            "统一路径接口存在但实际物化性能不可用"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-27T10:11:02+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      },
+      "venue": "arXiv 预印本",
+      "pdf_sha256": "39f23b2a22ee0a7201832d7fe0dba163861f43d71df6b84d13cbe00685a13897"
+    },
+    {
+      "canonical_id": "arxiv:2607.21642",
+      "normalized_title": "care pre execution command verification for shell executing llm agents",
+      "title": "CARE: Pre-Execution Command Verification for Shell-Executing LLM Agents",
+      "authors": [
+        "Wenxiao Zhang",
+        "Yu Liu",
+        "Zhiwei Yang",
+        "Zhongyi Zhang",
+        "Hanqi Feng",
+        "Xinyu Wang",
+        "Peng Qiu",
+        "Yanbing Liu",
+        "Barnabas Poczos",
+        "Jin B. Hong"
+      ],
+      "affiliations": [
+        "Chinese Academy of Sciences",
+        "University of Western Australia",
+        "Carnegie Mellon University"
+      ],
+      "arxiv_id": "2607.21642",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.21642",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.21642",
+        "https://arxiv.org/pdf/2607.21642"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.21642",
+      "first_discovered_at": "2026-07-27T10:11:02+08:00",
+      "last_checked_at": "2026-07-27T10:11:02+08:00",
+      "paper_date": "2026-07-21",
+      "relevance_tags": [
+        "scope-reviewed"
+      ],
+      "relevance_score": 95,
+      "quality_score": 91,
+      "eligibility_class": "none",
+      "eligibility_evidence": [
+        {
+          "kind": "scope_review",
+          "note": "official_acceptance_not_independently_verified",
+          "url": "https://arxiv.org/abs/2607.21642"
+        }
+      ],
+      "state": "rejected",
+      "rejection_reason": "official_acceptance_not_independently_verified",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-27T10:11:02+08:00",
+          "source": "https://arxiv.org/abs/2607.21642"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 95,
+          "quality_score": 91,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "tool sandbox",
+            "command verifier"
+          ],
+          "failure_modes": [
+            "arXiv 声称 ISSRE 2026 接收，但本轮未找到官方 accepted/program 条目，且无 B 类证据"
+          ],
+          "exclusion_reason": "official_acceptance_not_independently_verified",
+          "evaluated_at": "2026-07-27T10:11:02+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.21835",
+      "normalized_title": "toolguardian declarative security for ai agent tool interactions",
+      "title": "ToolGuardian: Declarative Security for AI Agent-Tool Interactions",
+      "authors": [
+        "Arun Ravindran",
+        "Saurabh Deochake"
+      ],
+      "affiliations": [
+        "UNC Charlotte",
+        "SentinelOne"
+      ],
+      "arxiv_id": "2607.21835",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.21835",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.21835",
+        "https://arxiv.org/pdf/2607.21835"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.21835",
+      "first_discovered_at": "2026-07-27T10:11:02+08:00",
+      "last_checked_at": "2026-07-27T10:11:02+08:00",
+      "paper_date": "2026-07-23",
+      "relevance_tags": [
+        "scope-reviewed"
+      ],
+      "relevance_score": 96,
+      "quality_score": 88,
+      "eligibility_class": "none",
+      "eligibility_evidence": [
+        {
+          "kind": "scope_review",
+          "note": "admission_evidence_insufficient",
+          "url": "https://arxiv.org/abs/2607.21835"
+        }
+      ],
+      "state": "rejected",
+      "rejection_reason": "admission_evidence_insufficient",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-27T10:11:02+08:00",
+          "source": "https://arxiv.org/abs/2607.21835"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 96,
+          "quality_score": 88,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "tool sandbox",
+            "authorization plane"
+          ],
+          "failure_modes": [
+            "未核验到 A 类官方录用或规定的头部机构/著名研究者 B 证据"
+          ],
+          "exclusion_reason": "admission_evidence_insufficient",
+          "evaluated_at": "2026-07-27T10:11:02+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.21962",
+      "normalized_title": "ground truth first a longitudinal evaluation instrument for agent memory and the tenure crossover in memory architecture rankings",
+      "title": "Ground Truth First: A Longitudinal Evaluation Instrument for Agent Memory, and the Tenure Crossover in Memory-Architecture Rankings",
+      "authors": [
+        "Quentin Spencer"
+      ],
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "arxiv_id": "2607.21962",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.21962",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.21962",
+        "https://arxiv.org/pdf/2607.21962"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.21962",
+      "first_discovered_at": "2026-07-27T10:11:02+08:00",
+      "last_checked_at": "2026-07-27T10:11:02+08:00",
+      "paper_date": "2026-07-24",
+      "relevance_tags": [
+        "scope-reviewed"
+      ],
+      "relevance_score": 92,
+      "quality_score": 86,
+      "eligibility_class": "none",
+      "eligibility_evidence": [
+        {
+          "kind": "scope_review",
+          "note": "admission_evidence_insufficient",
+          "url": "https://arxiv.org/abs/2607.21962"
+        }
+      ],
+      "state": "rejected",
+      "rejection_reason": "admission_evidence_insufficient",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-27T10:11:02+08:00",
+          "source": "https://arxiv.org/abs/2607.21962"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 92,
+          "quality_score": 86,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "memory store",
+            "provenance"
+          ],
+          "failure_modes": [
+            "架构相关但不满足 A/B 准入"
+          ],
+          "exclusion_reason": "admission_evidence_insufficient",
+          "evaluated_at": "2026-07-27T10:11:02+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.22165",
+      "normalized_title": "dba bench a production fidelity benchmark for llm based database operations agents",
+      "title": "DBA-Bench: A Production-Fidelity Benchmark for LLM-Based Database Operations Agents",
+      "authors": [
+        "Junming Chen",
+        "Junyang Jiang",
+        "Xu Chen",
+        "Zibo Liang",
+        "Kai Zheng"
+      ],
+      "affiliations": [
+        "University of Electronic Science and Technology of China"
+      ],
+      "arxiv_id": "2607.22165",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.22165",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.22165",
+        "https://arxiv.org/pdf/2607.22165"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.22165",
+      "first_discovered_at": "2026-07-27T10:11:02+08:00",
+      "last_checked_at": "2026-07-27T10:11:02+08:00",
+      "paper_date": "2026-07-24",
+      "relevance_tags": [
+        "scope-reviewed"
+      ],
+      "relevance_score": 91,
+      "quality_score": 89,
+      "eligibility_class": "none",
+      "eligibility_evidence": [
+        {
+          "kind": "scope_review",
+          "note": "admission_evidence_insufficient",
+          "url": "https://arxiv.org/abs/2607.22165"
+        }
+      ],
+      "state": "rejected",
+      "rejection_reason": "admission_evidence_insufficient",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-27T10:11:02+08:00",
+          "source": "https://arxiv.org/abs/2607.22165"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 91,
+          "quality_score": 89,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "stateful sandbox",
+            "completion evaluator"
+          ],
+          "failure_modes": [
+            "架构与质量达标，但未核验到 A/B 证据"
+          ],
+          "exclusion_reason": "admission_evidence_insufficient",
+          "evaluated_at": "2026-07-27T10:11:02+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.22385",
+      "normalized_title": "agentic root cause analysis through evidence grounded reasoning",
+      "title": "Agentic Root Cause Analysis through Evidence-Grounded Reasoning",
+      "authors": [
+        "Amaury Wei",
+        "Olga Fink"
+      ],
+      "affiliations": [
+        "EPFL"
+      ],
+      "arxiv_id": "2607.22385",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.22385",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.22385",
+        "https://arxiv.org/pdf/2607.22385"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.22385",
+      "first_discovered_at": "2026-07-27T10:11:02+08:00",
+      "last_checked_at": "2026-07-27T10:11:02+08:00",
+      "paper_date": "2026-07-24",
+      "relevance_tags": [
+        "scope-reviewed"
+      ],
+      "relevance_score": 82,
+      "quality_score": 88,
+      "eligibility_class": "none",
+      "eligibility_evidence": [
+        {
+          "kind": "scope_review",
+          "note": "admission_evidence_insufficient",
+          "url": "https://arxiv.org/abs/2607.22385"
+        }
+      ],
+      "state": "rejected",
+      "rejection_reason": "admission_evidence_insufficient",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-27T10:11:02+08:00",
+          "source": "https://arxiv.org/abs/2607.22385"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 82,
+          "quality_score": 88,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "observability",
+            "root-cause analysis"
+          ],
+          "failure_modes": [
+            "架构相关但不满足 A/B 准入"
+          ],
+          "exclusion_reason": "admission_evidence_insufficient",
+          "evaluated_at": "2026-07-27T10:11:02+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.21627",
+      "normalized_title": "do modules stay in their lane role drift in compound llm systems",
+      "title": "Do Modules Stay in Their Lane? Role Drift in Compound LLM Systems",
+      "authors": [
+        "Xiaoyang Cao",
+        "Siddarth Srinivasan",
+        "Michiel A. Bakker"
+      ],
+      "affiliations": [],
+      "arxiv_id": "2607.21627",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.21627",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.21627",
+        "https://arxiv.org/pdf/2607.21627"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.21627",
+      "first_discovered_at": "2026-07-27T10:11:02+08:00",
+      "last_checked_at": "2026-07-27T10:11:02+08:00",
+      "paper_date": "2026-07-21",
+      "relevance_tags": [
+        "scope-reviewed"
+      ],
+      "relevance_score": 88,
+      "quality_score": 86,
+      "eligibility_class": "none",
+      "eligibility_evidence": [
+        {
+          "kind": "scope_review",
+          "note": "reinforcement_learning_excluded",
+          "url": "https://arxiv.org/abs/2607.21627"
+        }
+      ],
+      "state": "rejected",
+      "rejection_reason": "reinforcement_learning_excluded",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-27T10:11:02+08:00",
+          "source": "https://arxiv.org/abs/2607.21627"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 88,
+          "quality_score": 86,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "orchestrator",
+            "role isolation"
+          ],
+          "failure_modes": [
+            "核心方法依赖端到端强化学习与正则化训练"
+          ],
+          "exclusion_reason": "reinforcement_learning_excluded",
+          "evaluated_at": "2026-07-27T10:11:02+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.21557",
+      "normalized_title": "openforgerl train harness native agents in any environment",
+      "title": "OpenForgeRL: Train Harness-native Agents in Any Environment",
+      "authors": [
+        "Xiao Yu",
+        "Baolin Peng",
+        "Ruize Xu",
+        "Hao Zou",
+        "Qianhui Wu",
+        "Hao Cheng",
+        "Wenlin Yao",
+        "Nikhil Singh",
+        "Zhou Yu",
+        "Jianfeng Gao"
+      ],
+      "affiliations": [],
+      "arxiv_id": "2607.21557",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.21557",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.21557",
+        "https://arxiv.org/pdf/2607.21557"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.21557",
+      "first_discovered_at": "2026-07-27T10:11:02+08:00",
+      "last_checked_at": "2026-07-27T10:11:02+08:00",
+      "paper_date": "2026-07-21",
+      "relevance_tags": [
+        "scope-reviewed"
+      ],
+      "relevance_score": 90,
+      "quality_score": 90,
+      "eligibility_class": "none",
+      "eligibility_evidence": [
+        {
+          "kind": "scope_review",
+          "note": "reinforcement_learning_excluded",
+          "url": "https://arxiv.org/abs/2607.21557"
+        }
+      ],
+      "state": "rejected",
+      "rejection_reason": "reinforcement_learning_excluded",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-27T10:11:02+08:00",
+          "source": "https://arxiv.org/abs/2607.21557"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 90,
+          "quality_score": 90,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "agent runtime",
+            "training harness"
+          ],
+          "failure_modes": [
+            "核心贡献是 harness-native Agent 强化学习训练"
+          ],
+          "exclusion_reason": "reinforcement_learning_excluded",
+          "evaluated_at": "2026-07-27T10:11:02+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.21686",
+      "normalized_title": "persistent computational state a session centric runtime for generative world models",
+      "title": "Persistent Computational State: A Session-Centric Runtime for Generative World Models",
+      "authors": [
+        "Zhen Lin"
+      ],
+      "affiliations": [],
+      "arxiv_id": "2607.21686",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.21686",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.21686",
+        "https://arxiv.org/pdf/2607.21686"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.21686",
+      "first_discovered_at": "2026-07-27T10:11:02+08:00",
+      "last_checked_at": "2026-07-27T10:11:02+08:00",
+      "paper_date": "2026-07-21",
+      "relevance_tags": [
+        "scope-reviewed"
+      ],
+      "relevance_score": 92,
+      "quality_score": 84,
+      "eligibility_class": "none",
+      "eligibility_evidence": [
+        {
+          "kind": "scope_review",
+          "note": "admission_evidence_insufficient",
+          "url": "https://arxiv.org/abs/2607.21686"
+        }
+      ],
+      "state": "rejected",
+      "rejection_reason": "admission_evidence_insufficient",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-27T10:11:02+08:00",
+          "source": "https://arxiv.org/abs/2607.21686"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 92,
+          "quality_score": 84,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "runtime",
+            "checkpoint restore"
+          ],
+          "failure_modes": [
+            "系统机制相关，但未核验到 A/B 准入"
+          ],
+          "exclusion_reason": "admission_evidence_insufficient",
+          "evaluated_at": "2026-07-27T10:11:02+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.21909",
+      "normalized_title": "claim plane enforceable change intents and dynamic scope for parallel coding agents",
+      "title": "Claim Plane: Enforceable Change Intents and Dynamic Scope for Parallel Coding Agents",
+      "authors": [
+        "Maxim Nikolaev"
+      ],
+      "affiliations": [],
+      "arxiv_id": "2607.21909",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.21909",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.21909",
+        "https://arxiv.org/pdf/2607.21909"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.21909",
+      "first_discovered_at": "2026-07-27T10:11:02+08:00",
+      "last_checked_at": "2026-07-27T10:11:02+08:00",
+      "paper_date": "2026-07-24",
+      "relevance_tags": [
+        "scope-reviewed"
+      ],
+      "relevance_score": 98,
+      "quality_score": 83,
+      "eligibility_class": "none",
+      "eligibility_evidence": [
+        {
+          "kind": "scope_review",
+          "note": "admission_evidence_insufficient",
+          "url": "https://arxiv.org/abs/2607.21909"
+        }
+      ],
+      "state": "rejected",
+      "rejection_reason": "admission_evidence_insufficient",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-27T10:11:02+08:00",
+          "source": "https://arxiv.org/abs/2607.21909"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 98,
+          "quality_score": 83,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "control plane",
+            "concurrency control"
+          ],
+          "failure_modes": [
+            "高度相关，但单作者预印本未核验到 A/B 准入"
+          ],
+          "exclusion_reason": "admission_evidence_insufficient",
+          "evaluated_at": "2026-07-27T10:11:02+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.22445",
+      "normalized_title": "dynamic capability scoping for enterprise ai agents a synthetic dataset and three source permission architecture",
+      "title": "Dynamic Capability Scoping for Enterprise AI Agents: A Synthetic Dataset and Three-Source Permission Architecture",
+      "authors": [
+        "Halil Burak Noyan"
+      ],
+      "affiliations": [],
+      "arxiv_id": "2607.22445",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.22445",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.22445",
+        "https://arxiv.org/pdf/2607.22445"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.22445",
+      "first_discovered_at": "2026-07-27T10:11:02+08:00",
+      "last_checked_at": "2026-07-27T10:11:02+08:00",
+      "paper_date": "2026-07-24",
+      "relevance_tags": [
+        "scope-reviewed"
+      ],
+      "relevance_score": 95,
+      "quality_score": 80,
+      "eligibility_class": "none",
+      "eligibility_evidence": [
+        {
+          "kind": "scope_review",
+          "note": "admission_evidence_insufficient",
+          "url": "https://arxiv.org/abs/2607.22445"
+        }
+      ],
+      "state": "rejected",
+      "rejection_reason": "admission_evidence_insufficient",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-27T10:11:02+08:00",
+          "source": "https://arxiv.org/abs/2607.22445"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 95,
+          "quality_score": 80,
+          "eligibility_class": null,
+          "workbench_subsystems": [
+            "authorization plane",
+            "tool sandbox"
+          ],
+          "failure_modes": [
+            "高度相关，但未核验到 A/B 准入"
+          ],
+          "exclusion_reason": "admission_evidence_insufficient",
+          "evaluated_at": "2026-07-27T10:11:02+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    }
+  ],
+  "record_updates": {},
+  "scan_state": {
+    "last_scanned_at": "2026-07-27T10:11:02+08:00",
+    "official_sources": [
+      "https://arxiv.org/list/cs.SE/new",
+      "https://arxiv.org/list/cs.DC/new",
+      "https://arxiv.org/list/cs.OS/new",
+      "https://arxiv.org/list/cs.AI/new",
+      "https://arxiv.org/list/cs.MA/new",
+      "https://arxiv.org/list/cs.CL/new",
+      "https://arxiv.org/list/cs.HC/new",
+      "https://arxiv.org/list/cs.CR/new",
+      "https://icml.cc/Downloads/2026",
+      "https://professional.mit.edu/programs/faculty-profiles/alex-pentland",
+      "https://labs.oracle.com/pls/apex/f?p=94065:11:107901269247533:2193",
+      "https://www.alibabacloud.com/help/en/skillsportal/learn-about-the-alibaba-cloud-agent-skills-portal"
+    ],
+    "venue_scans": {
+      "ICML": {
+        "edition": "2026",
+        "official_list_url": "https://icml.cc/Downloads/2026",
+        "checked_ids": [
+          "62856",
+          "65930",
+          "63666",
+          "2607.22024"
+        ],
+        "complete": false
+      },
+      "FAST": {
+        "edition": "2026",
+        "official_list_url": "https://www.usenix.org/conference/fast26/technical-sessions",
+        "checked_ids": [
+          "fast26-sysspec",
+          "fast26-skysync"
+        ],
+        "complete": false
+      },
+      "AAMAS": {
+        "edition": "2026",
+        "official_list_url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+        "checked_ids": [
+          "WQMU8577"
+        ],
+        "complete": false
+      }
+    },
+    "selected_ids": [
+      "arxiv:2607.22015",
+      "arxiv:2607.22024",
+      "arxiv:2607.21888",
+      "arxiv:2607.21758",
+      "arxiv:2607.21746"
+    ],
+    "eligible_inventory_ids": [],
+    "discovered_pending_ids": [],
+    "rejected_ids": [
+      "arxiv:2607.21642",
+      "arxiv:2607.21835",
+      "arxiv:2607.21962",
+      "arxiv:2607.22165",
+      "arxiv:2607.22385",
+      "arxiv:2607.21627",
+      "arxiv:2607.21557",
+      "arxiv:2607.21686",
+      "arxiv:2607.21909",
+      "arxiv:2607.22445"
+    ],
+    "inventory_before": 0,
+    "inventory_after": 0,
+    "scan_complete": false,
+    "cursor_note": "Recent arXiv batch produced exactly five eligible unpublished records. Continue official ICML/FAST/AAMAS cursors if the next round inventory is below five."
+  },
+  "run_log": {
+    "run_id": "agent-workbench-architecture-v1-20260727T101102+0800",
+    "run_time": "2026-07-27T10:11:02+08:00",
+    "active_scope": "agent-workbench-architecture-v1",
+    "window_start": "2026-06-28T00:00:00+08:00",
+    "window_end": "2026-07-27T10:11:02+08:00",
+    "search_terms": [
+      "agent architecture runtime orchestration state",
+      "durable workflow completion contract output validation",
+      "artifact provenance file lifecycle client server sync",
+      "tool authorization observability replay failure diagnosis"
+    ],
+    "arxiv_categories": [
+      "cs.SE",
+      "cs.DC",
+      "cs.OS",
+      "cs.AI",
+      "cs.MA",
+      "cs.CL",
+      "cs.HC",
+      "cs.CR"
+    ],
+    "arxiv_official_page_entries_reviewed": 461,
+    "arxiv_new_to_cache_count": 363,
+    "venue_scans": [
+      {
+        "venue": "ICML",
+        "edition": "2026",
+        "official_list_url": "https://icml.cc/Downloads/2026",
+        "purpose": "A-class verification for arXiv:2607.22024"
+      }
+    ],
+    "cache_added_count": 15,
+    "cache_updated_count": 0,
+    "cache_rejected_count": 10,
+    "hard_gate_review_count": 15,
+    "fulltext_review_count": 10,
+    "reinforcement_learning_excluded_count": 2,
+    "inventory_before": 0,
+    "inventory_after": 0,
+    "selected_count": 5,
+    "selected_ids": [
+      "arxiv:2607.22015",
+      "arxiv:2607.22024",
+      "arxiv:2607.21888",
+      "arxiv:2607.21758",
+      "arxiv:2607.21746"
+    ],
+    "admission_counts": {
+      "A": 1,
+      "B": 4
+    },
+    "highest_recommendation": {
+      "canonical_id": "arxiv:2607.22015",
+      "title": "Are Production Cloud Skills Adequately Tested? Measuring and Governing Skill Test Coverage in Practice",
+      "architecture_relevance_score": 99,
+      "quality_score": 96
+    },
+    "failures": [
+      {
+        "kind": "official_acceptance_not_verified",
+        "canonical_id": "arxiv:2607.21642",
+        "detail": "CARE's ISSRE 2026 claim was visible on arXiv/author pages, but no official accepted/program entry was found; rejected under A/B gate.",
+        "resolved": true
+      }
+    ],
+    "verification_notes": [
+      "five selected PDFs parsed completely (9, 14, 11, 13 and 23 pages)",
+      "ten local architecture, protocol and results page images rendered at 1377x1782",
+      "ICML A evidence uses the official 2026 Downloads list",
+      "HUMANLY GitHub/project, Oracle SSC project, Alibaba Cloud Skills Portal and ICML Downloads returned HTTP 200",
+      "report and index contain no scripts, CDN assets, remote images, or broken local links"
+    ],
+    "report_path": "reports/2026-07-27/2026-07-27_10-11.html",
+    "status": "success"
+  }
+}

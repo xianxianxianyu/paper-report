@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="从工程和研究视角深度分析 MAS-PromptBench：为什么多智能体 Prompt 优化不是逐个优化 Agent，而是控制一个耦合系统。">
+  <title>别急着优化每个 Agent 的 Prompt｜MAS-PromptBench 深度分析</title>
+  <style>
+    :root{--bg:#f4f1ea;--paper:#fffdf8;--ink:#202018;--muted:#6c6a61;--line:#d9d2c4;--blue:#2447d8;--cyan:#087f8c;--red:#b33d28;--gold:#a06a00;--soft:#ece7dc;--shadow:0 18px 55px rgba(53,43,25,.10)}
+    @media(prefers-color-scheme:dark){:root{--bg:#11130f;--paper:#1a1d18;--ink:#f1efe7;--muted:#b5b2a8;--line:#3a3d34;--blue:#8ea5ff;--cyan:#6cd1d8;--red:#ff927c;--gold:#e8bc62;--soft:#252921;--shadow:none}}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.85 Georgia,"Noto Serif SC","Songti SC","STSong",serif}a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}.topbar{font:14px/1.4 system-ui,"PingFang SC",sans-serif;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--paper) 92%,transparent);position:sticky;top:0;z-index:20;backdrop-filter:blur(12px)}.topbar .inner{width:min(1180px,92vw);margin:auto;display:flex;justify-content:space-between;gap:20px;padding:12px 0}.topbar nav{display:flex;gap:16px}.hero{padding:76px 0 52px;border-bottom:1px solid var(--line);background:radial-gradient(circle at 85% 10%,rgba(36,71,216,.16),transparent 32%),radial-gradient(circle at 10% 70%,rgba(8,127,140,.13),transparent 30%)}.hero-inner{width:min(1060px,92vw);margin:auto}.kicker{font:750 13px/1.3 system-ui,"PingFang SC",sans-serif;letter-spacing:.16em;color:var(--blue);text-transform:uppercase}.hero h1{font-size:clamp(40px,7vw,76px);line-height:1.08;letter-spacing:-.04em;max-width:970px;margin:.24em 0}.dek{font-size:clamp(20px,2.4vw,27px);line-height:1.55;max-width:880px;color:var(--muted)}.meta{font:14px/1.6 system-ui,"PingFang SC",sans-serif;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:28px}.layout{width:min(1180px,92vw);margin:42px auto 90px;display:grid;grid-template-columns:235px minmax(0,760px);gap:58px;justify-content:center}.toc{font:14px/1.5 system-ui,"PingFang SC",sans-serif;position:sticky;top:70px;align-self:start;border-top:3px solid var(--ink);padding-top:14px}.toc strong{display:block;margin-bottom:8px}.toc a{display:block;color:var(--muted);text-decoration:none;padding:6px 0;border-bottom:1px solid var(--line)}.toc a:hover{color:var(--blue)}article{min-width:0}.lead{font-size:21px;line-height:1.9}.summary{background:var(--ink);color:var(--paper);padding:26px 30px;border-radius:3px;margin:32px 0}.summary h2{color:inherit;margin-top:0}.summary ul{margin-bottom:0}.summary b{color:#c5d3ff}h2{font-size:34px;line-height:1.25;margin:2.1em 0 .65em;letter-spacing:-.025em}h3{font:750 21px/1.4 system-ui,"PingFang SC",sans-serif;margin:1.7em 0 .5em}p{margin:1em 0}.dropcap:first-letter{float:left;font-size:75px;line-height:.78;padding:.12em .1em 0 0;color:var(--blue);font-weight:700}.pull{font-size:28px;line-height:1.5;border-left:6px solid var(--blue);margin:42px 0;padding:10px 0 10px 25px;color:var(--blue)}.equation{font:17px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--soft);border:1px solid var(--line);padding:18px 20px;margin:24px 0;overflow:auto}.fact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}.fact{border-top:4px solid var(--blue);background:var(--paper);box-shadow:var(--shadow);padding:18px}.fact strong{display:block;font:800 30px/1.1 system-ui,sans-serif;color:var(--blue)}.fact span{font:14px/1.5 system-ui,"PingFang SC",sans-serif;color:var(--muted)}.data-table{width:100%;border-collapse:collapse;font:15px/1.5 system-ui,"PingFang SC",sans-serif;margin:24px 0}.data-table th,.data-table td{padding:12px;border-bottom:1px solid var(--line);text-align:left}.data-table th{border-top:2px solid var(--ink)}.pos{color:var(--cyan);font-weight:750}.neg{color:var(--red);font-weight:750}.neutral{color:var(--muted)}figure{margin:38px 0;background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow)}figure img{display:block;width:100%;max-height:760px;object-fit:contain;background:#fff}figcaption{padding:14px 18px;font:13px/1.6 system-ui,"PingFang SC",sans-serif;color:var(--muted);border-top:1px solid var(--line)}.insight,.caveat{padding:20px 23px;margin:28px 0;border:1px solid var(--line);background:var(--paper)}.insight{border-left:5px solid var(--cyan)}.caveat{border-left:5px solid var(--red)}.insight b,.caveat b{font-family:system-ui,"PingFang SC",sans-serif}.checklist{counter-reset:item;list-style:none;padding:0}.checklist li{counter-increment:item;position:relative;padding:16px 0 16px 58px;border-bottom:1px solid var(--line)}.checklist li:before{content:counter(item);position:absolute;left:0;top:15px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:white;font:800 15px/1 system-ui}.sourcebox{margin-top:60px;padding-top:22px;border-top:3px solid var(--ink);font:14px/1.7 system-ui,"PingFang SC",sans-serif;color:var(--muted)}.next{margin-top:46px;padding:24px;background:var(--soft);font-family:system-ui,"PingFang SC",sans-serif}.next a{font-weight:750}.badge{display:inline-block;padding:3px 9px;border:1px solid currentColor;border-radius:999px;font:12px/1.5 system-ui,sans-serif;color:var(--gold)}
+    @media(max-width:850px){.layout{grid-template-columns:1fr}.toc{position:static}.fact-grid{grid-template-columns:1fr}.topbar nav{display:none}.hero{padding-top:52px}.hero h1{font-size:43px}}
+    @media print{.topbar,.toc,.next{display:none}.layout{display:block;width:100%}.hero{padding:24px 0}.hero h1{font-size:45px}body{background:#fff;color:#111}figure,.fact{box-shadow:none;break-inside:avoid}a{color:#111}}
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="inner"><a href="../../index.html">多智能体论文雷达</a><nav><a href="#evidence">关键证据</a><a href="#playbook">工程清单</a><a href="finsagent.html">下一篇：FinSAgent →</a></nav></div></header>
+  <section class="hero"><div class="hero-inner">
+    <div class="kicker">Paper Reading · Multi-Agent Systems</div>
+    <h1>别急着优化每个 Agent 的 Prompt</h1>
+    <p class="dek">MAS-PromptBench 最有价值的发现，不是“自动提示优化最高能涨 24 个点”，而是：一旦 Agent 进入协作网络，Prompt 就不再是局部说明书，而变成耦合控制系统的一部分。</p>
+    <div class="meta"><span>论文：MAS-PromptBench</span><span>arXiv:2606.23664v1</span><span>Juyang Bai · Laixi Shi</span><span>2026-07-21 阅读笔记</span><span class="badge">尚未录用的预印本</span></div>
+  </div></section>
+
+  <main class="layout">
+    <aside class="toc"><strong>本文目录</strong><a href="#thesis">1. 我读到的核心命题</a><a href="#model">2. Prompt 已是系统变量</a><a href="#evidence">3. 四组关键证据</a><a href="#why">4. 为什么会这样</a><a href="#not-prove">5. 论文没有证明什么</a><a href="#playbook">6. 工程实践清单</a><a href="#verdict">7. 最终判断</a></aside>
+    <article>
+      <p class="lead dropcap">在单 Agent 时代，Prompt 优化很像改一份岗位说明书：目标明确、反馈直接、改坏了也容易定位。到了多智能体系统，情况完全不同。一个 Agent 的输出会成为另一个 Agent 的输入；局部措辞会改变消息长度、证据顺序、置信表达和下游注意力。于是，“把每个 Agent 分别调得更聪明”并不必然得到一个更聪明的团队。</p>
+
+      <section class="summary">
+        <h2>先给结论</h2>
+        <ul>
+          <li><b>Prompt 优化不是逐 Agent 的局部搜索，而是受任务、拓扑、协议和团队规模共同约束的系统优化。</b></li>
+          <li>当任务有可验证的局部行为、通信格式结构化、团队较小时，优化更容易传导到最终结果。</li>
+          <li>团队变大或信息流设计不当时，局部改进可能被稀释、覆盖，甚至被放大成系统性退化。</li>
+          <li>所以工程顺序应该是：先稳定协作结构，再优化角色 Prompt；先做端到端回归，再看单 Agent 分数。</li>
+        </ul>
+      </section>
+
+      <h2 id="thesis">1. 我读到的核心命题：团队不是 Agent 的加法</h2>
+      <p>论文表面上是在做一个 benchmark：覆盖 9 个任务、5 种工作流拓扑、3 种通信协议、4 个团队规模和 2 个提示优化器。可真正贯穿全文的命题更像组织设计：</p>
+      <blockquote class="pull">个体能力的改进，只有穿过组织结构并保留到最终决策时，才算系统能力的改进。</blockquote>
+      <p>这句话解释了为什么单 Agent 上稳定有效的优化器，到了 MAS 上会出现从 <span class="pos">+24.0</span> 到 <span class="neg">−16.0</span> 的巨大摆动。优化器可能确实让某个角色更擅长回答局部问题，但如果它同时让消息更冗长、改变证据字段、破坏聚合器的预期，最终系统反而会变差。</p>
+      <p>因此，这篇论文不是在证明“Prompt 优化有效”，而是在证明“Prompt 优化的效果高度条件化”。这比再报一个平均提升更重要。</p>
+
+      <h2 id="model">2. Prompt 已经从文本，变成系统变量</h2>
+      <p>作者把一个多智能体系统写成三元组 <em>M = (A, G, P)</em>：Agent 集合 A、协调拓扑 G、通信协议 P。再加上任务分布 T 和团队规模 n，Prompt 优化的收益其实是下面这个函数：</p>
+      <div class="equation">收益 Δ = f（任务 T，拓扑 G，通信协议 P，团队规模 n，优化器 O，预算 B）</div>
+      <p>这有一个很实际的含义：所谓“最佳 Prompt”并不存在脱离环境的版本。一个适合顺序链路的角色提示，放进中央调度结构可能会重复规划；一个适合自由交流的提示，放进 JSON 协议可能产生字段冲突。优化对象不是几段孤立文本，而是文本与信息流的联合配置。</p>
+      <figure><a href="https://arxiv.org/pdf/2606.23664"><img src="../../papers/2606.23664/assets/fig2-overview-p4.webp" alt="MAS-PromptBench 四个评测轴"></a><figcaption>Figure 2 / PDF 第 4 页：论文把任务、工作流拓扑、通信协议与团队规模作为四个控制轴。来源：arXiv 官方 PDF。© 原作者，仅用于本地研究评论。</figcaption></figure>
+
+      <h2 id="evidence">3. 四组关键证据：为什么“优化每个人”会失败</h2>
+      <h3>证据一：单 Agent 的平均收益，反而高于所有多 Agent 拓扑</h3>
+      <p>在 9 个任务上，单 Agent 经 MAS-GEPA 对应的提示优化后平均提升 <span class="pos">+4.2</span> 个百分点；四种多 Agent 拓扑的最高平均提升只有去中心化结构的 <span class="pos">+2.3</span>，Independent 甚至平均 <span class="neg">−0.5</span>。</p>
+      <div class="fact-grid"><div class="fact"><strong>+4.2</strong><span>单 Agent 平均优化收益</span></div><div class="fact"><strong>+2.3</strong><span>最佳 MAS 拓扑平均收益</span></div><div class="fact"><strong>−0.5</strong><span>Independent 拓扑平均收益</span></div></div>
+      <p>这不是说多 Agent 本身更差。表中多 Agent 的未优化基线往往已经更高；问题在于，当前优化方法更难从一个较强、且内部耦合的系统中继续挖出稳定收益。换句话说，<strong>能力上限和可优化性是两回事</strong>。</p>
+      <figure><a href="https://arxiv.org/pdf/2606.23664"><img src="../../papers/2606.23664/assets/table3-topology-p8.webp" alt="不同工作流拓扑下的提示优化收益"></a><figcaption>Figure 3 与 Table 3 / PDF 第 8 页：同一个优化器在不同任务与拓扑上出现相反结果。来源：arXiv 官方 PDF。© 原作者，仅用于本地研究评论。</figcaption></figure>
+
+      <h3>证据二：拓扑会把收益和错误一起放大</h3>
+      <table class="data-table"><thead><tr><th>配置</th><th>任务</th><th>变化</th><th>如何理解</th></tr></thead><tbody>
+        <tr><td>Centralized</td><td>APPS</td><td class="pos">+14.0</td><td>协调者能把局部编码改进汇聚成结果</td></tr>
+        <tr><td>Centralized</td><td>HotpotQA</td><td class="neg">−9.0</td><td>中央节点可能成为错误路由与压缩瓶颈</td></tr>
+        <tr><td>Independent</td><td>MATH</td><td class="neg">−16.0</td><td>并行角色各自变化，却缺少消息协商来保留改进</td></tr>
+        <tr><td>Decentralized</td><td>HotpotQA</td><td class="pos">+12.0</td><td>多跳证据在横向交换中更容易被补全</td></tr>
+      </tbody></table>
+      <p>同一个拓扑可以在一个任务上大涨、在另一个任务上大跌。这说明拓扑不是独立的“架构选择”，它决定了 Prompt 修改如何传播。中央结构的优点是放大和整合，缺点也是放大和整合：协调者一旦误判，所有下游都会服从同一个错误方向。</p>
+
+      <h3>证据三：结构化通信不是为了好看，而是为了让局部改进可传递</h3>
+      <p>MAS-GEPA 在 Freeform、Semi-structured、Structured 协议下的平均收益依次为 <span class="pos">+1.6、+2.4、+4.3</span>；换成 MAS-MIPRO 后趋势仍在，依次为 <span class="pos">+0.1、+4.8、+6.3</span>。这里最重要的不是 JSON 本身，而是共享字段让“状态、证据、置信度、下一步”变成可被下游稳定消费的接口。</p>
+      <figure><a href="https://arxiv.org/pdf/2606.23664"><img src="../../papers/2606.23664/assets/fig4-communication-p9.webp" alt="通信协议结构化程度与优化收益"></a><figcaption>Figure 4 / PDF 第 9 页：结构越明确，Prompt 优化的收益越容易穿过消息链路。来源：arXiv 官方 PDF。© 原作者，仅用于本地研究评论。</figcaption></figure>
+      <div class="insight"><b>我的推断：</b>结构化协议相当于给多智能体系统增加了“类型系统”。它不能保证消息正确，但能降低接口漂移，让优化器修改一个角色时，不至于同时破坏下游解析假设。论文展示了相关性，尚未用因果实验完全分离“格式更稳定”和“内容更简短”等机制。</div>
+
+      <h3>证据四：Agent 越多，Prompt 优化越难，而不是机会越多</h3>
+      <p>团队规模从 2、4、8 增至 10 时，平均优化收益从 <span class="pos">+2.4</span> 降为 <span class="pos">+0.6</span>，随后转为 <span class="neg">−0.9、−2.1</span>。Centralized HotpotQA 更极端：2 个 Agent 时是 <span class="pos">+5.0</span>，10 个 Agent 时变成 <span class="neg">−12.0</span>。</p>
+      <figure><a href="https://arxiv.org/pdf/2606.23664"><img src="../../papers/2606.23664/assets/table4-team-size-p10.webp" alt="团队规模与提示优化收益"></a><figcaption>Table 4 / PDF 第 10 页：团队扩大后，平均收益逐步被协调复杂度吞噬。来源：arXiv 官方 PDF。© 原作者，仅用于本地研究评论。</figcaption></figure>
+
+      <h2 id="why">4. 为什么会这样：从“提示搜索”改用“控制系统”视角</h2>
+      <p>论文给出了经验规律，但没有完整的理论解释。基于结果，我认为至少有四个机制同时存在：</p>
+      <h3>4.1 局部目标与全局目标不一致</h3>
+      <p>优化器通常根据全系统得分和某个 Agent 的轨迹来改提示，可单个角色对最终奖励的贡献并不容易辨认。上游答得更完整，可能让下游上下文更长；批评者更谨慎，可能降低最终回答率。局部“看起来更好”并不等于全局更好。</p>
+      <h3>4.2 消息链路造成信息损耗</h3>
+      <p>顺序链越长，信息经过的重写与摘要越多。一个 Agent 新增的有用细节，可能在下一跳被删掉；反过来，一个措辞偏差可能被反复引用，逐步固化成团队共识。</p>
+      <h3>4.3 聚合器存在非线性</h3>
+      <p>多数投票、best-of-N、中央汇总都不是简单求平均。某个角色从 49% 提到 55%，未必改变多数票；另一个角色从偶发错误变成高置信错误，却可能显著改变最终答案。团队输出对个体变化的响应是不平滑的。</p>
+      <h3>4.4 优化改变的不只是答案，还改变接口</h3>
+      <p>自然语言 Prompt 会同时影响内容、格式、长度、语气和置信度。单 Agent 里这几件事捆在一起问题不大；MAS 里，它们都是通信协议的一部分。这也解释了为什么显式结构可以改善可优化性。</p>
+
+      <h2 id="not-prove">5. 这篇论文没有证明什么</h2>
+      <div class="caveat"><b>第一，它没有证明“结构化通信永远更好”。</b>论文测的是结构化协议下“优化前后差值”更大，不是结构化系统的绝对性能在所有任务都最高。收益空间大，也可能因为基线更弱。</div>
+      <div class="caveat"><b>第二，它没有给出稳定性或统计显著性全景。</b>不少单元格基于较小任务子集，正文主要报告点估计；缺少统一置信区间、重复运行方差和多重比较校正。</div>
+      <div class="caveat"><b>第三，它只覆盖两个自然扩展的优化器。</b>MAS-GEPA 和 MAS-MIPRO 复现了部分趋势，但还不能代表专门为拓扑、角色依赖或信用分配设计的未来算法。</div>
+      <div class="caveat"><b>第四，它没有把 token、延迟和优化预算纳入主结论。</b>一个收益更高的配置，如果需要更多 rollout 或更昂贵的团队执行，生产价值可能完全不同。</div>
+      <p>所以，我把这篇论文视为一张很好的“风险地图”，而不是多智能体 Prompt 优化的最终排行榜。</p>
+
+      <h2 id="playbook">6. 如果你正在做多 Agent 产品，先做这七件事</h2>
+      <ol class="checklist">
+        <li><strong>先证明多 Agent 值得。</strong>用同等 token 和延迟预算，与强单 Agent、self-consistency、工具增强单 Agent 比较。</li>
+        <li><strong>冻结拓扑后再调 Prompt。</strong>同时改变角色、消息路由和 Prompt，会让回归来源无法定位。</li>
+        <li><strong>为消息定义最小契约。</strong>至少显式包含：任务状态、关键证据、置信度、未决问题、下一步；不要把完整思维过程当接口。</li>
+        <li><strong>从 2–4 个 Agent 开始。</strong>增加角色必须带来独占信息或独立检查，否则只是增加交接面。</li>
+        <li><strong>局部指标与端到端指标同时看。</strong>Agent 自身准确率上升却让系统下降，是 MAS 中的常态风险。</li>
+        <li><strong>优化后做跨拓扑回归。</strong>尤其检查中央调度器、最终聚合器和高频上游角色，它们最可能放大变化。</li>
+        <li><strong>保留一键回滚和 canary。</strong>Prompt 是代码级配置；版本、测试集、成本和下游依赖都应可追踪。</li>
+      </ol>
+
+      <h2 id="verdict">7. 最终判断：这篇论文值得精读，但更值得被误读后纠正</h2>
+      <p>MAS-PromptBench 的 headline 很容易被写成“多智能体 Prompt 优化最高提升 24 点”。但如果只记住这个数字，就错过了全文最有价值的部分：优化也能让系统下降 16 点，而且团队越大，平均收益越可能转负。</p>
+      <p>我给它高评价，是因为它没有把失败藏在平均数后面。它提醒我们，多智能体系统真正稀缺的不是更多角色，而是<strong>可传递的局部改进、可控的信息流和可审计的组织结构</strong>。未来更好的优化器，也许不该只改 Prompt，而应同时理解谁依赖谁、消息以什么格式传递、最终奖励如何回到具体角色。</p>
+      <p>换句话说：当 Agent 组成团队后，Prompt 工程的下一个形态不是“更会写提示词”，而是<strong>面向组织的控制工程</strong>。</p>
+
+      <div class="sourcebox"><strong>证据边界与来源</strong><br>本文依据 arXiv v1 全文、论文表格与公开项目材料撰写；数值均来自作者实验，未进行独立复现。论文当前未见录用声明。<br><a href="https://arxiv.org/abs/2606.23664">arXiv 摘要页</a> · <a href="https://arxiv.org/pdf/2606.23664">官方 PDF</a> · <a href="../../papers/2606.23664/paper.pdf">本地 PDF</a> · <a href="https://juyangbai.github.io/MAS-PromptBench/">项目页</a> · <a href="https://github.com/juyangbai/MAS-PromptBench">代码仓库</a></div>
+      <div class="next">下一篇：<a href="finsagent.html">金融 RAG 的敌人不是没读够，而是读错了——FinSAgent 深度分析 →</a></div>
+    </article>
+  </main>
+</body>
+</html>

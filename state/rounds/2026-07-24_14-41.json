@@ -1,0 +1,787 @@
+{
+  "run_id": "agent-workbench-architecture-v1-20260724T144118+0800",
+  "run_time": "2026-07-24T14:41:18+08:00",
+  "active_scope": "agent-workbench-architecture-v1",
+  "report_path": "reports/2026-07-24/2026-07-24_14-41.html",
+  "selected_ids": [
+    "fast26-sysspec",
+    "fast26-skysync",
+    "arxiv:2602.03786",
+    "arxiv:2607.20536",
+    "aamas2026-wqmu8577"
+  ],
+  "record_updates": {
+    "aamas2026-wqmu8577": {
+      "last_checked_at": "2026-07-24T14:41:18+08:00",
+      "relevance_score": 90,
+      "quality_score": 89,
+      "eligibility_class": "A",
+      "scope_decision": {
+        "state": "eligible",
+        "architecture_relevance_score": 90,
+        "quality_score": 89,
+        "eligibility_class": "A",
+        "workbench_subsystems": [
+          "orchestrator",
+          "task graph",
+          "shared memory",
+          "worker routing",
+          "observability projection"
+        ],
+        "failure_modes": [
+          "冗余 worker 重复推理",
+          "共享记忆噪声传播",
+          "单 Agent 失效造成依赖链静默断裂",
+          "协作图与真实状态漂移"
+        ],
+        "exclusion_reason": null
+      }
+    }
+  },
+  "records": [
+    {
+      "canonical_id": "arxiv:2602.03786",
+      "normalized_title": "aorchestra automating sub agent creation for agentic orchestration",
+      "title": "AOrchestra: Automating Sub-Agent Creation for Agentic Orchestration",
+      "authors": [
+        "Jianhao Ruan",
+        "Zhihao Xu",
+        "Yiran Peng",
+        "Fashen Ren",
+        "Zhaoyang Yu",
+        "Xinbing Liang",
+        "Jinyu Xiang",
+        "Yongru Chen",
+        "Bang Liu",
+        "Chenglin Wu",
+        "Yuyu Luo",
+        "Jiayi Zhang"
+      ],
+      "affiliations": [
+        "DeepWisdom",
+        "HKUST(GZ)",
+        "RUC",
+        "ECNU",
+        "UdeM & Mila"
+      ],
+      "arxiv_id": "2602.03786",
+      "arxiv_version": "v2",
+      "doi": "10.48550/arXiv.2602.03786",
+      "openreview_id": null,
+      "venue_id": "ICML2026-poster-65930",
+      "source_type": "arxiv+venue",
+      "source_urls": [
+        "https://arxiv.org/abs/2602.03786",
+        "https://arxiv.org/pdf/2602.03786",
+        "https://icml.cc/Downloads/2026",
+        "https://icml.cc/virtual/2026/poster/65930"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2602.03786",
+      "first_discovered_at": "2026-07-24T14:41:18+08:00",
+      "last_checked_at": "2026-07-24T14:41:18+08:00",
+      "paper_date": "2026-02-03",
+      "relevance_tags": [
+        "dynamic-subagent",
+        "orchestration",
+        "capability-control"
+      ],
+      "relevance_score": 99,
+      "quality_score": 96,
+      "eligibility_class": "A",
+      "eligibility_evidence": [
+        {
+          "kind": "official_accepted_list",
+          "note": "ICML 2026 官方 Downloads/virtual poster 页面列出该论文；论文首页同时标注 PMLR 306。",
+          "url": "https://icml.cc/Downloads/2026"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2602.03786/paper.pdf",
+      "version_history": [
+        {
+          "version": "v2",
+          "checked_at": "2026-07-24T14:41:18+08:00",
+          "source": "https://arxiv.org/abs/2602.03786"
+        },
+        {
+          "version": "ICML2026",
+          "checked_at": "2026-07-24T14:41:18+08:00",
+          "source": "https://icml.cc/Downloads/2026"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 99,
+          "quality_score": 96,
+          "eligibility_class": "A",
+          "workbench_subsystems": [
+            "orchestrator",
+            "scheduler",
+            "context router",
+            "tool registry",
+            "completion gate"
+          ],
+          "failure_modes": [
+            "静态角色覆盖不了运行时出现的新子任务",
+            "上下文过度共享导致 context rot",
+            "Finish 被接受但预期 Artifact 不存在"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-24T14:41:18+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.20536",
+      "normalized_title": "appworld ul benchmarking diverse agent user interactions for tool use",
+      "title": "AppWorld-UL: Benchmarking Diverse Agent-User Interactions for Tool-Use",
+      "authors": [
+        "Junzhi Chen",
+        "Harsh Trivedi",
+        "Jane Pan",
+        "Michael Zhang",
+        "Tejas Srinivasan",
+        "Niranjan Balasubramanian",
+        "Ashish Sabharwal"
+      ],
+      "affiliations": [
+        "New York University",
+        "Allen Institute for AI",
+        "University of Southern California",
+        "Stony Brook University"
+      ],
+      "arxiv_id": "2607.20536",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.20536",
+      "openreview_id": null,
+      "venue_id": "ICML2026-poster-62856",
+      "source_type": "arxiv+venue",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.20536",
+        "https://arxiv.org/pdf/2607.20536",
+        "https://icml.cc/Downloads/2026",
+        "https://icml.cc/virtual/2026/poster/62856"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.20536",
+      "first_discovered_at": "2026-07-24T14:41:18+08:00",
+      "last_checked_at": "2026-07-24T14:41:18+08:00",
+      "paper_date": "2026-07-10",
+      "relevance_tags": [
+        "human-in-the-loop",
+        "stateful-tools",
+        "side-effect-validation"
+      ],
+      "relevance_score": 96,
+      "quality_score": 95,
+      "eligibility_class": "A",
+      "eligibility_evidence": [
+        {
+          "kind": "official_accepted_list",
+          "note": "ICML 2026 官方 Downloads/virtual poster 页面列出该论文；论文首页同时标注 PMLR 306。",
+          "url": "https://icml.cc/Downloads/2026"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2607.20536/paper.pdf",
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T14:41:18+08:00",
+          "source": "https://arxiv.org/abs/2607.20536"
+        },
+        {
+          "version": "ICML2026",
+          "checked_at": "2026-07-24T14:41:18+08:00",
+          "source": "https://icml.cc/Downloads/2026"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 96,
+          "quality_score": 95,
+          "eligibility_class": "A",
+          "workbench_subsystems": [
+            "human-in-the-loop lifecycle",
+            "approval gate",
+            "state store",
+            "event log",
+            "completion evaluator"
+          ],
+          "failure_modes": [
+            "不可逆动作未获确认就执行",
+            "任务不可行却长期停留在运行中",
+            "最终状态忽略真实数据库副作用"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-24T14:41:18+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "fast26-sysspec",
+      "normalized_title": "sharpen the spec cut the code a case for generative file system with sysspec",
+      "title": "Sharpen the Spec, Cut the Code: A Case for Generative File System with SYSSPEC",
+      "authors": [
+        "Qingyuan Liu",
+        "Mo Zou",
+        "Hengbin Zhang",
+        "Dong Du",
+        "Yubin Xia",
+        "Haibo Chen"
+      ],
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "arxiv_id": null,
+      "arxiv_version": null,
+      "doi": null,
+      "openreview_id": null,
+      "venue_id": "fast26-sysspec",
+      "source_type": "venue",
+      "source_urls": [
+        "https://www.usenix.org/conference/fast26/presentation/liu-qingyuan",
+        "https://www.usenix.org/system/files/fast26-liu-qingyuan.pdf"
+      ],
+      "pdf_url": "https://www.usenix.org/system/files/fast26-liu-qingyuan.pdf",
+      "first_discovered_at": "2026-07-24T14:41:18+08:00",
+      "last_checked_at": "2026-07-24T14:41:18+08:00",
+      "paper_date": "2026-02-24",
+      "relevance_tags": [
+        "specification",
+        "transactional-artifact",
+        "invariant-validation"
+      ],
+      "relevance_score": 100,
+      "quality_score": 99,
+      "eligibility_class": "A",
+      "eligibility_evidence": [
+        {
+          "kind": "official_proceedings",
+          "note": "USENIX FAST 2026 官方技术会议页面与 proceedings PDF 独立核验 A 类准入。",
+          "url": "https://www.usenix.org/conference/fast26/presentation/liu-qingyuan"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/fast26-sysspec/paper.pdf",
+      "version_history": [
+        {
+          "version": "FAST2026",
+          "checked_at": "2026-07-24T14:41:18+08:00",
+          "source": "https://www.usenix.org/conference/fast26/presentation/liu-qingyuan"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 100,
+          "quality_score": 99,
+          "eligibility_class": "A",
+          "workbench_subsystems": [
+            "completion contract",
+            "artifact store",
+            "transactional publisher",
+            "orchestrator",
+            "independent validator"
+          ],
+          "failure_modes": [
+            "Agent 声称完成但文件、结构或测试缺失",
+            "局部修改破坏既有全局不变量",
+            "崩溃后残留半提交 Artifact 或孤儿对象"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-24T14:41:18+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "fast26-skysync",
+      "normalized_title": "skysync accelerating file synchronization with collaborative delta generation",
+      "title": "SkySync: Accelerating File Synchronization with Collaborative Delta Generation",
+      "authors": [
+        "Zhihao Zhang",
+        "Huiba Li",
+        "Lu Tang",
+        "Guangtao Xue",
+        "Jiwu Shu",
+        "Yiming Zhang"
+      ],
+      "affiliations": [
+        "Xiamen University",
+        "Alibaba Cloud",
+        "Shanghai Jiao Tong University",
+        "Tsinghua University"
+      ],
+      "arxiv_id": null,
+      "arxiv_version": null,
+      "doi": null,
+      "openreview_id": null,
+      "venue_id": "fast26-skysync",
+      "source_type": "venue",
+      "source_urls": [
+        "https://www.usenix.org/conference/fast26/presentation/zhang-zhihao",
+        "https://www.usenix.org/system/files/fast26-zhang-zhihao.pdf"
+      ],
+      "pdf_url": "https://www.usenix.org/system/files/fast26-zhang-zhihao.pdf",
+      "first_discovered_at": "2026-07-24T14:41:18+08:00",
+      "last_checked_at": "2026-07-24T14:41:18+08:00",
+      "paper_date": "2026-02-24",
+      "relevance_tags": [
+        "file-sync",
+        "content-digest",
+        "client-server-protocol"
+      ],
+      "relevance_score": 98,
+      "quality_score": 96,
+      "eligibility_class": "A",
+      "eligibility_evidence": [
+        {
+          "kind": "official_proceedings",
+          "note": "USENIX FAST 2026 官方技术会议页面与 proceedings PDF 独立核验 A 类准入。",
+          "url": "https://www.usenix.org/conference/fast26/presentation/zhang-zhihao"
+        }
+      ],
+      "state": "eligible",
+      "rejection_reason": null,
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/fast26-skysync/paper.pdf",
+      "version_history": [
+        {
+          "version": "FAST2026",
+          "checked_at": "2026-07-24T14:41:18+08:00",
+          "source": "https://www.usenix.org/conference/fast26/presentation/zhang-zhihao"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "eligible",
+          "architecture_relevance_score": 98,
+          "quality_score": 96,
+          "eligibility_class": "A",
+          "workbench_subsystems": [
+            "client sync",
+            "artifact store",
+            "sync protocol",
+            "integrity verifier",
+            "transfer cache"
+          ],
+          "failure_modes": [
+            "服务器有文件但本地只物化出旧版或残缺副本",
+            "客户端和服务端对 chunk 或校验算法理解不一致",
+            "仅因路径存在就误判 Artifact 可下载"
+          ],
+          "exclusion_reason": null,
+          "evaluated_at": "2026-07-24T14:41:18+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.20488",
+      "normalized_title": "autonomous topology mutation safe runtime restructuring for multi agent llm systems with capability state and shadow invariants",
+      "title": "Autonomous Topology Mutation: Safe Runtime Restructuring for Multi-Agent LLM Systems with Capability, State, and Shadow Invariants",
+      "authors": [],
+      "affiliations": [],
+      "arxiv_id": "2607.20488",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.20488",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.20488",
+        "https://arxiv.org/pdf/2607.20488"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.20488",
+      "first_discovered_at": "2026-07-24T14:41:18+08:00",
+      "last_checked_at": "2026-07-24T14:41:18+08:00",
+      "paper_date": "2026-06-04",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": 98,
+      "quality_score": null,
+      "eligibility_class": null,
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "outside_30_day_window",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T14:41:18+08:00",
+          "source": "https://arxiv.org/abs/2607.20488"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 98,
+          "quality_score": null,
+          "eligibility_class": null,
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "outside_30_day_window",
+          "evaluated_at": "2026-07-24T14:41:18+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.20501",
+      "normalized_title": "mkevolve a modular multi agent framework for kernel code generation",
+      "title": "MKEvolve: A Modular Multi-Agent Framework for Kernel Code Generation",
+      "authors": [],
+      "affiliations": [],
+      "arxiv_id": "2607.20501",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.20501",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.20501",
+        "https://arxiv.org/pdf/2607.20501"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.20501",
+      "first_discovered_at": "2026-07-24T14:41:18+08:00",
+      "last_checked_at": "2026-07-24T14:41:18+08:00",
+      "paper_date": "2026-06-20",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": 82,
+      "quality_score": null,
+      "eligibility_class": null,
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "outside_30_day_window",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T14:41:18+08:00",
+          "source": "https://arxiv.org/abs/2607.20501"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 82,
+          "quality_score": null,
+          "eligibility_class": null,
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "outside_30_day_window",
+          "evaluated_at": "2026-07-24T14:41:18+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2607.21503",
+      "normalized_title": "agentic context management solving agent memory and cost by treating them as lifecycle and architecture problems",
+      "title": "Agentic Context Management: Solving Agent Memory and Cost by Treating Them as Lifecycle and Architecture Problems",
+      "authors": [],
+      "affiliations": [],
+      "arxiv_id": "2607.21503",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2607.21503",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.21503",
+        "https://arxiv.org/pdf/2607.21503"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2607.21503",
+      "first_discovered_at": "2026-07-24T14:41:18+08:00",
+      "last_checked_at": "2026-07-24T14:41:18+08:00",
+      "paper_date": "2026-07-23",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": 97,
+      "quality_score": null,
+      "eligibility_class": null,
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "admission_evidence_insufficient",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": null,
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T14:41:18+08:00",
+          "source": "https://arxiv.org/abs/2607.21503"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 97,
+          "quality_score": null,
+          "eligibility_class": null,
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "admission_evidence_insufficient",
+          "evaluated_at": "2026-07-24T14:41:18+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    },
+    {
+      "canonical_id": "arxiv:2602.03053",
+      "normalized_title": "mas prove understanding the process verification of multi agent systems",
+      "title": "MAS-ProVe: Understanding the Process Verification of Multi-Agent Systems",
+      "authors": [],
+      "affiliations": [],
+      "arxiv_id": "2602.03053",
+      "arxiv_version": "v1",
+      "doi": "10.48550/arXiv.2602.03053",
+      "openreview_id": null,
+      "venue_id": null,
+      "source_type": "arxiv",
+      "source_urls": [
+        "https://arxiv.org/abs/2602.03053",
+        "https://arxiv.org/pdf/2602.03053"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2602.03053",
+      "first_discovered_at": "2026-07-24T14:41:18+08:00",
+      "last_checked_at": "2026-07-24T14:41:18+08:00",
+      "paper_date": "2026-02-03",
+      "relevance_tags": [
+        "architecture-candidate"
+      ],
+      "relevance_score": 98,
+      "quality_score": null,
+      "eligibility_class": null,
+      "eligibility_evidence": [],
+      "state": "rejected",
+      "rejection_reason": "reinforcement_learning_excluded",
+      "failure_reason": null,
+      "published_at": null,
+      "report_path": null,
+      "local_pdf_path": "papers/2602.03053/paper.pdf",
+      "version_history": [
+        {
+          "version": "v1",
+          "checked_at": "2026-07-24T14:41:18+08:00",
+          "source": "https://arxiv.org/abs/2602.03053"
+        }
+      ],
+      "publication_history": [],
+      "scope_decisions": {
+        "agent-workbench-architecture-v1": {
+          "state": "rejected",
+          "architecture_relevance_score": 98,
+          "quality_score": null,
+          "eligibility_class": null,
+          "workbench_subsystems": [],
+          "failure_modes": [],
+          "exclusion_reason": "reinforcement_learning_excluded",
+          "evaluated_at": "2026-07-24T14:41:18+08:00",
+          "published_at": null,
+          "report_path": null,
+          "run_id": null,
+          "queued_at": null
+        }
+      }
+    }
+  ],
+  "scan_state": {
+    "last_scanned_at": "2026-07-24T14:41:18+08:00",
+    "official_sources": [
+      "https://arxiv.org/list/cs.SE/new",
+      "https://arxiv.org/list/cs.DC/new",
+      "https://arxiv.org/list/cs.OS/new",
+      "https://arxiv.org/list/cs.AI/new",
+      "https://arxiv.org/list/cs.MA/new",
+      "https://arxiv.org/list/cs.CL/new",
+      "https://arxiv.org/list/cs.HC/new",
+      "https://arxiv.org/list/cs.CR/new",
+      "https://icml.cc/Downloads/2026",
+      "https://www.usenix.org/conference/fast26/technical-sessions",
+      "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+    ],
+    "venue_scans": {
+      "ICML": {
+        "edition": "2026",
+        "official_list_url": "https://icml.cc/Downloads/2026",
+        "checked_ids": [
+          "62856",
+          "65930",
+          "63666"
+        ],
+        "complete": false
+      },
+      "FAST": {
+        "edition": "2026",
+        "official_list_url": "https://www.usenix.org/conference/fast26/technical-sessions",
+        "checked_ids": [
+          "fast26-sysspec",
+          "fast26-skysync"
+        ],
+        "complete": false
+      },
+      "AAMAS": {
+        "edition": "2026",
+        "official_list_url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+        "checked_ids": [
+          "WQMU8577"
+        ],
+        "complete": false
+      }
+    },
+    "selected_ids": [
+      "fast26-sysspec",
+      "fast26-skysync",
+      "arxiv:2602.03786",
+      "arxiv:2607.20536",
+      "aamas2026-wqmu8577"
+    ],
+    "eligible_inventory_ids": [],
+    "discovered_pending_ids": [],
+    "rejected_ids": [
+      "arxiv:2607.20488",
+      "arxiv:2607.20501",
+      "arxiv:2607.21503",
+      "arxiv:2602.03053"
+    ],
+    "inventory_before": 1,
+    "inventory_after": 0,
+    "scan_complete": false,
+    "cursor_note": "The current eligible inventory was consumed. Continue ICML 2026 official-download and FAST 2026 technical-session cursors next round."
+  },
+  "run_log": {
+    "run_id": "agent-workbench-architecture-v1-20260724T144118+0800",
+    "run_time": "2026-07-24T14:41:18+08:00",
+    "active_scope": "agent-workbench-architecture-v1",
+    "window_start": "2026-06-25T00:00:00+08:00",
+    "window_end": "2026-07-24T14:41:18+08:00",
+    "search_terms": [
+      "agent architecture runtime orchestration dynamic sub-agent",
+      "durable workflow completion contract output validation",
+      "artifact file lifecycle client server sync checksum manifest",
+      "distributed task graph memory provenance observability"
+    ],
+    "arxiv_categories": [
+      "cs.SE",
+      "cs.DC",
+      "cs.OS",
+      "cs.AI",
+      "cs.MA",
+      "cs.CL",
+      "cs.HC",
+      "cs.CR"
+    ],
+    "arxiv_official_page_entries_reviewed": 640,
+    "venue_scans": [
+      {
+        "venue": "ICML",
+        "edition": "2026",
+        "official_list_url": "https://icml.cc/Downloads/2026"
+      },
+      {
+        "venue": "FAST",
+        "edition": "2026",
+        "official_list_url": "https://www.usenix.org/conference/fast26/technical-sessions"
+      },
+      {
+        "venue": "AAMAS",
+        "edition": "2026",
+        "official_list_url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm"
+      }
+    ],
+    "cache_added_count": 8,
+    "cache_updated_count": 1,
+    "cache_rejected_count": 4,
+    "hard_gate_review_count": 12,
+    "fulltext_review_count": 6,
+    "reinforcement_learning_excluded_count": 1,
+    "inventory_before": 1,
+    "inventory_after": 0,
+    "selected_count": 5,
+    "selected_ids": [
+      "fast26-sysspec",
+      "fast26-skysync",
+      "arxiv:2602.03786",
+      "arxiv:2607.20536",
+      "aamas2026-wqmu8577"
+    ],
+    "admission_counts": {
+      "A": 5
+    },
+    "highest_recommendation": {
+      "canonical_id": "fast26-sysspec",
+      "title": "Sharpen the Spec, Cut the Code: A Case for Generative File System with SYSSPEC",
+      "architecture_relevance_score": 100,
+      "quality_score": 99
+    },
+    "failures": [],
+    "verification_notes": [
+      "five selected PDFs parsed as 22/17/26/28/10 pages",
+      "ten local PDF page images rendered and validated",
+      "A-class evidence uses ICML, USENIX FAST, and IFAAMAS official pages",
+      "AOrchestra, MAS-ProVe, AppWorld-UL and SYSSPEC project pages returned HTTP 200",
+      "MAS-ProVe was excluded because reward-model verification is a core experimental axis",
+      "report and index contain no scripts, CDN assets, remote images, or broken local links"
+    ],
+    "report_path": "reports/2026-07-24/2026-07-24_14-41.html",
+    "status": "success"
+  }
+}

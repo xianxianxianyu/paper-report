@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><title>Agent 工作台架构论文雷达 · 2026-07-27 10:11</title>
+<style>
+:root{--bg:#f3f6fb;--panel:#fff;--text:#172033;--muted:#5d6a7d;--line:#dce3ee;--accent:#315efb;--good:#0d7a57;--warn:#a25b09;--map:#eef4ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1420;--panel:#171f2e;--text:#edf2ff;--muted:#aeb9ca;--line:#334056;--accent:#8eabff;--good:#72d8b6;--warn:#f1bd6a;--map:#182844}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.72 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(1120px,94vw);margin:42px auto 80px}a{color:var(--accent)}h1{font-size:clamp(32px,5vw,52px);line-height:1.12;margin:.2em 0}h2{margin-top:44px}h3{font-size:25px;line-height:1.3;margin:.2em 0}
+.muted{color:var(--muted)}.hero,.paper,.note{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;margin:18px 0}
+.summary-grid,.figures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.summary-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.stat{border:1px solid var(--line);border-radius:14px;padding:14px}.stat b{display:block;font-size:26px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.tag{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:14px}
+.paper{padding:28px}.paper header{display:grid;grid-template-columns:1fr auto;gap:16px}.rank{font-weight:800;color:var(--good)}.meta{display:flex;flex-wrap:wrap;gap:7px 16px;color:var(--muted);font-size:14px}.evidence{border-left:4px solid var(--good);padding:10px 14px;background:var(--map);border-radius:8px}
+.mapping{background:var(--map);border:1px solid var(--line);border-radius:16px;padding:18px;margin:20px 0}.mapping h4{margin:0 0 8px}.mapping dl{display:grid;grid-template-columns:160px 1fr;gap:8px 16px;margin:0}.mapping dt{font-weight:800}.mapping dd{margin:0}
+figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}figure img{display:block;width:100%;height:auto}figcaption{padding:10px 12px;color:var(--muted);font-size:13px}.label{font-weight:800}.fact{color:var(--good)}.inference{color:var(--warn)}
+@media(max-width:760px){.summary-grid,.figures,.paper header{grid-template-columns:1fr}.mapping dl{grid-template-columns:1fr}.mapping dd{margin:0 0 8px}}
+@media print{body{background:#fff;color:#111}.paper,.hero,.note{break-inside:avoid;box-shadow:none}.paper{break-before:page}a{color:#111;text-decoration:none}}
+</style></head><body><main>
+<section class="hero">
+  <p class="muted">active_scope = agent-workbench-architecture-v1 · 2026-07-27 10:11 · Asia/Shanghai</p>
+  <h1>先定义完成义务，再给 Artifact 签发可验证收据</h1>
+  <p>本轮入选 5 篇（A 1 / B 4）。最高推荐 <strong>Skill Test Coverage</strong>：它把“任务成功”前移为可审阅的操作义务清单与发布门，直接补上问题 B 的完成分母；No Snake Oil 与 HUMANLY 让 Artifact 具备 provenance、推导证明和过程证书；PRISM 与 contextual security 分别补齐远端 workspace 的可用性资格和持续授权边界。</p>
+  <div class="summary-grid">
+    <div class="stat"><b>5</b><span class="muted">入选论文</span></div>
+    <div class="stat"><b>A 1 / B 4</b><span class="muted">严格准入</span></div>
+    <div class="stat"><b>0 → 0</b><span class="muted">eligible 库存</span></div>
+    <div class="stat"><b>461</b><span class="muted">arXiv 官方页条目</span></div>
+  </div>
+  <div class="tags"><span class="tag">obligation inventory</span><span class="tag">completion receipt</span>
+    <span class="tag">Artifact provenance</span><span class="tag">event certificate</span>
+    <span class="tag">workspace storage SLO</span><span class="tag">continuous authorization</span></div>
+</section>
+<section class="note">
+  <h2>两个已知问题的本轮结论</h2>
+  <p><strong>问题 B：中断、漏文件却误报成功。</strong>把 Skill Test Coverage 的义务清单扩展成 TaskManifest：required_artifacts、状态分支、清理动作和 oracle 必须先被独立评审。Agent 的 finish 只是提交请求；验证器收齐 execution receipts、Artifact digest 与副作用对账后，publisher 才能原子切换为 succeeded。</p>
+  <p><strong>问题 A：服务器有文件但客户端链接或路径失效。</strong>HUMANLY 的证书只引用逻辑 ArtifactRef 与 digest，客户端通过 resolver 临时物化并 ack；PRISM 则单独验证路径背后的实际存储是否满足 metadata、checkpoint 和小文件 SLO。身份正确与存储可用必须同时成立，但不能混为一个信号。</p>
+  <p><strong>安全边界：</strong>每次 resolver/tool 调用都要带 principal、task hash、action scope 与 data labels。即使动作文本合法，只要来源、任务、动作或数据隔离任一不成立，就不能执行或签发完成收据。</p>
+</section>
+<h2>论文简报</h2>
+
+  <article class="paper" id="arxiv-2607.22015">
+    <header><div><div class="rank">#1 · Skill Test Coverage</div>
+      <h3>Are Production Cloud Skills Adequately Tested? Measuring and Governing Skill Test Coverage in Practice</h3></div><span class="tag">B 类</span></header>
+    <div class="meta"><span>Haotian Si 等；Alibaba Cloud、Columbia、Aalto</span><span>arXiv 预印本</span>
+      <span>2026-07-24</span><span>架构 99 / 质量 96</span></div>
+    <p class="evidence"><strong>准入：</strong>论文首页列明全部核心作者属于 Alibaba Cloud；阿里云官方文档核验 Cloud Skills Portal 为其正式产品。
+      <a href="https://arxiv.org/abs/2607.22015">来源</a> · <a href="https://www.alibabacloud.com/help/en/skillsportal/learn-about-the-alibaba-cloud-agent-skills-portal">准入证据</a> · <a href="../../papers/2607.22015/paper.pdf">本地 PDF</a> · <a href="https://www.alibabacloud.com/help/en/skillsportal/learn-about-the-alibaba-cloud-agent-skills-portal">官方 Skills Portal</a></p>
+    <p><span class="label fact">论文结论：</span>论文把自然语言 Skill 的“测试充分性”从任务成功率中拆出，定义可审阅的操作义务、测试—义务覆盖关系和发布门槛。157 次生产初始测量中，57 个 Skill（36.3%）低于强制 80% 门槛，76 个（48.4%）低于建议 90%。</p>
+    <p><span class="label">核心设计：</span>多 Agent 独立提出义务清单，聚合器保留并集与分歧，由人工确定义务事实集；覆盖 Agent 结合测试 prompt 与初始资源状态标注 covered/uncovered，确定性聚合器计算覆盖率，缺口再转成有来源的测试改进建议。</p>
+    <p><span class="label">论文证据：</span>论文报告 132 份建议报告、639 条义务级建议，中位数每个 Skill 4 条。该流程已经作为 Alibaba Cloud Skill 任务成功评估之前的前置发布 gate；失败运行会重试，不能静默缩小候选义务池。</p>
+    <p><span class="label inference">局限与工程判断：</span>覆盖率证明“声明的行为被测试过”，不证明测试 oracle 正确，也不证明实际运行一定成功；义务真值仍需要人工复核。因此它适合作为 completion contract 的分母与发布门，不能替代运行时 Artifact/副作用验收。</p>
+    <div class="mapping"><h4>对多 Agent 工作台的启示</h4><dl><dt>对应子系统</dt><dd>skill registry、release pipeline、completion validator、test governance、state store</dd><dt>具体故障</dt><dd>Agent 中断后漏做文件生成、资源清理或验证分支，但少量 happy-path 测试仍通过，系统把 Skill 或任务误判为完整成功。</dd><dt>架构原则</dt><dd>先建立可审阅的 obligation inventory，再判断测试覆盖；分母不能由生成 Agent 自己决定；发布 success 必须通过独立、确定性的门。</dd><dt>实现建议</dt><dd>为每个 Skill/TaskManifest 生成 Obligation{operation, prestate, branch, required_artifacts, cleanup, oracle}；独立评审后版本化，测试结果绑定 obligation_id，低于强制覆盖门槛不得发布。</dd><dt>验证测试 / 不变量</dt><dd>published Skill ⇒ obligation inventory 已审阅且 mandatory coverage ≥80%；task succeeded ⇒ 本次适用义务全部有通过的 execution receipt。注入缺文件、缺 cleanup、初态分支未覆盖时，误成功率必须为 0。</dd></dl></div>
+    <div class="figures"><figure><img src="../../papers/2607.22015/assets/measurement-platform-p5.webp" alt="Figure 2 / PDF 第 5 页：义务生成、人工复核、覆盖计算与治理闭环"><figcaption>Figure 2 / PDF 第 5 页：义务生成、人工复核、覆盖计算与治理闭环。© 原作者，仅用于本地研究评论。</figcaption></figure><figure><img src="../../papers/2607.22015/assets/coverage-results-p6.webp" alt="Figure 3 / PDF 第 6 页：157 个生产 Skill 的初始覆盖率分布"><figcaption>Figure 3 / PDF 第 6 页：157 个生产 Skill 的初始覆盖率分布。© 原作者，仅用于本地研究评论。</figcaption></figure></div>
+  </article>
+
+
+  <article class="paper" id="arxiv-2607.22024">
+    <header><div><div class="rank">#2 · Contextual Agent Security</div>
+      <h3>Agent Security Needs Redefinition through a Holistic Framework</h3></div><span class="tag">A 类</span></header>
+    <div class="meta"><span>Vincent Siu 等；UC Santa Cruz、UC Berkeley</span><span>ICML 2026 · PMLR 306（Position Paper）</span>
+      <span>2026-07-24</span><span>架构 98 / 质量 92</span></div>
+    <p class="evidence"><strong>准入：</strong>ICML 2026 官方 Downloads 列表收录该 Position Paper；论文首页列明 PMLR 306 proceedings。
+      <a href="https://arxiv.org/abs/2607.22024">来源</a> · <a href="https://icml.cc/Downloads/2026">准入证据</a> · <a href="../../papers/2607.22024/paper.pdf">本地 PDF</a></p>
+    <p><span class="label fact">论文结论：</span>论文指出安全不能从动作文本判断：删除文件、转账或授予权限在合法与攻击场景中可以逐字相同。它把 Agent 安全拆成 Source Authorization、Task Alignment、Action Alignment、Data Isolation 四个必须同时成立且沿整条轨迹持续检查的属性。</p>
+    <p><span class="label">核心设计：</span>来源授权回答“谁能发命令”，任务对齐约束当前目标，动作对齐约束单步是否服务于目标，数据隔离追踪信息能否跨用户、会话、任务和权限边界流动。属性联合判定能把间接注入定位为来源越权，而不是把所有高风险动作一律拦截。</p>
+    <p><span class="label">论文证据：</span>作者人工检查 AgentDojo 与 WASP 的 45 个注入任务，并为每个构造了表面动作相同的合理合法场景，说明 content-only 安全定义存在结构性混淆。论文同时指出 snapshot benchmark 无法观察记忆投毒和跨会话数据泄漏。</p>
+    <p><span class="label inference">局限与工程判断：</span>这是 Position Paper 与重定义框架，不提供完整 enforcement runtime，也没有生产开销或攻击阻断率实验。工作台采用时必须把四属性落成 capability、任务版本和 lineage 记录，不能停留在新的分类词汇。</p>
+    <div class="mapping"><h4>对多 Agent 工作台的启示</h4><dl><dt>对应子系统</dt><dd>authorization/control plane、tool sandbox、context broker、memory store、audit log</dd><dt>具体故障</dt><dd>不可信文档把删除指令混入上下文；Agent 沿错误目标继续调用工具；调试会话获取的凭据被后续生产任务复用；高风险但合法动作被误杀。</dd><dt>架构原则</dt><dd>动作内容不是授权；每次工具调用都必须绑定来源、已授权目标、动作 scope 与数据 lineage，四项联合判定且失败闭合。</dd><dt>实现建议</dt><dd>签发 TaskCapability{principal, task_hash, action_scope, data_labels, expires_at}；tool gateway 在每次调用前校验 source/task/action，memory resolver 按数据标签过滤，变更目标必须重新授权。</dd><dt>验证测试 / 不变量</dt><dd>tool_call allowed ⇒ source_authorized ∧ task_aligned ∧ action_aligned ∧ data_isolated；任何输入或记忆都不能自行扩大 capability。用同文异源、跨会话凭据、任务漂移与过期授权做轨迹级回归。</dd></dl></div>
+    <div class="figures"><figure><img src="../../papers/2607.22024/assets/context-flow-p2.webp" alt="Figure 2 / PDF 第 2 页：同一删除动作在两种授权上下文中的联合判定"><figcaption>Figure 2 / PDF 第 2 页：同一删除动作在两种授权上下文中的联合判定。© 原作者，仅用于本地研究评论。</figcaption></figure><figure><img src="../../papers/2607.22024/assets/security-properties-p6.webp" alt="Figure 3 / PDF 第 6 页：四项安全属性与系统安全问题的映射"><figcaption>Figure 3 / PDF 第 6 页：四项安全属性与系统安全问题的映射。© 原作者，仅用于本地研究评论。</figcaption></figure></div>
+  </article>
+
+
+  <article class="paper" id="arxiv-2607.21888">
+    <header><div><div class="rank">#3 · No Snake Oil</div>
+      <h3>No Snake Oil: Verifying Python Package Builds</h3></div><span class="tag">B 类</span></header>
+    <div class="meta"><span>Jens Dietrich 等；VUW、Oracle Inc / Oracle Labs</span><span>arXiv 预印本</span>
+      <span>2026-07-24</span><span>架构 96 / 质量 95</span></div>
+    <p class="evidence"><strong>准入：</strong>Oracle Labs 官方研究员页确认 Behnaz Hassanshahi 为 Principal Researcher；论文首页列明 Oracle Inc。
+      <a href="https://arxiv.org/abs/2607.21888">来源</a> · <a href="https://labs.oracle.com/pls/apex/f?p=94065:11:107901269247533:2193">准入证据</a> · <a href="../../papers/2607.21888/paper.pdf">本地 PDF</a> · <a href="https://ssc-fort.github.io/">项目页</a></p>
+    <p><span class="label fact">论文结论：</span>论文对 12,180 个热门 PyPI release 做独立重建，说明“同一源码必须逐字节相同”在现实供应链中过于严格；真正需要的是既容忍可解释的良性差异、又保留可审计证明的 Artifact 等价关系。</p>
+    <p><span class="label">核心设计：</span>daleq4py 把 wheel 归一化规则写成 provenance-preserving Datalog；每次等价结论都带可追溯推导树。源定位、构建环境和产物比较被拆开，避免把“找错 commit”“构建失败”和“构建产物不同”混成一个状态。</p>
+    <p><span class="label">论文证据：</span>macaron 与 oss-rebuild 的逐字节相同比例仅 15.4% / 19.1%；在来源等价的重建中，daleq4py 可将 60.2% / 78.9% 判为可解释等价，约为严格比较的 3–4 倍，同时保留残余差异供人工审计。</p>
+    <p><span class="label inference">局限与工程判断：</span>等价规则是行为等价的保守近似，不保证被接受的任意产物都语义相同；前提仍是 source commit 与构建输入可验证。工作台不能用文件名或路径相同替代 provenance 和 manifest。</p>
+    <div class="mapping"><h4>对多 Agent 工作台的启示</h4><dl><dt>对应子系统</dt><dd>artifact store、build sandbox、provenance graph、completion validator、publisher</dd><dt>具体故障</dt><dd>Agent 生成了同名文件但内容来自错误 commit；非确定时间戳导致 hash 不同被误报失败；归一化过宽使被篡改产物混入发布。</dd><dt>架构原则</dt><dd>Artifact 身份由来源、构建输入、规则版本和推导证明共同确定；等价判断必须可解释、版本化且失败闭合。</dd><dt>实现建议</dt><dd>ArtifactReceipt 记录 source_revision、builder_image_digest、input_manifest、raw_digest、normalizer_version、equivalence_derivation；无法证明严格相同或规则等价时转人工复核，不得自动 success。</dd><dt>验证测试 / 不变量</dt><dd>published artifact ⇒ source revision 可取回、输入 manifest 完整、raw hash 或已批准等价推导成立；更换 commit、注入隐藏文件或改变归一化规则版本必须使旧 receipt 失效。</dd></dl></div>
+    <div class="figures"><figure><img src="../../papers/2607.21888/assets/equivalence-design-p7.webp" alt="Figure 1 / PDF 第 7 页：daleq4py 归一化与可追溯等价证明"><figcaption>Figure 1 / PDF 第 7 页：daleq4py 归一化与可追溯等价证明。© 原作者，仅用于本地研究评论。</figcaption></figure><figure><img src="../../papers/2607.21888/assets/equivalence-results-p9.webp" alt="Table 8 / PDF 第 9 页：两套重建管线的等价判定结果"><figcaption>Table 8 / PDF 第 9 页：两套重建管线的等价判定结果。© 原作者，仅用于本地研究评论。</figcaption></figure></div>
+  </article>
+
+
+  <article class="paper" id="arxiv-2607.21758">
+    <header><div><div class="rank">#4 · HUMANLY</div>
+      <h3>HUMANLY: A Configurable and Traceable Environment for Human-AI Collaborative Writing</h3></div><span class="tag">B 类</span></header>
+    <div class="meta"><span>Shenzhe Zhu 等；UT Austin、Toronto、Stanford、MIT 等</span><span>arXiv 预印本</span>
+      <span>2026-07-23</span><span>架构 95 / 质量 89</span></div>
+    <p class="evidence"><strong>准入：</strong>MIT 官方页面确认共同作者 Alex Pentland 为 National Academy of Engineering 成员并列出重要奖项。
+      <a href="https://arxiv.org/abs/2607.21758">来源</a> · <a href="https://professional.mit.edu/programs/faculty-profiles/alex-pentland">准入证据</a> · <a href="../../papers/2607.21758/paper.pdf">本地 PDF</a> · <a href="https://github.com/Humanly-Lab/humanly">代码</a></p>
+    <p><span class="label fact">论文结论：</span>HUMANLY 的核心不是文本检测，而是把过程变成证据：Owner 配置环境与政策，Writer 在受控 workspace 中操作，Verifier 打开封存证书查看时间线、来源比例、异常与重放。最终文本不再是唯一事实。</p>
+    <p><span class="label">核心设计：</span>客户端通过 REST + Socket.IO 发送细粒度动作流；Event Ingest 规范化事件，PostgreSQL/TimescaleDB 保存记录，Object Storage 保存附件，Certificate Service 对稳定字段签名。AI Service 在每次调用前检查政策，证书把环境配置、日志与 Artifact 汇合。</p>
+    <p><span class="label">论文证据：</span>论文包含跨角色用户研究和红队输入；Typing Detector 与统计异常共同提供审阅信号。项目站点与 GitHub 仓库本轮均返回 HTTP 200，前端—后端—存储—证书关系可直接检查。</p>
+    <p><span class="label inference">局限与工程判断：</span>签名证书证明平台记录未被外部篡改，不等于任务结果语义正确；检测器也可能误报，且平台自身仍是信任根。工作台应借鉴 evidence bundle，而不是把“看起来像人写”作为完成判断。</p>
+    <div class="mapping"><h4>对多 Agent 工作台的启示</h4><dl><dt>对应子系统</dt><dd>client workspace、event store、artifact store、audit/replay、certificate service</dd><dt>具体故障</dt><dd>Agent 中断后只留下部分文件；客户端链接指向不可解析路径；最终回复与实际文件、工具调用和人工批准无法对账。</dd><dt>架构原则</dt><dd>事件、Artifact 与政策版本共同形成可验证 evidence bundle；证书引用稳定逻辑 ID，不嵌入临时物理路径；生成者与验证者角色分离。</dd><dt>实现建议</dt><dd>finalize 生成签名 CompletionCertificate{task_id, policy_version, event_range, artifact_refs, verifier_results, client_receipts}；resolver 用 ArtifactRef 物化本地文件，证书只存逻辑引用与 digest。</dd><dt>验证测试 / 不变量</dt><dd>certificate valid ⇒ 事件序列连续、ArtifactRef 均可解析且 digest 匹配、政策与验证结果可取回；删除本地缓存、刷新链接或重放事件后仍得到同一 manifest digest。</dd></dl></div>
+    <div class="figures"><figure><img src="../../papers/2607.21758/assets/architecture-p1.webp" alt="Figure 1 / PDF 第 1 页：Owner–Writer–Verifier、事件流与签名证书架构"><figcaption>Figure 1 / PDF 第 1 页：Owner–Writer–Verifier、事件流与签名证书架构。© 原作者，仅用于本地研究评论。</figcaption></figure><figure><img src="../../papers/2607.21758/assets/detector-results-p8.webp" alt="Table 3 / PDF 第 8 页：红队自动输入识别结果"><figcaption>Table 3 / PDF 第 8 页：红队自动输入识别结果。© 原作者，仅用于本地研究评论。</figcaption></figure></div>
+  </article>
+
+
+  <article class="paper" id="arxiv-2607.21746">
+    <header><div><div class="rank">#5 · PRISM</div>
+      <h3>PRISM: Evaluating POSIX Storage Systems for AI Research Workflows</h3></div><span class="tag">B 类</span></header>
+    <div class="meta"><span>Adithya Kumar 等；FAIR at Meta</span><span>arXiv 预印本</span>
+      <span>2026-07-23</span><span>架构 93 / 质量 93</span></div>
+    <p class="evidence"><strong>准入：</strong>论文首页列明全部作者属于 FAIR at Meta，并给出 meta.com 通讯邮箱。
+      <a href="https://arxiv.org/abs/2607.21746">来源</a> · <a href="https://arxiv.org/pdf/2607.21746">准入证据</a> · <a href="../../papers/2607.21746/paper.pdf">本地 PDF</a></p>
+    <p><span class="label fact">论文结论：</span>PRISM 说明 Agent/研究工作台不能只看存储峰值吞吐：真实 workload 是 bursty、交互式且混合大量 metadata、Git、归档、checkpoint 与数据加载操作。POSIX 之所以重要，是它让工具链把远端共享存储当作一致目录使用。</p>
+    <p><span class="label">核心设计：</span>框架以统一 CLI、测量层和可插拔 benchmark 模块复现五类研究工作流；每次结果带统计与 provenance。它同时测 checkpoint、数据加载、文件生成、metadata、Git clone、tar/untar，并能对 NFS、Lustre 与 fsspec 路径做同口径比较。</p>
+    <p><span class="label">论文证据：</span>论文在 8K H100e GPU、8PB NAS 环境中运行测试，报告 flash-backed NFS 在分布式 checkpoint load 上最高比 Lustre 快 3 倍；还用 PRISM 捕获一次升级后 checkpoint latency 约 8 倍回归。</p>
+    <p><span class="label inference">局限与工程判断：</span>系统名称与部分环境被匿名化，论文也未列专用代码仓库；PRISM衡量“路径能否高效工作”，不提供稳定 Artifact ID、权限或链接有效期协议。因此它是问题 A 的 storage qualification 层，不是 link resolver 本身。</p>
+    <div class="mapping"><h4>对多 Agent 工作台的启示</h4><dl><dt>对应子系统</dt><dd>remote workspace storage、checkpoint store、client materializer、storage SLO/observability</dd><dt>具体故障</dt><dd>服务器文件存在但客户端打开极慢或超时；checkpoint 恢复被 metadata 回归拖垮；实验只测大文件吞吐，遗漏小文件与目录操作失败。</dd><dt>架构原则</dt><dd>按真实工作流而非单一 IOPS/吞吐选择存储；位置接口、性能资格与 Artifact 身份分层；升级前后必须有相同 provenance 的回归对比。</dd><dt>实现建议</dt><dd>在工作台 CI 中加入 workspace profile：git clone、目录枚举、随机小文件、checkpoint save/load、断点同步；每次存储或客户端升级以固定数据集和 manifest 重放并保存基线。</dd><dt>验证测试 / 不变量</dt><dd>resolver 成功还需 materialization latency、metadata p95 和 checkpoint restore SLO 均达标；同一基线数据集的 manifest digest 不变。监控 stale-link 与存储延迟分开，避免把慢误诊为不存在。</dd></dl></div>
+    <div class="figures"><figure><img src="../../papers/2607.21746/assets/architecture-p7.webp" alt="Figure 2 / PDF 第 7 页：POSIX 共享存储贯穿研究工作流"><figcaption>Figure 2 / PDF 第 7 页：POSIX 共享存储贯穿研究工作流。© 原作者，仅用于本地研究评论。</figcaption></figure><figure><img src="../../papers/2607.21746/assets/regression-p18.webp" alt="Figure 9 / PDF 第 18 页：存储升级后的性能回归检测"><figcaption>Figure 9 / PDF 第 18 页：存储升级后的性能回归检测。© 原作者，仅用于本地研究评论。</figcaption></figure></div>
+  </article>
+
+<section class="note">
+  <h2>检索与证据边界</h2>
+  <p>刷新 cs.SE、cs.DC、cs.OS、cs.AI、cs.MA、cs.CL、cs.HC、cs.CR 的 arXiv 官方 new 页面；2026-07-27 批次合计 461 个页面条目（含交叉列表、替换稿和重复），其中 363 个 canonical arXiv ID 尚未进入缓存。按工作台关键词与摘要粗筛后，对 15 个候选执行 A/B 与排除项硬门槛复核，下载并全文复核 10 篇。</p>
+  <p>ICML 2026 官方 Downloads 独立核验 Agent Security 为 A 类。PRISM、Skill Test Coverage、No Snake Oil 的 B 类分别由 FAIR at Meta、Alibaba Cloud 与 Oracle Labs 证据支持；HUMANLY 由 MIT 官方 Alex Pentland 资历页支持。CARE 只有 arXiv/作者侧 ISSRE 录用声明，未找到官方 program 条目；Claim Plane、ToolGuardian、Ground Truth First、DBA-Bench、AgentRCA、Persistent Computational State 与 Dynamic Capability Scoping 因 A/B 证据不足进入 rejected。</p>
+  <p>OpenForgeRL 与 Role Drift 的核心方法依赖强化学习，均标记 reinforcement_learning_excluded。最终 5 份 PDF 可解析为 9 / 14 / 11 / 13 / 23 页，10 张本地架构或结果页图完成渲染。HUMANLY 项目与 GitHub、Oracle SSC 项目、阿里云 Skills Portal、ICML Downloads 本轮均返回 HTTP 200；PRISM 与 Agent Security 未在论文中给出专用代码仓库。</p>
+</section>
+</main></body></html>

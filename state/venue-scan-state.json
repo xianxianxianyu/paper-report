@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-07-27T10:11:02+08:00",
+  "venues": {
+    "AAMAS": {
+      "edition": "2026",
+      "official_list_url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+      "official_proceedings_url": "https://www.ifaamas.org/Proceedings/aamas2026/",
+      "latest_edition_evidence": "IFAAMAS proceedings index lists AAMAS 2026 as the latest archived edition; the volume identifies itself as the 25th conference proceedings.",
+      "last_scanned_at": "2026-07-22T17:34:00+08:00",
+      "checked_paper_ids": [
+        "EXAJ9853",
+        "UEHN4980",
+        "RAVT8220",
+        "DSDX8860",
+        "TAYO7266"
+      ],
+      "eligible_paper_ids": [
+        "EXAJ9853",
+        "UEHN4980",
+        "RAVT8220",
+        "DSDX8860",
+        "TAYO7266"
+      ],
+      "scan_complete": false,
+      "cursor_note": "Stopped after five eligible Research Paper Track papers filled the unpublished cache target; resume from the AAMAS 2026 contents list and skip checked IDs."
+    }
+  },
+  "active_scope": "agent-workbench-architecture-v1",
+  "scope_decisions": {
+    "agent-workbench-architecture-v1": {
+      "last_scanned_at": "2026-07-27T10:11:02+08:00",
+      "official_sources": [
+        "https://arxiv.org/list/cs.SE/new",
+        "https://arxiv.org/list/cs.DC/new",
+        "https://arxiv.org/list/cs.OS/new",
+        "https://arxiv.org/list/cs.AI/new",
+        "https://arxiv.org/list/cs.MA/new",
+        "https://arxiv.org/list/cs.CL/new",
+        "https://arxiv.org/list/cs.HC/new",
+        "https://arxiv.org/list/cs.CR/new",
+        "https://icml.cc/Downloads/2026",
+        "https://professional.mit.edu/programs/faculty-profiles/alex-pentland",
+        "https://labs.oracle.com/pls/apex/f?p=94065:11:107901269247533:2193",
+        "https://www.alibabacloud.com/help/en/skillsportal/learn-about-the-alibaba-cloud-agent-skills-portal"
+      ],
+      "venue_scans": {
+        "ICML": {
+          "edition": "2026",
+          "official_list_url": "https://icml.cc/Downloads/2026",
+          "checked_ids": [
+            "62856",
+            "65930",
+            "63666",
+            "2607.22024"
+          ],
+          "complete": false
+        },
+        "FAST": {
+          "edition": "2026",
+          "official_list_url": "https://www.usenix.org/conference/fast26/technical-sessions",
+          "checked_ids": [
+            "fast26-sysspec",
+            "fast26-skysync"
+          ],
+          "complete": false
+        },
+        "AAMAS": {
+          "edition": "2026",
+          "official_list_url": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+          "checked_ids": [
+            "WQMU8577"
+          ],
+          "complete": false
+        }
+      },
+      "selected_ids": [
+        "arxiv:2607.22015",
+        "arxiv:2607.22024",
+        "arxiv:2607.21888",
+        "arxiv:2607.21758",
+        "arxiv:2607.21746"
+      ],
+      "eligible_inventory_ids": [],
+      "discovered_pending_ids": [],
+      "rejected_ids": [
+        "arxiv:2607.21642",
+        "arxiv:2607.21835",
+        "arxiv:2607.21962",
+        "arxiv:2607.22165",
+        "arxiv:2607.22385",
+        "arxiv:2607.21627",
+        "arxiv:2607.21557",
+        "arxiv:2607.21686",
+        "arxiv:2607.21909",
+        "arxiv:2607.22445"
+      ],
+      "inventory_before": 0,
+      "inventory_after": 0,
+      "scan_complete": false,
+      "cursor_note": "Recent arXiv batch produced exactly five eligible unpublished records. Continue official ICML/FAST/AAMAS cursors if the next round inventory is below five."
+    }
+  }
+}
